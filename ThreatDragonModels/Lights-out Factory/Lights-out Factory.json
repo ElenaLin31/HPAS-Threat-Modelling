@@ -21,8 +21,8 @@
         "cells": [
           {
             "position": {
-              "x": 1230,
-              "y": 620
+              "x": 1350,
+              "y": 700
             },
             "size": {
               "width": 60,
@@ -258,8 +258,8 @@
           },
           {
             "position": {
-              "x": 110,
-              "y": 300
+              "x": 140,
+              "y": 320
             },
             "size": {
               "width": 112.5,
@@ -612,8 +612,8 @@
           },
           {
             "position": {
-              "x": 1290,
-              "y": -20
+              "x": 1220,
+              "y": 20
             },
             "size": {
               "width": 60,
@@ -1580,7 +1580,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Production commands",
-              "description": "",
+              "description": "Sends commands to start, pause or stop production.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1606,8 +1606,8 @@
             },
             "vertices": [
               {
-                "x": 1240,
-                "y": 450
+                "x": 1250,
+                "y": 510
               }
             ]
           },
@@ -1632,7 +1632,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Machine status",
-              "description": "Transfers the generated printer instructions and printing parameters to the MES.",
+              "description": "Reports printer availability, operating conditions and faults.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1658,8 +1658,8 @@
             },
             "vertices": [
               {
-                "x": 1420,
-                "y": 450
+                "x": 1410,
+                "y": 520
               }
             ]
           },
@@ -1818,7 +1818,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -1835,7 +1835,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -1948,54 +1948,12 @@
               "cell": "510d4c8a-1011-4d91-937b-09ecf8916c24",
               "port": "9718156f-cc7a-43d0-86df-b34a93ec9750"
             },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
+            "vertices": [
+              {
+                "x": 1400,
+                "y": 320
               }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Inspection results",
-              "description": "Provides product inspection results and detected defects.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Inspection results"
-            ],
-            "id": "ff6fd355-d1ec-4837-ba58-a2276f7e1499",
-            "source": {
-              "cell": "510d4c8a-1011-4d91-937b-09ecf8916c24",
-              "port": "9718156f-cc7a-43d0-86df-b34a93ec9750"
-            },
-            "target": {
-              "cell": "b8b0226d-d5c4-4905-8864-337e15ecca43",
-              "port": "68a6cdf8-16bd-4217-97e2-717c02014238"
-            },
-            "vertices": []
+            ]
           },
           {
             "shape": "flow",
@@ -2006,7 +1964,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -2023,7 +1981,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -2041,6 +1999,308 @@
             "target": {
               "cell": "dda115b4-c06a-4aea-8b0d-54781a9251b3",
               "port": "e522e50b-754b-4f16-8f66-bbb3f36bb9f7"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Task assignment",
+              "description": "Assigns production tasks with the required order ID, instruction ID, quantity and material requirements.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Task assignment"
+            ],
+            "id": "70db2bb6-d976-4643-b1fa-53ceeb1296aa",
+            "source": {
+              "cell": "b8b0226d-d5c4-4905-8864-337e15ecca43",
+              "port": "c551d7e5-5637-4cc0-abf8-582cd89871f9"
+            },
+            "target": {
+              "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
+              "port": "cd47cced-1ef9-41c3-bcdf-773c8f2ae99a"
+            },
+            "vertices": [
+              {
+                "x": 1120,
+                "y": 480
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Production progress",
+              "description": "Reports the progress and completion of assigned production tasks.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Production progress"
+            ],
+            "id": "452501b7-e180-48b7-a613-c98d9e475859",
+            "source": {
+              "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
+              "port": "cd47cced-1ef9-41c3-bcdf-773c8f2ae99a"
+            },
+            "target": {
+              "cell": "b8b0226d-d5c4-4905-8864-337e15ecca43",
+              "port": "c551d7e5-5637-4cc0-abf8-582cd89871f9"
+            },
+            "vertices": [
+              {
+                "x": 1510,
+                "y": 500
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Instruction retrieval",
+              "description": "Retrieves the printer instructions required for an assigned production task.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Instruction retrieval"
+            ],
+            "id": "f88877de-20bd-4588-a7d5-2aa0678fe5b6",
+            "source": {
+              "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
+              "port": "68a6cdf8-16bd-4217-97e2-717c02014238"
+            },
+            "target": {
+              "cell": "9b937081-4bf2-452b-9be6-ddfd35663645",
+              "port": "68d5c9e8-aab2-4ed6-9c97-d2bd54830f1c"
+            },
+            "vertices": [
+              {
+                "x": 1900,
+                "y": 300
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Powder request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Powder request"
+            ],
+            "id": "14241a1b-31df-4377-8c5a-9291f34143fd",
+            "source": {
+              "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
+              "port": "9718156f-cc7a-43d0-86df-b34a93ec9750"
+            },
+            "target": {
+              "cell": "6381b326-ee5b-40d9-8de0-238331454bf9",
+              "port": "68a6cdf8-16bd-4217-97e2-717c02014238"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Powder status",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Powder status"
+            ],
+            "id": "bf5ed376-0996-4c1c-8fbe-4d872accb092",
+            "source": {
+              "cell": "6381b326-ee5b-40d9-8de0-238331454bf9",
+              "port": "68a6cdf8-16bd-4217-97e2-717c02014238"
+            },
+            "target": {
+              "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
+              "port": "9718156f-cc7a-43d0-86df-b34a93ec9750"
+            },
+            "vertices": [
+              {
+                "x": 1130,
+                "y": 730
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Temperature data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Temperature data"
+            ],
+            "id": "1b62da36-a867-4992-b71e-f199bf05d871",
+            "source": {
+              "cell": "4cc2d11b-2d32-471f-a600-b7074f5b39ce",
+              "port": "68a6cdf8-16bd-4217-97e2-717c02014238"
+            },
+            "target": {
+              "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
+              "port": "c551d7e5-5637-4cc0-abf8-582cd89871f9"
             },
             "vertices": []
           },
@@ -2170,8 +2430,8 @@
           },
           {
             "position": {
-              "x": 1220,
-              "y": 360
+              "x": 1340,
+              "y": 400
             },
             "size": {
               "width": 60,
@@ -2290,8 +2550,8 @@
           },
           {
             "position": {
-              "x": 1620,
-              "y": 360
+              "x": 1440,
+              "y": 250
             },
             "size": {
               "width": 60,
@@ -2410,8 +2670,8 @@
           },
           {
             "position": {
-              "x": 1056,
-              "y": 550
+              "x": 910,
+              "y": 620
             },
             "size": {
               "width": 60,
@@ -2530,8 +2790,8 @@
           },
           {
             "position": {
-              "x": 1546,
-              "y": 550
+              "x": 920,
+              "y": 810
             },
             "size": {
               "width": 60,
@@ -2659,7 +2919,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Instruction DB"
+                "text": "Printer Instruction\nStorage"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -2758,8 +3018,8 @@
             "zIndex": 16,
             "data": {
               "type": "tm.Store",
-              "name": "Instruction DB",
-              "description": "",
+              "name": "Printer Instruction\nStorage",
+              "description": "Stores machine-readable printer instructions generated by the Slicer Server for production.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2774,8 +3034,8 @@
           },
           {
             "position": {
-              "x": 1950,
-              "y": 370
+              "x": 1666,
+              "y": 320
             },
             "size": {
               "width": 120,
