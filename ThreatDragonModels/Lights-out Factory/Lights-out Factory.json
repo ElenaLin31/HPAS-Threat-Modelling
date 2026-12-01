@@ -21,8 +21,8 @@
         "cells": [
           {
             "position": {
-              "x": 1350,
-              "y": 700
+              "x": 600,
+              "y": 890
             },
             "size": {
               "width": 60,
@@ -258,8 +258,8 @@
           },
           {
             "position": {
-              "x": 140,
-              "y": 320
+              "x": 120,
+              "y": 330
             },
             "size": {
               "width": 112.5,
@@ -375,8 +375,8 @@
           },
           {
             "position": {
-              "x": 110,
-              "y": 573
+              "x": 130,
+              "y": 880
             },
             "size": {
               "width": 112.5,
@@ -492,8 +492,8 @@
           },
           {
             "position": {
-              "x": 630,
-              "y": 60
+              "x": 640,
+              "y": -150
             },
             "size": {
               "width": 60,
@@ -612,8 +612,8 @@
           },
           {
             "position": {
-              "x": 1220,
-              "y": 20
+              "x": 630,
+              "y": 50
             },
             "size": {
               "width": 60,
@@ -732,8 +732,8 @@
           },
           {
             "position": {
-              "x": 880,
-              "y": -100
+              "x": 1020,
+              "y": -210
             },
             "size": {
               "width": 120,
@@ -856,8 +856,8 @@
           },
           {
             "position": {
-              "x": 880,
-              "y": 20
+              "x": 1020,
+              "y": -120
             },
             "size": {
               "width": 120,
@@ -980,8 +980,8 @@
           },
           {
             "position": {
-              "x": 880,
-              "y": 153
+              "x": 1040,
+              "y": -30
             },
             "size": {
               "width": 120,
@@ -1149,12 +1149,8 @@
             },
             "vertices": [
               {
-                "x": 430,
-                "y": -50
-              },
-              {
-                "x": 570,
-                "y": 40
+                "x": 390,
+                "y": -30
               }
             ]
           },
@@ -1552,12 +1548,7 @@
               "cell": "b8b0226d-d5c4-4905-8864-337e15ecca43",
               "port": "cd47cced-1ef9-41c3-bcdf-773c8f2ae99a"
             },
-            "vertices": [
-              {
-                "x": 1210,
-                "y": 220
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -1604,12 +1595,7 @@
               "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
               "port": "cd47cced-1ef9-41c3-bcdf-773c8f2ae99a"
             },
-            "vertices": [
-              {
-                "x": 1250,
-                "y": 510
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -1656,12 +1642,7 @@
               "cell": "b8b0226d-d5c4-4905-8864-337e15ecca43",
               "port": "c551d7e5-5637-4cc0-abf8-582cd89871f9"
             },
-            "vertices": [
-              {
-                "x": 1410,
-                "y": 520
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -1771,7 +1752,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -1788,7 +1769,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -1948,12 +1929,7 @@
               "cell": "510d4c8a-1011-4d91-937b-09ecf8916c24",
               "port": "9718156f-cc7a-43d0-86df-b34a93ec9750"
             },
-            "vertices": [
-              {
-                "x": 1400,
-                "y": 320
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -2047,12 +2023,17 @@
               "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
               "port": "cd47cced-1ef9-41c3-bcdf-773c8f2ae99a"
             },
-            "vertices": [
-              {
-                "x": 1120,
-                "y": 480
-              }
-            ]
+            "vertices": [],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -2099,12 +2080,7 @@
               "cell": "b8b0226d-d5c4-4905-8864-337e15ecca43",
               "port": "c551d7e5-5637-4cc0-abf8-582cd89871f9"
             },
-            "vertices": [
-              {
-                "x": 1510,
-                "y": 500
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -2153,8 +2129,8 @@
             },
             "vertices": [
               {
-                "x": 1900,
-                "y": 300
+                "x": 1670,
+                "y": 490
               }
             ]
           },
@@ -2250,12 +2226,7 @@
               "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
               "port": "9718156f-cc7a-43d0-86df-b34a93ec9750"
             },
-            "vertices": [
-              {
-                "x": 1130,
-                "y": 730
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -2306,8 +2277,8 @@
           },
           {
             "position": {
-              "x": 890,
-              "y": 400
+              "x": 1030,
+              "y": 370
             },
             "size": {
               "width": 120,
@@ -2430,8 +2401,8 @@
           },
           {
             "position": {
-              "x": 1340,
-              "y": 400
+              "x": 610,
+              "y": 360
             },
             "size": {
               "width": 60,
@@ -2550,8 +2521,8 @@
           },
           {
             "position": {
-              "x": 1440,
-              "y": 250
+              "x": 630,
+              "y": 540
             },
             "size": {
               "width": 60,
@@ -2670,8 +2641,8 @@
           },
           {
             "position": {
-              "x": 910,
-              "y": 620
+              "x": 370,
+              "y": 790
             },
             "size": {
               "width": 60,
@@ -2790,8 +2761,8 @@
           },
           {
             "position": {
-              "x": 920,
-              "y": 810
+              "x": 960,
+              "y": 910
             },
             "size": {
               "width": 60,
@@ -2910,8 +2881,8 @@
           },
           {
             "position": {
-              "x": 1546,
-              "y": -40
+              "x": 1040,
+              "y": 110
             },
             "size": {
               "width": 120,
@@ -3034,8 +3005,8 @@
           },
           {
             "position": {
-              "x": 1666,
-              "y": 320
+              "x": 1050,
+              "y": 550
             },
             "size": {
               "width": 120,
