@@ -2023,17 +2023,7 @@
               "cell": "70d5dde0-8235-42bb-a450-3be9676ed0cf",
               "port": "cd47cced-1ef9-41c3-bcdf-773c8f2ae99a"
             },
-            "vertices": [],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            "vertices": []
           },
           {
             "shape": "flow",
