@@ -258,8 +258,8 @@
           },
           {
             "position": {
-              "x": 120,
-              "y": 330
+              "x": 1920,
+              "y": 685
             },
             "size": {
               "width": 112.5,
@@ -375,8 +375,8 @@
           },
           {
             "position": {
-              "x": 130,
-              "y": 880
+              "x": 1920,
+              "y": 1010
             },
             "size": {
               "width": 112.5,
@@ -2945,7 +2945,7 @@
             "vertices": [
               {
                 "x": 2990,
-                "y": 570
+                "y": 650
               }
             ]
           },
@@ -3041,7 +3041,12 @@
               "cell": "765fcbb0-fa87-4e3d-9423-baaf96384e09",
               "port": "2085ab4e-fd60-4bef-b068-c5794ed876a9"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 2550,
+                "y": 710
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -3090,8 +3095,8 @@
             },
             "vertices": [
               {
-                "x": 2070,
-                "y": 650
+                "x": 2160,
+                "y": 720
               }
             ]
           },
@@ -3142,8 +3147,8 @@
             },
             "vertices": [
               {
-                "x": 2210,
-                "y": 650
+                "x": 2280,
+                "y": 770
               }
             ]
           },
@@ -3194,8 +3199,8 @@
             },
             "vertices": [
               {
-                "x": 2340,
-                "y": 630
+                "x": 2430,
+                "y": 830
               }
             ]
           },
@@ -3244,7 +3249,12 @@
               "cell": "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
               "port": "cd62a881-f823-40e9-a728-aaf977520d41"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 2490,
+                "y": 820
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -3293,8 +3303,8 @@
             },
             "vertices": [
               {
-                "x": 3070,
-                "y": 620
+                "x": 3060,
+                "y": 750
               }
             ]
           },
@@ -3343,37 +3353,7 @@
               "cell": "462ca895-0898-45f2-9f60-d34f5564bb8f",
               "port": "ee965b3d-b630-423c-8cd4-f7c29fd76f4e"
             },
-            "vertices": [],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -3422,8 +3402,8 @@
             },
             "vertices": [
               {
-                "x": 2710,
-                "y": 840
+                "x": 2650,
+                "y": 1020
               }
             ]
           },
@@ -3471,6 +3451,53 @@
             "target": {
               "cell": "ede8c310-6160-4814-9d95-91633c1f605b",
               "port": "cd62a881-f823-40e9-a728-aaf977520d41"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Inspection results",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Inspection results"
+            ],
+            "id": "779b37f8-6559-4472-96d7-3fe92f0e6f23",
+            "source": {
+              "cell": "765fcbb0-fa87-4e3d-9423-baaf96384e09",
+              "port": "2085ab4e-fd60-4bef-b068-c5794ed876a9"
+            },
+            "target": {
+              "cell": "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
+              "port": "15df4ae0-47f8-4874-a78e-f543f68cfa4a"
             },
             "vertices": []
           },
@@ -5057,7 +5084,7 @@
           },
           {
             "position": {
-              "x": 3050,
+              "x": 2809,
               "y": 350
             },
             "size": {
@@ -5166,7 +5193,7 @@
             "data": {
               "type": "tm.Store",
               "name": "Printer\ninstruction\nstorage",
-              "description": "",
+              "description": "Stores machine-readable printer instructions generated by the Slicer Server for production.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -5177,12 +5204,19 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
             "position": {
               "x": 2460,
-              "y": 490
+              "y": 570
             },
             "size": {
               "width": 60,
@@ -5302,7 +5336,7 @@
           {
             "position": {
               "x": 2809,
-              "y": 460
+              "y": 540
             },
             "size": {
               "width": 120,
@@ -5410,7 +5444,7 @@
             "data": {
               "type": "tm.Store",
               "name": "MES DB",
-              "description": "Stores production schedules, task assignments, printer instructions, machine status and production records.",
+              "description": "Stores production schedules, task assignments, machine status and quality inspection results.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -5425,8 +5459,8 @@
           },
           {
             "position": {
-              "x": 2550,
-              "y": 640
+              "x": 2660,
+              "y": 730
             },
             "size": {
               "width": 60,
@@ -5545,8 +5579,8 @@
           },
           {
             "position": {
-              "x": 2470,
-              "y": 730
+              "x": 2490,
+              "y": 920
             },
             "size": {
               "width": 60,
@@ -5665,8 +5699,8 @@
           },
           {
             "position": {
-              "x": 2630,
-              "y": 990
+              "x": 2610,
+              "y": 1110
             },
             "size": {
               "width": 60,
@@ -5785,8 +5819,8 @@
           },
           {
             "position": {
-              "x": 2460,
-              "y": 950
+              "x": 2440,
+              "y": 1110
             },
             "size": {
               "width": 60,
