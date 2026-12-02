@@ -47,11 +47,9 @@
                 "28d71835-2499-45e7-a460-a20639de1898",
                 "4e33b46b-fb9f-4a12-a2d1-66d7b215031a",
                 "46bd775f-bd5c-4a0e-a11c-4d1e60ab4b40",
-                "6cbb43b6-589f-4b93-b5f0-e2a7c5af0fbf",
                 "985c4803-665b-4310-9fb4-ec6e9441e37b",
                 "6179f364-3cf6-499b-8ae2-c038cc661064",
                 "56dfd746-93c6-40c1-ab81-53b083e6cf24",
-                "cc32cb1f-14c5-460b-8d3a-67f4b1f3cea0",
                 "5ce893f8-00f1-4511-b932-b9a7d822aef0",
                 "bfa100d2-d2c7-48e4-b0da-bbcd8f7b3124"
               ],
@@ -95,7 +93,6 @@
                 "b0f9f1a4-dccf-4f49-83c8-42c31d4ffe05",
                 "7863236f-5e5c-403a-ad05-1c7e0addd1a5",
                 "b2553a91-6e53-4212-8e6d-a797fd0626ea",
-                "1f542cb1-1daf-4f72-988e-7f4e5c079db1",
                 "7c889c34-ea2d-41b2-b833-52ea5cf6cd04",
                 "fd76a9ca-1ef1-466a-bf81-600655376d20",
                 "a3e8436b-75e2-4cf8-bc36-b94e99d7c347",
@@ -145,8 +142,7 @@
                 "83edd922-88d0-4604-a0a2-9e676325d9f5",
                 "7863236f-5e5c-403a-ad05-1c7e0addd1a5",
                 "b2553a91-6e53-4212-8e6d-a797fd0626ea",
-                "0f613603-73cb-4c44-944c-1a90f08f3b5b",
-                "bbfc462e-f4ad-4f8e-b444-8d6d6300a7b7"
+                "0f613603-73cb-4c44-944c-1a90f08f3b5b"
               ],
               "containedElements": [
                 "b40a4bb5-bb02-4b67-ac7b-685b6e7d5d3e",
@@ -456,7 +452,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -477,15 +474,60 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "d06260c1-c83e-4bd6-a07b-0161ea3a892b",
+                  "title": "Authentication Data Tampering",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker with access to the communication channel modifies authentication data in transit, potentially causing authentication failures or unauthorised account access.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 11,
+                  "score": ""
+                },
+                {
+                  "id": "9191b137-8a97-4e52-be3c-9194b18e8474",
+                  "title": "New STRIDE threat",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "Provide a description for this threat",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": true,
+                  "number": 12,
+                  "score": ""
+                },
+                {
+                  "id": "448378dd-5f3f-47e4-96d6-4f596bad97ab",
+                  "title": "Authentication Disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "Provide a description for this threat",
+                  "mitigation": "An attacker disrupts authentication communications, preventing legitimate customers from accessing the Customer Portal.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 13,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 2,
+                "informationDisclosure": 0,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Authentication"
@@ -510,7 +552,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -531,15 +574,60 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "34f74353-3ad3-4b3f-9f1d-06bb2d07b6b3",
+                  "title": "Blueprint Upload Tampering",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker with access to the communication channel modifies blueprints during transmission, potentially leading to the production of defective components.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 17,
+                  "score": ""
+                },
+                {
+                  "id": "32dfea55-857e-4ac9-943b-8778479b106c",
+                  "title": "Blueprint Disclosure",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts uploaded blueprints, potentially exposing confidential product designs and intellectual property.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 18,
+                  "score": ""
+                },
+                {
+                  "id": "0833e034-dede-4b54-b6ac-9630a65d748b",
+                  "title": "Blueprint Upload Disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts blueprint transmission, preventing customers from submitting designs and delaying production.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 19,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Blueprint upload"
@@ -564,7 +652,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -585,15 +674,60 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "b5326712-4191-43da-b1f7-36085062bacb",
+                  "title": "Order Submission Tampering",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker with access to the communication channel modifies order details, such as product quantity or manufacturing requirements, potentially causing incorrect production and material waste.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 20,
+                  "score": ""
+                },
+                {
+                  "id": "3e4f853f-a082-4f56-be4e-85d24bd0f897",
+                  "title": "Order Information Disclosure",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts production orders, exposing confidential manufacturing requirements and customer order information.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 21,
+                  "score": ""
+                },
+                {
+                  "id": "7b50cac8-25ca-4db4-9636-bbc97e3072dd",
+                  "title": "Order Submission Disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts order submission communications, preventing new production orders from being processed.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 22,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Order submission"
@@ -611,60 +745,6 @@
               {
                 "x": 2240,
                 "y": 310
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Prodution status",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ]
-            },
-            "labels": [
-              "Prodution status"
-            ],
-            "id": "6cbb43b6-589f-4b93-b5f0-e2a7c5af0fbf",
-            "source": {
-              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
-            },
-            "target": {
-              "cell": "fca1ff44-d47b-44e2-a16d-9b3d90c5c4d3",
-              "port": "fe6481fb-f45c-4dcf-a781-3dab5a73f0bf"
-            },
-            "vertices": [
-              {
-                "x": 2240,
-                "y": 350
               }
             ]
           },
@@ -1488,60 +1568,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Account recovery",
-              "description": "Exchanges recovery requests, recovery tokens, new passwords and recovery results.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ]
-            },
-            "labels": [
-              "Account recovery"
-            ],
-            "id": "cc32cb1f-14c5-460b-8d3a-67f4b1f3cea0",
-            "source": {
-              "cell": "fca1ff44-d47b-44e2-a16d-9b3d90c5c4d3",
-              "port": "fe6481fb-f45c-4dcf-a781-3dab5a73f0bf"
-            },
-            "target": {
-              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
-            },
-            "vertices": [
-              {
-                "x": 2210,
-                "y": 230
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": ""
                 },
                 "strokeDasharray": null
@@ -1580,12 +1606,7 @@
               "cell": "a7f76fbf-3eb7-45cf-9d6a-4f4e6ace2155",
               "port": "0fec2a33-498b-42cd-8416-9f0eca9e3550"
             },
-            "vertices": [
-              {
-                "x": 2250,
-                "y": 100
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -1688,12 +1709,7 @@
               "cell": "b40a4bb5-bb02-4b67-ac7b-685b6e7d5d3e",
               "port": "cd62a881-f823-40e9-a728-aaf977520d41"
             },
-            "vertices": [
-              {
-                "x": 2270,
-                "y": 460
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -1850,55 +1866,6 @@
             },
             "target": {
               "cell": "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
-              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Software management",
-              "description": "Exchanges software configurations, updates and system status.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "c1185538-359f-47b3-998a-13b35ce99ed2"
-              ]
-            },
-            "labels": [
-              "Software management"
-            ],
-            "id": "1f542cb1-1daf-4f72-988e-7f4e5c079db1",
-            "source": {
-              "cell": "1e1a907e-14b8-4ff5-a07a-0b0556cb65f7",
-              "port": "4eee8c04-52c8-4228-8909-5c5775c14499"
-            },
-            "target": {
-              "cell": "765fcbb0-fa87-4e3d-9423-baaf96384e09",
               "port": "cd62a881-f823-40e9-a728-aaf977520d41"
             },
             "vertices": []
@@ -2123,7 +2090,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Scanner maintenance",
-              "description": "Exchanges maintenance commands, calibration parameters and diagnostic data.",
+              "description": "Exchanges maintenance commands, software updates, calibration parameters and diagnostic data.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2150,60 +2117,6 @@
               "port": "cd62a881-f823-40e9-a728-aaf977520d41"
             },
             "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Equipment diagnostics",
-              "description": "Requests and retrieves equipment status and fault information.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
-              ]
-            },
-            "labels": [
-              "Equipment diagnostics"
-            ],
-            "id": "bbfc462e-f4ad-4f8e-b444-8d6d6300a7b7",
-            "source": {
-              "cell": "41d09223-f568-4106-83f3-238e831f09bb",
-              "port": "4eee8c04-52c8-4228-8909-5c5775c14499"
-            },
-            "target": {
-              "cell": "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
-              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
-            },
-            "vertices": [
-              {
-                "x": 2240,
-                "y": 740
-              }
-            ]
           },
           {
             "position": {
@@ -3837,7 +3750,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Customer\nEmail Service"
+                "text": "Email Service"
               },
               "body": {
                 "stroke": "red",
@@ -3933,7 +3846,7 @@
             "zIndex": 31,
             "data": {
               "type": "tm.Actor",
-              "name": "Customer\nEmail Service",
+              "name": "Email Service",
               "description": "External email service used by customers for account verification and recovery.",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -3966,6 +3879,6 @@
     ],
     "diagramTop": 3,
     "reviewer": "",
-    "threatTop": 10
+    "threatTop": 23
   }
 }
