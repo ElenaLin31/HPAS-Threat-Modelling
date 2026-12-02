@@ -3753,9 +3753,9 @@
                 "text": "Email Service"
               },
               "body": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
-                "strokeDasharray": null
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": "4 3"
               }
             },
             "visible": true,
@@ -3849,27 +3849,13 @@
               "name": "Email Service",
               "description": "External email service used by customers for account verification and recovery.",
               "isTrustBoundary": false,
-              "outOfScope": false,
+              "outOfScope": true,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "providesAuthentication": false,
-              "threats": [
-                {
-                  "id": "35d976b6-70ef-4c1e-ab65-87a5d00cd94c",
-                  "title": "Email Service Impersonation",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Spoofing",
-                  "description": "An attacker redirects the Customer Portal's email communications to a fake email service, potentially obtaining verification or recovery tokens and compromising customer accounts.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 6,
-                  "score": ""
-                }
-              ],
+              "threats": [],
               "threatFrequency": {
-                "spoofing": 1,
+                "spoofing": 0,
                 "repudiation": 0
               }
             }
