@@ -21,6 +21,140 @@
         "cells": [
           {
             "position": {
+              "x": 2358,
+              "y": 9.999999999995566
+            },
+            "size": {
+              "width": 610,
+              "height": 370
+            },
+            "attrs": {
+              "label": {
+                "text": "Cloud"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "05c20c8c-ccda-4457-90a8-cd469cf38e8f",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Cloud",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "28d71835-2499-45e7-a460-a20639de1898",
+                "4e33b46b-fb9f-4a12-a2d1-66d7b215031a",
+                "971c06b0-d0fe-4d08-8b77-d4565edbbc6e",
+                "46bd775f-bd5c-4a0e-a11c-4d1e60ab4b40",
+                "6cbb43b6-589f-4b93-b5f0-e2a7c5af0fbf",
+                "e5b2faa3-479d-441f-860b-e5b2daecf0af",
+                "56dfd746-93c6-40c1-ab81-53b083e6cf24",
+                "f0980fb4-a6b3-486f-a9fe-90b8b8d7c967",
+                "cc32cb1f-14c5-460b-8d3a-67f4b1f3cea0",
+                "5ce893f8-00f1-4511-b932-b9a7d822aef0",
+                "a6b54bc3-76bb-4073-a48b-daba37bcb2d3",
+                "a2c83522-a535-48fa-b4c6-ecd23a45955c",
+                "bfa100d2-d2c7-48e4-b0da-bbcd8f7b3124",
+                "83edd922-88d0-4604-a0a2-9e676325d9f5"
+              ],
+              "containedElements": [
+                "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
+                "b40a4bb5-bb02-4b67-ac7b-685b6e7d5d3e",
+                "7325039c-7468-4d08-bbb7-bd7b1baffebe",
+                "225cd445-5322-4965-9b0e-acdf88f8492f",
+                "4f48a8c6-7c15-4c4e-aa7d-7748640ad282",
+                "e9f7506b-bed1-4d7f-93f6-fc7d6845aee4"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 2358,
+              "y": 423.0000000000033
+            },
+            "size": {
+              "width": 610,
+              "height": 320
+            },
+            "attrs": {
+              "label": {
+                "text": "Shop Floor"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "7cd79e36-afa3-4d11-88da-c33432e15d40",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Shop Floor",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "e5b2faa3-479d-441f-860b-e5b2daecf0af",
+                "56dfd746-93c6-40c1-ab81-53b083e6cf24",
+                "e7ff1512-48b0-4fc4-bd89-937ef831ca2a",
+                "a7a1c754-2c4f-4f0e-a571-dee93b833177",
+                "7de077c1-a488-4375-8796-a1432ae5aabc",
+                "b0f9f1a4-dccf-4f49-83c8-42c31d4ffe05",
+                "0f613603-73cb-4c44-944c-1a90f08f3b5b",
+                "1f542cb1-1daf-4f72-988e-7f4e5c079db1",
+                "ca23f81c-0bc5-4bd2-b0a5-bd941cdb6e23",
+                "bbfc462e-f4ad-4f8e-b444-8d6d6300a7b7"
+              ],
+              "containedElements": [
+                "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
+                "2157bba5-280b-42f4-9923-63c5c99b2897",
+                "765fcbb0-fa87-4e3d-9423-baaf96384e09"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 2358,
+              "y": 780.0000000000035
+            },
+            "size": {
+              "width": 610,
+              "height": 280
+            },
+            "attrs": {
+              "label": {
+                "text": "Physical Fabrication"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "304e4aaa-741e-4ac0-b942-6d08cf289f4a",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Physical Fabrication",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "f0980fb4-a6b3-486f-a9fe-90b8b8d7c967",
+                "e7ff1512-48b0-4fc4-bd89-937ef831ca2a",
+                "a7a1c754-2c4f-4f0e-a571-dee93b833177",
+                "7de077c1-a488-4375-8796-a1432ae5aabc",
+                "b0f9f1a4-dccf-4f49-83c8-42c31d4ffe05",
+                "7c889c34-ea2d-41b2-b833-52ea5cf6cd04",
+                "fd76a9ca-1ef1-466a-bf81-600655376d20",
+                "a3e8436b-75e2-4cf8-bc36-b94e99d7c347"
+              ],
+              "containedElements": [
+                "ede8c310-6160-4814-9d95-91633c1f605b",
+                "462ca895-0898-45f2-9f60-d34f5564bb8f",
+                "18d56b55-5560-49a6-bbbe-3749b49bbddf"
+              ]
+            }
+          },
+          {
+            "position": {
               "x": 1910,
               "y": 525
             },
@@ -284,7 +418,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Credentials"
@@ -300,8 +436,8 @@
             },
             "vertices": [
               {
-                "x": 2240,
-                "y": 140
+                "x": 2220,
+                "y": 180
               }
             ]
           },
@@ -336,7 +472,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Blueprint upload"
@@ -352,7 +490,7 @@
             },
             "vertices": [
               {
-                "x": 2240,
+                "x": 2230,
                 "y": 260
               }
             ]
@@ -388,7 +526,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Authentication result"
@@ -404,8 +544,8 @@
             },
             "vertices": [
               {
-                "x": 2240,
-                "y": 200
+                "x": 2230,
+                "y": 210
               }
             ]
           },
@@ -440,7 +580,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Order submit"
@@ -492,7 +634,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Prodution status"
@@ -826,7 +970,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f",
+                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+              ]
             },
             "labels": [
               "Production ready notification"
@@ -873,7 +1020,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f",
+                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+              ]
             },
             "labels": [
               "Order retrieval and status update"
@@ -889,8 +1039,8 @@
             },
             "vertices": [
               {
-                "x": 2980,
-                "y": 590
+                "x": 3020,
+                "y": 580
               }
             ]
           },
@@ -972,7 +1122,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f",
+                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+              ]
             },
             "labels": [
               "Instruction retrieval"
@@ -989,7 +1142,7 @@
             "vertices": [
               {
                 "x": 3050,
-                "y": 690
+                "y": 740
               }
             ]
           },
@@ -1087,8 +1240,8 @@
             },
             "vertices": [
               {
-                "x": 2590,
-                "y": 990
+                "x": 2620,
+                "y": 1000
               }
             ]
           },
@@ -1123,7 +1276,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "7cd79e36-afa3-4d11-88da-c33432e15d40",
+                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+              ]
             },
             "labels": [
               "Task assignment"
@@ -1139,7 +1295,7 @@
             },
             "vertices": [
               {
-                "x": 2430,
+                "x": 2560,
                 "y": 760
               }
             ]
@@ -1175,7 +1331,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "7cd79e36-afa3-4d11-88da-c33432e15d40",
+                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+              ]
             },
             "labels": [
               "Production commands"
@@ -1191,7 +1350,7 @@
             },
             "vertices": [
               {
-                "x": 2570,
+                "x": 2670,
                 "y": 710
               }
             ]
@@ -1227,7 +1386,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "7cd79e36-afa3-4d11-88da-c33432e15d40",
+                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+              ]
             },
             "labels": [
               "Machine status"
@@ -1243,8 +1405,8 @@
             },
             "vertices": [
               {
-                "x": 2690,
-                "y": 760
+                "x": 2770,
+                "y": 750
               }
             ]
           },
@@ -1279,7 +1441,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "7cd79e36-afa3-4d11-88da-c33432e15d40",
+                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+              ]
             },
             "labels": [
               "Production progress"
@@ -1295,8 +1460,8 @@
             },
             "vertices": [
               {
-                "x": 2810,
-                "y": 740
+                "x": 2860,
+                "y": 780
               }
             ]
           },
@@ -1331,7 +1496,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Account recovery"
@@ -1347,8 +1514,8 @@
             },
             "vertices": [
               {
-                "x": 2230,
-                "y": 80
+                "x": 2220,
+                "y": 140
               }
             ]
           },
@@ -1383,7 +1550,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Recovery email request"
@@ -1400,7 +1569,7 @@
             "vertices": [
               {
                 "x": 2270,
-                "y": -70
+                "y": 30
               }
             ]
           },
@@ -1435,7 +1604,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Verification token"
@@ -1451,8 +1622,8 @@
             },
             "vertices": [
               {
-                "x": 2230,
-                "y": -24
+                "x": 2240,
+                "y": 70
               }
             ]
           },
@@ -1487,7 +1658,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Email delivery status"
@@ -1503,8 +1676,8 @@
             },
             "vertices": [
               {
-                "x": 2190,
-                "y": 20
+                "x": 2230,
+                "y": 100
               }
             ]
           },
@@ -1539,7 +1712,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Account and system management"
@@ -1553,7 +1728,12 @@
               "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
               "port": "15df4ae0-47f8-4874-a78e-f543f68cfa4a"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 2210,
+                "y": 440
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -1586,7 +1766,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+              ]
             },
             "labels": [
               "Server management"
@@ -1600,7 +1782,12 @@
               "cell": "b40a4bb5-bb02-4b67-ac7b-685b6e7d5d3e",
               "port": "cd62a881-f823-40e9-a728-aaf977520d41"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 2270,
+                "y": 460
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -1649,7 +1836,7 @@
             },
             "vertices": [
               {
-                "x": 2440,
+                "x": 2500,
                 "y": 620
               }
             ]
@@ -1701,8 +1888,8 @@
             },
             "vertices": [
               {
-                "x": 2360,
-                "y": 620
+                "x": 2420,
+                "y": 610
               }
             ]
           },
@@ -1737,7 +1924,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+              ]
             },
             "labels": [
               "System management"
@@ -1784,7 +1973,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+              ]
             },
             "labels": [
               "Software management"
@@ -1878,7 +2069,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+              ]
             },
             "labels": [
               "Powder system maintenance"
@@ -1895,7 +2088,7 @@
             "vertices": [
               {
                 "x": 2220,
-                "y": 1060
+                "y": 1040
               }
             ]
           },
@@ -1930,7 +2123,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+              ]
             },
             "labels": [
               "Sensor calibration"
@@ -1977,7 +2172,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+              ]
             },
             "labels": [
               "Printer maintenance"
@@ -2024,7 +2221,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+              ]
             },
             "labels": [
               "Scanner maintenance"
@@ -2071,7 +2270,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+              ]
             },
             "labels": [
               "Equipment diagnostic"
@@ -2095,7 +2296,7 @@
           {
             "position": {
               "x": 1910,
-              "y": 150
+              "y": 250
             },
             "size": {
               "width": 112.5,
@@ -2452,7 +2653,7 @@
           {
             "position": {
               "x": 2799,
-              "y": -30
+              "y": 40
             },
             "size": {
               "width": 120,
@@ -2576,7 +2777,7 @@
           {
             "position": {
               "x": 2799,
-              "y": 150
+              "y": 200
             },
             "size": {
               "width": 120,
@@ -2700,7 +2901,7 @@
           {
             "position": {
               "x": 2799,
-              "y": 60
+              "y": 120
             },
             "size": {
               "width": 120,
@@ -2824,7 +3025,7 @@
           {
             "position": {
               "x": 2799,
-              "y": 250
+              "y": 280
             },
             "size": {
               "width": 120,
@@ -2948,7 +3149,7 @@
           {
             "position": {
               "x": 2450,
-              "y": 510
+              "y": 475
             },
             "size": {
               "width": 60,
@@ -3068,7 +3269,7 @@
           {
             "position": {
               "x": 2799,
-              "y": 510
+              "y": 475
             },
             "size": {
               "width": 120,
@@ -3191,8 +3392,8 @@
           },
           {
             "position": {
-              "x": 2330,
-              "y": 650
+              "x": 2390,
+              "y": 660
             },
             "size": {
               "width": 60,
@@ -3311,8 +3512,8 @@
           },
           {
             "position": {
-              "x": 2450,
-              "y": 890
+              "x": 2530,
+              "y": 860
             },
             "size": {
               "width": 60,
@@ -3431,8 +3632,8 @@
           },
           {
             "position": {
-              "x": 2520,
-              "y": 1070
+              "x": 2710,
+              "y": 990
             },
             "size": {
               "width": 60,
@@ -3551,8 +3752,8 @@
           },
           {
             "position": {
-              "x": 2380,
-              "y": 1020
+              "x": 2420,
+              "y": 960
             },
             "size": {
               "width": 60,
@@ -3672,7 +3873,7 @@
           {
             "position": {
               "x": 1910,
-              "y": -54
+              "y": 70
             },
             "size": {
               "width": 112.5,
