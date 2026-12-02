@@ -1543,7 +1543,12 @@
               "cell": "a7f76fbf-3eb7-45cf-9d6a-4f4e6ace2155",
               "port": "0fec2a33-498b-42cd-8416-9f0eca9e3550"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 2310,
+                "y": -20
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -1566,7 +1571,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Verification token",
-              "description": "",
+              "description": "Provides a token to verify the customer account.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1589,6 +1594,157 @@
             "target": {
               "cell": "a7f76fbf-3eb7-45cf-9d6a-4f4e6ace2155",
               "port": "0fec2a33-498b-42cd-8416-9f0eca9e3550"
+            },
+            "vertices": [
+              {
+                "x": 2250,
+                "y": 30
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Email delivery status",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Email delivery status"
+            ],
+            "id": "a2c83522-a535-48fa-b4c6-ecd23a45955c",
+            "source": {
+              "cell": "a7f76fbf-3eb7-45cf-9d6a-4f4e6ace2155",
+              "port": "0fec2a33-498b-42cd-8416-9f0eca9e3550"
+            },
+            "target": {
+              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
+              "port": "2085ab4e-fd60-4bef-b068-c5794ed876a9"
+            },
+            "vertices": [
+              {
+                "x": 2200,
+                "y": 80
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Account and system management",
+              "description": "Exchanges account management data, system configurations and activity logs.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Account and system management"
+            ],
+            "id": "bfa100d2-d2c7-48e4-b0da-bbcd8f7b3124",
+            "source": {
+              "cell": "1e1a907e-14b8-4ff5-a07a-0b0556cb65f7",
+              "port": "4eee8c04-52c8-4228-8909-5c5775c14499"
+            },
+            "target": {
+              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
+              "port": "15df4ae0-47f8-4874-a78e-f543f68cfa4a"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "49b354f6-2051-4e7d-b489-0a7cf2643f29",
+            "source": {
+              "cell": "1e1a907e-14b8-4ff5-a07a-0b0556cb65f7",
+              "port": "4eee8c04-52c8-4228-8909-5c5775c14499"
+            },
+            "target": {
+              "cell": "b40a4bb5-bb02-4b67-ac7b-685b6e7d5d3e",
+              "port": "2085ab4e-fd60-4bef-b068-c5794ed876a9"
             },
             "vertices": []
           },
@@ -1832,7 +1988,7 @@
           {
             "position": {
               "x": 2460,
-              "y": 360
+              "y": 380
             },
             "size": {
               "width": 60,
