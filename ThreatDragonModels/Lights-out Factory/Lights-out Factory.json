@@ -21,118 +21,71 @@
         "cells": [
           {
             "position": {
-              "x": 2358,
-              "y": 9.999999999995566
+              "x": 2342,
+              "y": 20.000000000001364
             },
             "size": {
-              "width": 610,
-              "height": 370
+              "width": 630,
+              "height": 250
             },
             "attrs": {
               "label": {
-                "text": "Cloud"
+                "text": "IT Zone"
               }
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "05c20c8c-ccda-4457-90a8-cd469cf38e8f",
+            "id": "91e517b9-bf14-4aad-ac93-bf56a5894b8a",
             "zIndex": -1,
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "Cloud",
+              "name": "IT Zone",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
                 "28d71835-2499-45e7-a460-a20639de1898",
                 "4e33b46b-fb9f-4a12-a2d1-66d7b215031a",
-                "971c06b0-d0fe-4d08-8b77-d4565edbbc6e",
                 "46bd775f-bd5c-4a0e-a11c-4d1e60ab4b40",
                 "6cbb43b6-589f-4b93-b5f0-e2a7c5af0fbf",
-                "e5b2faa3-479d-441f-860b-e5b2daecf0af",
+                "985c4803-665b-4310-9fb4-ec6e9441e37b",
+                "6179f364-3cf6-499b-8ae2-c038cc661064",
                 "56dfd746-93c6-40c1-ab81-53b083e6cf24",
-                "f0980fb4-a6b3-486f-a9fe-90b8b8d7c967",
                 "cc32cb1f-14c5-460b-8d3a-67f4b1f3cea0",
                 "5ce893f8-00f1-4511-b932-b9a7d822aef0",
                 "a6b54bc3-76bb-4073-a48b-daba37bcb2d3",
                 "a2c83522-a535-48fa-b4c6-ecd23a45955c",
-                "bfa100d2-d2c7-48e4-b0da-bbcd8f7b3124",
-                "83edd922-88d0-4604-a0a2-9e676325d9f5"
+                "bfa100d2-d2c7-48e4-b0da-bbcd8f7b3124"
               ],
               "containedElements": [
                 "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-                "b40a4bb5-bb02-4b67-ac7b-685b6e7d5d3e",
                 "7325039c-7468-4d08-bbb7-bd7b1baffebe",
                 "225cd445-5322-4965-9b0e-acdf88f8492f",
-                "4f48a8c6-7c15-4c4e-aa7d-7748640ad282",
-                "e9f7506b-bed1-4d7f-93f6-fc7d6845aee4"
+                "4f48a8c6-7c15-4c4e-aa7d-7748640ad282"
               ]
             }
           },
           {
             "position": {
-              "x": 2358,
-              "y": 423.0000000000033
+              "x": 2347,
+              "y": 730
             },
             "size": {
-              "width": 610,
-              "height": 320
+              "width": 620,
+              "height": 370
             },
             "attrs": {
               "label": {
-                "text": "Shop Floor"
+                "text": "OT Zone"
               }
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "7cd79e36-afa3-4d11-88da-c33432e15d40",
+            "id": "c1185538-359f-47b3-998a-13b35ce99ed2",
             "zIndex": -1,
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "Shop Floor",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [
-                "e5b2faa3-479d-441f-860b-e5b2daecf0af",
-                "56dfd746-93c6-40c1-ab81-53b083e6cf24",
-                "e7ff1512-48b0-4fc4-bd89-937ef831ca2a",
-                "a7a1c754-2c4f-4f0e-a571-dee93b833177",
-                "7de077c1-a488-4375-8796-a1432ae5aabc",
-                "b0f9f1a4-dccf-4f49-83c8-42c31d4ffe05",
-                "0f613603-73cb-4c44-944c-1a90f08f3b5b",
-                "1f542cb1-1daf-4f72-988e-7f4e5c079db1",
-                "ca23f81c-0bc5-4bd2-b0a5-bd941cdb6e23",
-                "bbfc462e-f4ad-4f8e-b444-8d6d6300a7b7"
-              ],
-              "containedElements": [
-                "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
-                "2157bba5-280b-42f4-9923-63c5c99b2897",
-                "765fcbb0-fa87-4e3d-9423-baaf96384e09"
-              ]
-            }
-          },
-          {
-            "position": {
-              "x": 2358,
-              "y": 780.0000000000035
-            },
-            "size": {
-              "width": 610,
-              "height": 280
-            },
-            "attrs": {
-              "label": {
-                "text": "Physical Fabrication"
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
-            "id": "304e4aaa-741e-4ac0-b942-6d08cf289f4a",
-            "zIndex": -1,
-            "data": {
-              "type": "tm.BoundaryBox",
-              "name": "Physical Fabrication",
+              "name": "OT Zone",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -142,14 +95,66 @@
                 "a7a1c754-2c4f-4f0e-a571-dee93b833177",
                 "7de077c1-a488-4375-8796-a1432ae5aabc",
                 "b0f9f1a4-dccf-4f49-83c8-42c31d4ffe05",
+                "7863236f-5e5c-403a-ad05-1c7e0addd1a5",
+                "b2553a91-6e53-4212-8e6d-a797fd0626ea",
+                "1f542cb1-1daf-4f72-988e-7f4e5c079db1",
                 "7c889c34-ea2d-41b2-b833-52ea5cf6cd04",
                 "fd76a9ca-1ef1-466a-bf81-600655376d20",
-                "a3e8436b-75e2-4cf8-bc36-b94e99d7c347"
+                "a3e8436b-75e2-4cf8-bc36-b94e99d7c347",
+                "ca23f81c-0bc5-4bd2-b0a5-bd941cdb6e23"
               ],
               "containedElements": [
+                "765fcbb0-fa87-4e3d-9423-baaf96384e09",
                 "ede8c310-6160-4814-9d95-91633c1f605b",
                 "462ca895-0898-45f2-9f60-d34f5564bb8f",
                 "18d56b55-5560-49a6-bbbe-3749b49bbddf"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 2342,
+              "y": 295.0000000000003
+            },
+            "size": {
+              "width": 630,
+              "height": 330
+            },
+            "attrs": {
+              "label": {
+                "text": "Integration Zone"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "3519240f-8cdc-4a76-9470-7381a3c6aecd",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Integration Zone",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "985c4803-665b-4310-9fb4-ec6e9441e37b",
+                "6179f364-3cf6-499b-8ae2-c038cc661064",
+                "56dfd746-93c6-40c1-ab81-53b083e6cf24",
+                "f0980fb4-a6b3-486f-a9fe-90b8b8d7c967",
+                "e7ff1512-48b0-4fc4-bd89-937ef831ca2a",
+                "a7a1c754-2c4f-4f0e-a571-dee93b833177",
+                "7de077c1-a488-4375-8796-a1432ae5aabc",
+                "b0f9f1a4-dccf-4f49-83c8-42c31d4ffe05",
+                "83edd922-88d0-4604-a0a2-9e676325d9f5",
+                "7863236f-5e5c-403a-ad05-1c7e0addd1a5",
+                "b2553a91-6e53-4212-8e6d-a797fd0626ea",
+                "0f613603-73cb-4c44-944c-1a90f08f3b5b",
+                "bbfc462e-f4ad-4f8e-b444-8d6d6300a7b7"
+              ],
+              "containedElements": [
+                "b40a4bb5-bb02-4b67-ac7b-685b6e7d5d3e",
+                "e9f7506b-bed1-4d7f-93f6-fc7d6845aee4",
+                "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
+                "2157bba5-280b-42f4-9923-63c5c99b2897"
               ]
             }
           },
@@ -167,8 +172,8 @@
                 "text": "Factory\nAdministrator"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -265,9 +270,40 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "a767ed6e-060f-4789-a023-218fd4e01687",
+                  "title": "Administrator Impersoonation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "An attacker uses stolen administrator credentials to impersonate a legitimate administrator, gaining unauthorised access to system configurations and potentially disrupting production.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 7,
+                  "score": ""
+                },
+                {
+                  "id": "fbd384f9-24b1-4acd-893c-90eee7bc6e98",
+                  "title": "Administrative Action Reputation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "An authenticated administrator denies having modified system configurations or performed software updates, exploiting insufficient audit records and causing loss of accountability.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 1
+              }
             }
           },
           {
@@ -284,8 +320,8 @@
                 "text": "Maintenance\nTechnician"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -382,9 +418,40 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "013aa9d2-5c6c-488b-a119-b179e23d24da",
+                  "title": "Maintenance Technician Impersonation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "An attacker uses stolen maintenance credentials or access badges to impersonate a legitimate technician, gaining unauthorised access to equipment and potentially disrupting production or damaging machinery.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 9,
+                  "score": ""
+                },
+                {
+                  "id": "4e737fd8-39ed-4808-9792-51e101c25025",
+                  "title": "Maintenance Action Repudiation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "An authorised technician denies having performed equipment maintenance, firmware updates or calibration changes, exploiting insufficient audit records and causing loss of accountability.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 10,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 1
+              }
             }
           },
           {
@@ -396,7 +463,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -407,23 +474,23 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Credentials",
-              "description": "",
+              "name": "Account verification",
+              "description": "Exchanges verification tokens and verification results.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
-              "Credentials"
+              "Account verification"
             ],
             "id": "28d71835-2499-45e7-a460-a20639de1898",
             "source": {
@@ -436,7 +503,7 @@
             },
             "vertices": [
               {
-                "x": 2220,
+                "x": 2250,
                 "y": 180
               }
             ]
@@ -473,7 +540,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
@@ -515,60 +582,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Authentication result",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
-              ]
-            },
-            "labels": [
-              "Authentication result"
-            ],
-            "id": "971c06b0-d0fe-4d08-8b77-d4565edbbc6e",
-            "source": {
-              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
-            },
-            "target": {
-              "cell": "fca1ff44-d47b-44e2-a16d-9b3d90c5c4d3",
-              "port": "fe6481fb-f45c-4dcf-a781-3dab5a73f0bf"
-            },
-            "vertices": [
-              {
-                "x": 2230,
-                "y": 210
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Order submit",
               "description": "",
               "outOfScope": false,
@@ -581,7 +594,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
@@ -635,7 +648,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
@@ -688,7 +701,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
+              ]
             },
             "labels": [
               "Slicing request"
@@ -876,7 +892,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
+              ]
             },
             "labels": [
               "Blueprint retrieval"
@@ -970,10 +989,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f",
-                "7cd79e36-afa3-4d11-88da-c33432e15d40"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Production ready notification"
@@ -1021,8 +1037,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f",
-                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -1039,8 +1055,8 @@
             },
             "vertices": [
               {
-                "x": 3020,
-                "y": 580
+                "x": 2940,
+                "y": 600
               }
             ]
           },
@@ -1123,8 +1139,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f",
-                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+                "c1185538-359f-47b3-998a-13b35ce99ed2",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -1277,8 +1293,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "7cd79e36-afa3-4d11-88da-c33432e15d40",
-                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+                "c1185538-359f-47b3-998a-13b35ce99ed2",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -1332,8 +1348,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "7cd79e36-afa3-4d11-88da-c33432e15d40",
-                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+                "c1185538-359f-47b3-998a-13b35ce99ed2",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -1387,8 +1403,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "7cd79e36-afa3-4d11-88da-c33432e15d40",
-                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+                "c1185538-359f-47b3-998a-13b35ce99ed2",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -1442,8 +1458,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "7cd79e36-afa3-4d11-88da-c33432e15d40",
-                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+                "c1185538-359f-47b3-998a-13b35ce99ed2",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -1474,7 +1490,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -1486,18 +1502,18 @@
             "data": {
               "type": "tm.Flow",
               "name": "Account recovery",
-              "description": "",
+              "description": "Exchanges recovery requests, recovery tokens, new passwords and recovery results.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
@@ -1514,8 +1530,8 @@
             },
             "vertices": [
               {
-                "x": 2220,
-                "y": 140
+                "x": 2210,
+                "y": 230
               }
             ]
           },
@@ -1539,8 +1555,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Recovery email request",
-              "description": "",
+              "name": "Recovery email ",
+              "description": "Sends an account recovery link to the customer's registered email address.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1551,11 +1567,11 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
-              "Recovery email request"
+              "Recovery email "
             ],
             "id": "5ce893f8-00f1-4511-b932-b9a7d822aef0",
             "source": {
@@ -1568,8 +1584,8 @@
             },
             "vertices": [
               {
-                "x": 2270,
-                "y": 30
+                "x": 2250,
+                "y": 100
               }
             ]
           },
@@ -1593,8 +1609,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Verification token",
-              "description": "Provides a token to verify the customer account.",
+              "name": "Verification mail",
+              "description": "Sends an account verification link to the customer's email address.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1605,11 +1621,11 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
-              "Verification token"
+              "Verification mail"
             ],
             "id": "a6b54bc3-76bb-4073-a48b-daba37bcb2d3",
             "source": {
@@ -1622,8 +1638,8 @@
             },
             "vertices": [
               {
-                "x": 2240,
-                "y": 70
+                "x": 2250,
+                "y": 60
               }
             ]
           },
@@ -1659,7 +1675,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
@@ -1676,8 +1692,8 @@
             },
             "vertices": [
               {
-                "x": 2230,
-                "y": 100
+                "x": 2220,
+                "y": 130
               }
             ]
           },
@@ -1713,7 +1729,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ]
             },
             "labels": [
@@ -1767,7 +1783,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "05c20c8c-ccda-4457-90a8-cd469cf38e8f"
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -1820,7 +1836,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "c1185538-359f-47b3-998a-13b35ce99ed2",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
+              ]
             },
             "labels": [
               "Inspection results"
@@ -1836,8 +1855,8 @@
             },
             "vertices": [
               {
-                "x": 2500,
-                "y": 620
+                "x": 2480,
+                "y": 630
               }
             ]
           },
@@ -1872,7 +1891,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "c1185538-359f-47b3-998a-13b35ce99ed2",
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
+              ]
             },
             "labels": [
               "Inspection request"
@@ -1925,7 +1947,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -1974,7 +1996,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+                "c1185538-359f-47b3-998a-13b35ce99ed2"
               ]
             },
             "labels": [
@@ -2070,7 +2092,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+                "c1185538-359f-47b3-998a-13b35ce99ed2"
               ]
             },
             "labels": [
@@ -2124,7 +2146,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+                "c1185538-359f-47b3-998a-13b35ce99ed2"
               ]
             },
             "labels": [
@@ -2173,7 +2195,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "304e4aaa-741e-4ac0-b942-6d08cf289f4a"
+                "c1185538-359f-47b3-998a-13b35ce99ed2"
               ]
             },
             "labels": [
@@ -2222,7 +2244,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+                "c1185538-359f-47b3-998a-13b35ce99ed2"
               ]
             },
             "labels": [
@@ -2271,7 +2293,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "7cd79e36-afa3-4d11-88da-c33432e15d40"
+                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
               ]
             },
             "labels": [
@@ -2288,8 +2310,8 @@
             },
             "vertices": [
               {
-                "x": 2210,
-                "y": 700
+                "x": 2240,
+                "y": 740
               }
             ]
           },
@@ -2307,8 +2329,8 @@
                 "text": "Customer"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -2405,23 +2427,67 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "8d058818-4316-4d01-87f2-f525b39535f9",
+                  "title": "Customer Impersonation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "An attacker uses stolen customer credentials to impersonate a legitimate customer, gaining unauthorised access to blueprints and orders and potentially submitting fraudulent production orders.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": ""
+                },
+                {
+                  "id": "d183604a-904c-4e56-a213-bd937dc3c6ff",
+                  "title": "Account Recovery Abuse",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "An attacker with access to a customer's recovery token or registered email account abuses the account recovery mechanism to take over the account, potentially locking out the legitimate customer and performing unauthorised production activities.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": ""
+                },
+                {
+                  "id": "7998ba85-5f3a-46f6-83a7-4bbbdf780962",
+                  "title": "Order and Blueprint Repudiation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "An authenticated customer denies having submitted a production order or uploaded a blueprint, exploiting insufficient audit records and causing disputes and loss of accountability.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 4,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 6,
+                "repudiation": 1
+              }
             }
           },
           {
             "position": {
               "x": 2450,
-              "y": 130
+              "y": 120
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 70,
+              "height": 70
             },
             "attrs": {
               "text": {
-                "text": "CP"
+                "text": "Customer\nPortal"
               },
               "body": {
                 "stroke": "#333333",
@@ -2517,7 +2583,7 @@
             "id": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
             "data": {
               "type": "tm.Process",
-              "name": "CP",
+              "name": "Customer\nPortal",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2532,8 +2598,8 @@
           },
           {
             "position": {
-              "x": 2450,
-              "y": 280
+              "x": 2455,
+              "y": 360
             },
             "size": {
               "width": 60,
@@ -2541,7 +2607,7 @@
             },
             "attrs": {
               "text": {
-                "text": "SS"
+                "text": "Slicer\nServer"
               },
               "body": {
                 "stroke": "#333333",
@@ -2637,7 +2703,7 @@
             "id": "b40a4bb5-bb02-4b67-ac7b-685b6e7d5d3e",
             "data": {
               "type": "tm.Process",
-              "name": "SS",
+              "name": "Slicer\nServer",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -3025,7 +3091,7 @@
           {
             "position": {
               "x": 2799,
-              "y": 280
+              "y": 310
             },
             "size": {
               "width": 120,
@@ -3148,16 +3214,16 @@
           },
           {
             "position": {
-              "x": 2450,
-              "y": 475
+              "x": 2470,
+              "y": 480
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 110,
+              "height": 120
             },
             "attrs": {
               "text": {
-                "text": "MES"
+                "text": "Manufacturing\nExecution\nSystem"
               },
               "body": {
                 "stroke": "#333333",
@@ -3253,7 +3319,7 @@
             "id": "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
             "data": {
               "type": "tm.Process",
-              "name": "MES",
+              "name": "Manufacturing\nExecution\nSystem",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -3269,7 +3335,7 @@
           {
             "position": {
               "x": 2799,
-              "y": 475
+              "y": 455
             },
             "size": {
               "width": 120,
@@ -3392,16 +3458,16 @@
           },
           {
             "position": {
-              "x": 2390,
-              "y": 660
+              "x": 2410,
+              "y": 780
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 70,
+              "height": 70
             },
             "attrs": {
               "text": {
-                "text": "QCS"
+                "text": "Quality\nControl\nScanner"
               },
               "body": {
                 "stroke": "#333333",
@@ -3497,7 +3563,7 @@
             "id": "765fcbb0-fa87-4e3d-9423-baaf96384e09",
             "data": {
               "type": "tm.Process",
-              "name": "QCS",
+              "name": "Quality\nControl\nScanner",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -3632,16 +3698,16 @@
           },
           {
             "position": {
-              "x": 2710,
-              "y": 990
+              "x": 2730,
+              "y": 980
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 90,
+              "height": 90
             },
             "attrs": {
               "text": {
-                "text": "PMS"
+                "text": "Powder\nManagement\nSystem"
               },
               "body": {
                 "stroke": "#333333",
@@ -3737,7 +3803,7 @@
             "zIndex": 29,
             "data": {
               "type": "tm.Process",
-              "name": "PMS",
+              "name": "Powder\nManagement\nSystem",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -3756,12 +3822,12 @@
               "y": 960
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 70,
+              "height": 70
             },
             "attrs": {
               "text": {
-                "text": "TS"
+                "text": "Thermal\nSensor"
               },
               "body": {
                 "stroke": "#333333",
@@ -3857,7 +3923,7 @@
             "zIndex": 30,
             "data": {
               "type": "tm.Process",
-              "name": "TS",
+              "name": "Thermal\nSensor",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -3881,11 +3947,11 @@
             },
             "attrs": {
               "text": {
-                "text": "Email service"
+                "text": "Customer\nEmail Service"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3977,14 +4043,32 @@
             "zIndex": 31,
             "data": {
               "type": "tm.Actor",
-              "name": "Email service",
-              "description": "",
+              "name": "Customer\nEmail Service",
+              "description": "External email service used by customers for account verification and recovery.",
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "35d976b6-70ef-4c1e-ab65-87a5d00cd94c",
+                  "title": "Email Service Impersonation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "An attacker redirects the Customer Portal's email communications to a fake email service, potentially obtaining verification or recovery tokens and compromising customer accounts.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
             }
           }
         ]
@@ -3992,6 +4076,6 @@
     ],
     "diagramTop": 3,
     "reviewer": "",
-    "threatTop": 0
+    "threatTop": 10
   }
 }
