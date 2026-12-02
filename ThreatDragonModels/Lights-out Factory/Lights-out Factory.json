@@ -53,8 +53,6 @@
                 "56dfd746-93c6-40c1-ab81-53b083e6cf24",
                 "cc32cb1f-14c5-460b-8d3a-67f4b1f3cea0",
                 "5ce893f8-00f1-4511-b932-b9a7d822aef0",
-                "a6b54bc3-76bb-4073-a48b-daba37bcb2d3",
-                "a2c83522-a535-48fa-b4c6-ecd23a45955c",
                 "bfa100d2-d2c7-48e4-b0da-bbcd8f7b3124"
               ],
               "containedElements": [
@@ -474,8 +472,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Account verification",
-              "description": "Exchanges verification tokens and verification results.",
+              "name": "Authentication",
+              "description": "Exchanges registration data, credentials, verification tokens and authentication results.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -490,7 +488,7 @@
               ]
             },
             "labels": [
-              "Account verification"
+              "Authentication"
             ],
             "id": "28d71835-2499-45e7-a460-a20639de1898",
             "source": {
@@ -582,7 +580,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Order submit",
+              "name": "Order submission",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -598,7 +596,7 @@
               ]
             },
             "labels": [
-              "Order submit"
+              "Order submission"
             ],
             "id": "46bd775f-bd5c-4a0e-a11c-4d1e60ab4b40",
             "source": {
@@ -1555,8 +1553,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Recovery email ",
-              "description": "Sends an account recovery link to the customer's registered email address.",
+              "name": "Account security emails",
+              "description": "Sends account verification and recovery links.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1571,7 +1569,7 @@
               ]
             },
             "labels": [
-              "Recovery email "
+              "Account security emails"
             ],
             "id": "5ce893f8-00f1-4511-b932-b9a7d822aef0",
             "source": {
@@ -1586,114 +1584,6 @@
               {
                 "x": 2250,
                 "y": 100
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Verification mail",
-              "description": "Sends an account verification link to the customer's email address.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ]
-            },
-            "labels": [
-              "Verification mail"
-            ],
-            "id": "a6b54bc3-76bb-4073-a48b-daba37bcb2d3",
-            "source": {
-              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-              "port": "2085ab4e-fd60-4bef-b068-c5794ed876a9"
-            },
-            "target": {
-              "cell": "a7f76fbf-3eb7-45cf-9d6a-4f4e6ace2155",
-              "port": "0fec2a33-498b-42cd-8416-9f0eca9e3550"
-            },
-            "vertices": [
-              {
-                "x": 2250,
-                "y": 60
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Email delivery status",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ]
-            },
-            "labels": [
-              "Email delivery status"
-            ],
-            "id": "a2c83522-a535-48fa-b4c6-ecd23a45955c",
-            "source": {
-              "cell": "a7f76fbf-3eb7-45cf-9d6a-4f4e6ace2155",
-              "port": "0fec2a33-498b-42cd-8416-9f0eca9e3550"
-            },
-            "target": {
-              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-              "port": "2085ab4e-fd60-4bef-b068-c5794ed876a9"
-            },
-            "vertices": [
-              {
-                "x": 2220,
-                "y": 130
               }
             ]
           },
@@ -2281,7 +2171,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Equipment diagnostic",
+              "name": "Equipment diagnostics",
               "description": "Requests and retrieves equipment status and fault information.",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2297,7 +2187,7 @@
               ]
             },
             "labels": [
-              "Equipment diagnostic"
+              "Equipment diagnostics"
             ],
             "id": "bbfc462e-f4ad-4f8e-b444-8d6d6300a7b7",
             "source": {
