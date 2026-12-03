@@ -456,19 +456,6 @@
               "protocol": "",
               "threats": [
                 {
-                  "id": "64dd06f3-474c-4a95-933b-19dbc063eac2",
-                  "title": "Authentication Data Tampering",
-                  "status": "Open",
-                  "severity": "Medium",
-                  "type": "Tampering",
-                  "description": "An attacker modifies authentication data during transmission, potentially causing authentication failures or interfering with the authentication process.",
-                  "mitigation": "Use TLS to protect the integrity of authentication data during transmission.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 37,
-                  "score": ""
-                },
-                {
                   "id": "6ba17337-0228-4f7d-a9f9-6022a4816262",
                   "title": "Authentication Data Interception",
                   "status": "Open",
@@ -500,7 +487,7 @@
                 "572d9d23-2777-4559-aaa2-00f433fe35bb"
               ],
               "threatFrequency": {
-                "tampering": 1,
+                "tampering": 0,
                 "informationDisclosure": 1,
                 "denialOfService": 1
               }
@@ -557,19 +544,6 @@
               "protocol": "",
               "threats": [
                 {
-                  "id": "e8cfd003-c363-4df7-a6d8-1a49e15ee83e",
-                  "title": "Authentication Response Tampering",
-                  "status": "Open",
-                  "severity": "Medium",
-                  "type": "Tampering",
-                  "description": "An attacker modifies the authentication response during transmission, potentially interfering with session establishment or providing incorrect authentication results to the customer.",
-                  "mitigation": "Use TLS to protect authentication responses and validate session information on the server side.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 40,
-                  "score": ""
-                },
-                {
                   "id": "bda2dfb0-530c-4e31-873b-211ef55481e2",
                   "title": "Session Token Interception",
                   "status": "Open",
@@ -581,19 +555,6 @@
                   "new": false,
                   "number": 41,
                   "score": ""
-                },
-                {
-                  "id": "f9c2f038-97b9-4d07-8439-10020fb0262a",
-                  "title": "Authentication Response Disruption",
-                  "status": "Open",
-                  "severity": "Medium",
-                  "type": "Denial of service",
-                  "description": "An attacker blocks or disrupts authentication responses, preventing customers from completing the login process.",
-                  "mitigation": "Implement network monitoring, DDoS protection and appropriate connection recovery mechanisms.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 42,
-                  "score": ""
                 }
               ],
               "trustBoundaryIds": [
@@ -601,9 +562,9 @@
                 "572d9d23-2777-4559-aaa2-00f433fe35bb"
               ],
               "threatFrequency": {
-                "tampering": 1,
+                "tampering": 0,
                 "informationDisclosure": 1,
-                "denialOfService": 1
+                "denialOfService": 0
               }
             },
             "labels": [
@@ -778,19 +739,6 @@
                   "new": false,
                   "number": 47,
                   "score": ""
-                },
-                {
-                  "id": "567172de-2a9f-441a-b75e-32888a032abb",
-                  "title": "Manufacturing Request Disruption",
-                  "status": "Open",
-                  "severity": "Medium",
-                  "type": "Denial of service",
-                  "description": "An attacker disrupts the transmission of manufacturing requests, preventing new production jobs from being submitted to the factory.",
-                  "mitigation": "Implement DDoS protection, network monitoring and reliable request retry mechanisms.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 48,
-                  "score": ""
                 }
               ],
               "trustBoundaryIds": [
@@ -800,7 +748,7 @@
               "threatFrequency": {
                 "tampering": 1,
                 "informationDisclosure": 1,
-                "denialOfService": 1
+                "denialOfService": 0
               }
             },
             "labels": [
@@ -820,7 +768,17 @@
                 "x": 340,
                 "y": 150
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
