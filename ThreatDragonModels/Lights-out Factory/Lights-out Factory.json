@@ -173,8 +173,8 @@
                 "text": "Customer"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -271,9 +271,40 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "43180ea8-a994-4cf0-befa-b1fd7d70b2f3",
+                  "title": "Customer impersonation",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "An attacker impersonates a legittimate customer by compromising their authentication credentials or session, gaining unauthorized access to hte Olympus Portal and potentially submitting malicious CAD blueprints or manufacturing requests.",
+                  "mitigation": "Enforce phishing-resistant MFA, secure session management and monitoring of suspicious login activities.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 35,
+                  "score": ""
+                },
+                {
+                  "id": "5c3bbb0c-5ba2-46cc-befe-fe4f5f43e258",
+                  "title": "Customer Action Repudiation",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "A customer denies having uploaded a CAD blueprint or submitted a manufacturing request. Without reliable audit records, the factory may be unable to verify who performed the action.",
+                  "mitigation": "Maintain tamper-resistant audit logs that record customer identities, timestamps, blueprint identifiers and manufacturing requests.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 36,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 1
+              }
             }
           },
           {
@@ -400,7 +431,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -421,16 +453,61 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "64dd06f3-474c-4a95-933b-19dbc063eac2",
+                  "title": "Authentication Data Tampering",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "An attacker modifies authentication data during transmission, potentially causing authentication failures or interfering with the authentication process.",
+                  "mitigation": "Use TLS to protect the integrity of authentication data during transmission.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 37,
+                  "score": ""
+                },
+                {
+                  "id": "6ba17337-0228-4f7d-a9f9-6022a4816262",
+                  "title": "Authentication Data Interception",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts authentication data during transmission to obtain customer credentials or MFA-related information.",
+                  "mitigation": "Use HTTPS with TLS to protect authentication data and enforce phishing-resistant MFA.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 38,
+                  "score": ""
+                },
+                {
+                  "id": "6db53e6e-5742-4bff-a168-c16ae24cc712",
+                  "title": "Authentication Communication Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts authentication communications, preventing legitimate customers from accessing the Olympus Portal.",
+                  "mitigation": "Implement network traffic monitoring, DDoS protection and appropriate connection limits.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 39,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "10a49298-5c99-4c76-926f-6d5424b64bd4",
                 "572d9d23-2777-4559-aaa2-00f433fe35bb"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Authentication data"
@@ -455,7 +532,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -476,16 +554,61 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "e8cfd003-c363-4df7-a6d8-1a49e15ee83e",
+                  "title": "Authentication Response Tampering",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "An attacker modifies the authentication response during transmission, potentially interfering with session establishment or providing incorrect authentication results to the customer.",
+                  "mitigation": "Use TLS to protect authentication responses and validate session information on the server side.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 40,
+                  "score": ""
+                },
+                {
+                  "id": "bda2dfb0-530c-4e31-873b-211ef55481e2",
+                  "title": "Session Token Interception",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts session tokens transmitted in the authentication response and uses them to gain unauthorized access to a customer's authenticated session.",
+                  "mitigation": "Use HTTPS with TLS, secure session cookies and short-lived session tokens to reduce the risk of session hijacking.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 41,
+                  "score": ""
+                },
+                {
+                  "id": "f9c2f038-97b9-4d07-8439-10020fb0262a",
+                  "title": "Authentication Response Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker blocks or disrupts authentication responses, preventing customers from completing the login process.",
+                  "mitigation": "Implement network monitoring, DDoS protection and appropriate connection recovery mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 42,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "10a49298-5c99-4c76-926f-6d5424b64bd4",
                 "572d9d23-2777-4559-aaa2-00f433fe35bb"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Authentication response"
@@ -510,7 +633,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -531,16 +655,61 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "2f93dea9-1c88-4503-b966-3b0fed5fdb46",
+                  "title": "CAD Blueprint Tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker modifies CAD blueprints during transmission, potentially causing the factory to manufacture defective or incorrect titanium components.",
+                  "mitigation": "Use TLS to protect CAD files during transmission and verify file integrity using digital signatures or authenticated cryptographic hashes.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 43,
+                  "score": ""
+                },
+                {
+                  "id": "7ea6b0b5-1d84-4c00-9d20-7f919b3809e5",
+                  "title": "CAD blueprint interception",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts CAD blueprints during transmission, exposing confidential product designs and sensitive manufacturing information.",
+                  "mitigation": "Use HTTPS with TLS to encrypt CAD blueprint transfers and protect confidential design information.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 44,
+                  "score": ""
+                },
+                {
+                  "id": "b07c37cb-860d-4438-a46b-cbcf2a961781",
+                  "title": "CAD Blueprint Upload Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts CAD blueprint uploads, preventing customers from submitting designs and delaying new manufacturing jobs.",
+                  "mitigation": "Implement DDoS protection, network monitoring and reliable file upload recovery mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 45,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "10a49298-5c99-4c76-926f-6d5424b64bd4",
                 "572d9d23-2777-4559-aaa2-00f433fe35bb"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "CAD blueprint upload"
@@ -560,7 +729,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -581,16 +751,48 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "f76b3663-751f-4b5d-85de-c5993a87d365",
+                  "title": "Manufacturing Request Tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker modifies manufacturing request data during transmission, potentially changing the selected blueprint, production quantity or manufacturing requirements.",
+                  "mitigation": "Use TLS to protect manufacturing requests during transmission and validate request data and blueprint ownership on the Olympus Portal.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 46,
+                  "score": ""
+                },
+                {
+                  "id": "d577ef89-41ab-4f37-842d-8f823e77a981",
+                  "title": "Manufacturing Request Interception",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts manufacturing requests, exposing confidential information about customer orders, production quantities and manufacturing requirements.",
+                  "mitigation": "Use HTTPS with TLS to protect manufacturing request data during transmission.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 47,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "10a49298-5c99-4c76-926f-6d5424b64bd4",
                 "572d9d23-2777-4559-aaa2-00f433fe35bb"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Manufacturing request"
@@ -632,7 +834,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Account query",
-              "description": "",
+              "description": "A request to retrieve customer account information for authentication or account management.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -684,7 +886,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Account data",
-              "description": "",
+              "description": "Customer account information, authentication-related data and account permissions retrieved from the database.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -736,7 +938,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Account update",
-              "description": "",
+              "description": "Updated customer account information and account settings submitted for storage.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -783,7 +985,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Blueprint and manufacturing\nrequest storage",
-              "description": "",
+              "description": "Customer-uploaded CAD blueprints and their associated manufacturing request information submitted for storage.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -835,7 +1037,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Slicing request",
-              "description": "",
+              "description": "A request containing the Job ID and Blueprint ID to initiate the conversion of a CAD blueprint into G-Code instructions.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -882,7 +1084,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Blueprint query",
-              "description": "",
+              "description": "A request to retrieve the CAD blueprint associated with a specific manufacturing job.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -934,7 +1136,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "CAD blueprint",
-              "description": "",
+              "description": "\tThe original CAD blueprint retrieved from the database for conversion into G-Code instructions.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -981,7 +1183,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Production data query",
-              "description": "",
+              "description": "\tA request to retrieve production schedules, job assignments and manufacturing records.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1033,7 +1235,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Production data",
-              "description": "",
+              "description": "\tStored production schedules, job assignments, machine status and manufacturing records retrieved from the database.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1085,7 +1287,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Production data update",
-              "description": "",
+              "description": "Updated production schedules, job assignments, machine status, production progress and quality inspection results submitted for storage.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1137,7 +1339,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Account and system\nmanagement",
-              "description": "",
+              "description": "Administrative requests and configuration changes related to customer accounts and portal management.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1192,7 +1394,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Server management",
-              "description": "",
+              "description": "Administrative commands and configuration changes related to Slicer Server management and operation.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1247,7 +1449,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Inspection request",
-              "description": "",
+              "description": "A request containing the Job ID, Part ID and Blueprint ID required to inspect a manufactured component against its original CAD blueprint.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1299,7 +1501,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Quality inspection\nresults",
-              "description": "",
+              "description": "Quality inspection results, including detected defects, inspection status and the decision on whether the component is approved for shipping.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1351,7 +1553,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Reference blueprint\nquery",
-              "description": "",
+              "description": "A request to retrieve the original CAD blueprint associated with the manufactured component being inspected.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1406,7 +1608,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Reference CAD\nblueprin",
-              "description": "",
+              "description": "The original CAD blueprint used as a reference to verify the quality and geometric accuracy of the manufactured component.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1461,7 +1663,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Producion ready\nnotification",
-              "description": "",
+              "description": "\tA notification informing the MES that G-Code generation has been completed and the manufacturing job is ready for scheduling.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1511,7 +1713,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Sensor calibration",
-              "description": "",
+              "description": "Calibration commands and configuration parameters used to maintain accurate temperature measurements.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1561,7 +1763,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Scanner maintenance",
-              "description": "",
+              "description": "Maintenance commands and configuration changes used to maintain and calibrate the quality inspection system.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1616,7 +1818,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Printer\nmaintenance",
-              "description": "",
+              "description": "Maintenance commands and configuration changes used to maintain and configure the printer.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1671,7 +1873,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Machine status and\nproduction progress",
-              "description": "",
+              "description": "Machine status, G-Code readiness, production progress and error information reported by the printer to the MES.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1723,7 +1925,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Laser temperature\ndata",
-              "description": "",
+              "description": "Real-time laser temperature measurements used by the printer to monitor and control the manufacturing temperature.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1770,7 +1972,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Production control\ncommand",
-              "description": "",
+              "description": "Control commands sent to the printer to start, pause, resume or stop manufacturing operations.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1817,7 +2019,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Powder system\nmaintenace",
-              "description": "",
+              "description": "Maintenance commands and configuration changes used to maintain the titanium powder supply system.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1872,7 +2074,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Job assignment",
-              "description": "",
+              "description": "Manufacturing job information assigned to a specific printer, including the Job ID and associated manufacturing requirements.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1924,7 +2126,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Powder supply\nrequest",
-              "description": "",
+              "description": "A request from the printer for the titanium powder required during manufacturing.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1976,7 +2178,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Powder supply\nstatus",
-              "description": "",
+              "description": "Information about titanium powder availability, supply status and supply-related errors.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2028,7 +2230,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Manufacturing request\ndata",
-              "description": "",
+              "description": "\tManufacturing request information, including job identifiers, blueprint identifiers and production quantities, used for production scheduling.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2083,7 +2285,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Manufacturing request\nQuery",
-              "description": "",
+              "description": "A request to retrieve manufacturing request information required for production scheduling.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2138,7 +2340,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "G-Code storage",
-              "description": "",
+              "description": "Generated G-Code instructions and their associated job and blueprint identifiers submitted for storage.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2190,7 +2392,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "G-Code query",
-              "description": "",
+              "description": "A request to retrieve stored G-Code instructions for a specific manufacturing job.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2242,7 +2444,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Stored G-Code",
-              "description": "",
+              "description": "Stored G-Code instructions retrieved from the database for delivery to the assigned printer.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2294,7 +2496,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "G-Code instructions",
-              "description": "",
+              "description": "G-Code manufacturing instructions sent to the printer for its assigned job. The Slicer Server uses a hardcoded API key to communicate with the printer.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2344,7 +2546,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "G-Code request",
-              "description": "",
+              "description": "A request from the printer to retrieve G-Code instructions for its assigned manufacturing job.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2399,7 +2601,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Production management",
-              "description": "",
+              "description": "Administrative commands and configuration changes related to production scheduling and manufacturing operations.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3883,6 +4085,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 34
+    "threatTop": 47
   }
 }
