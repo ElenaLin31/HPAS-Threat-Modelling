@@ -4101,8 +4101,8 @@
             },
             "vertices": [
               {
-                "x": 610,
-                "y": 840
+                "x": 640,
+                "y": 820
               }
             ]
           },
@@ -4153,7 +4153,7 @@
             },
             "vertices": [
               {
-                "x": 710,
+                "x": 725,
                 "y": 800
               }
             ]
@@ -4205,8 +4205,211 @@
             },
             "vertices": [
               {
-                "x": 480,
-                "y": 820
+                "x": 500,
+                "y": 800
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Inspection request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Inspection request"
+            ],
+            "id": "1355552e-9af7-4ae8-bc10-110c1240ff00",
+            "source": {
+              "cell": "7439823b-a651-48e9-9bff-79a3ee0675ed",
+              "port": "fe844288-35e2-4560-8d12-7e81ff434d06"
+            },
+            "target": {
+              "cell": "10327016-d54a-48a0-9ea0-5d1f38535189",
+              "port": "f2071138-1f5a-4766-9ea0-1446cef53883"
+            },
+            "vertices": [
+              {
+                "x": 780,
+                "y": 620
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Quality inspection\nresults",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Quality inspection\nresults"
+            ],
+            "id": "f152641a-0b29-4f0d-b7c1-3ebef8f18de9",
+            "source": {
+              "cell": "10327016-d54a-48a0-9ea0-5d1f38535189",
+              "port": "f2071138-1f5a-4766-9ea0-1446cef53883"
+            },
+            "target": {
+              "cell": "7439823b-a651-48e9-9bff-79a3ee0675ed",
+              "port": "fe844288-35e2-4560-8d12-7e81ff434d06"
+            },
+            "vertices": [
+              {
+                "x": 730,
+                "y": 660
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Reference blueprint\nquery",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Reference blueprint\nquery"
+            ],
+            "id": "3d08ca78-b0e1-46df-abd1-d7a93862237d",
+            "source": {
+              "cell": "10327016-d54a-48a0-9ea0-5d1f38535189",
+              "port": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
+            },
+            "target": {
+              "cell": "bc0350ca-e5c0-4a12-a5c5-48f317cf9cd8",
+              "port": "06ff48d9-ec4c-4d27-93ae-cd90f7071d8d"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Reference CAD\nblueprin",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Reference CAD\nblueprin"
+            ],
+            "id": "91c13aa4-aad5-4de4-8e4d-4c7ed24b734f",
+            "source": {
+              "cell": "bc0350ca-e5c0-4a12-a5c5-48f317cf9cd8",
+              "port": "06ff48d9-ec4c-4d27-93ae-cd90f7071d8d"
+            },
+            "target": {
+              "cell": "10327016-d54a-48a0-9ea0-5d1f38535189",
+              "port": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
+            },
+            "vertices": [
+              {
+                "x": 1090,
+                "y": 560
               }
             ]
           },
@@ -4700,8 +4903,8 @@
           },
           {
             "position": {
-              "x": 860,
-              "y": 516
+              "x": 941,
+              "y": 476
             },
             "size": {
               "width": 120,
@@ -4941,8 +5144,8 @@
           },
           {
             "position": {
-              "x": 530,
-              "y": 690
+              "x": 545,
+              "y": 685
             },
             "size": {
               "width": 80,
@@ -5181,7 +5384,7 @@
           },
           {
             "position": {
-              "x": 475,
+              "x": 495,
               "y": 860
             },
             "size": {
@@ -5287,6 +5490,126 @@
             "data": {
               "type": "tm.Process",
               "name": "Thermal\nSensor",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 871,
+              "y": 690
+            },
+            "size": {
+              "width": 70,
+              "height": 70
+            },
+            "attrs": {
+              "text": {
+                "text": "Quality\nControl\nScanner"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "4f87e25c-081b-4d5a-a092-dc5de36e1ead"
+                },
+                {
+                  "group": "right",
+                  "id": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
+                },
+                {
+                  "group": "bottom",
+                  "id": "fe844288-35e2-4560-8d12-7e81ff434d06"
+                },
+                {
+                  "group": "left",
+                  "id": "f2071138-1f5a-4766-9ea0-1446cef53883"
+                }
+              ]
+            },
+            "id": "10327016-d54a-48a0-9ea0-5d1f38535189",
+            "zIndex": 20,
+            "data": {
+              "type": "tm.Process",
+              "name": "Quality\nControl\nScanner",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
