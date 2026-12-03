@@ -66,10 +66,10 @@
           {
             "position": {
               "x": 369.99999999999955,
-              "y": 20.000000000003155
+              "y": 20.000000000003183
             },
             "size": {
-              "width": 740,
+              "width": 750,
               "height": 400
             },
             "attrs": {
@@ -830,7 +830,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -851,13 +852,58 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "03b8a065-f470-4494-acb9-cb182844c607",
+                  "title": "Account Query Tampering",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "An attacker modifies account queries during transmission, potentially causing the retrieval of incorrect or unauthorized customer account information.",
+                  "mitigation": "Use authenticated and encrypted database connections to protect account queries against unauthorized modification.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 49,
+                  "score": ""
+                },
+                {
+                  "id": "dafbb506-705a-4732-b7f1-bec52a48bd55",
+                  "title": "Account Query Interception",
+                  "status": "Open",
+                  "severity": "Low",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts account queries to obtain customer identifiers and database query information.",
+                  "mitigation": "Encrypt database communications using TLS.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 50,
+                  "score": ""
+                },
+                {
+                  "id": "640efc03-276b-448c-928e-b3a217cfa56c",
+                  "title": "Account Query Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts account queries, preventing the Olympus Portal from retrieving customer information required for authentication.",
+                  "mitigation": "Implement network monitoring, database connection limits and connection recovery mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 51,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Account query"
@@ -882,7 +928,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -903,13 +950,58 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "2515ed2f-f5aa-4450-ad07-a8bd86531e7d",
+                  "title": "Account Data Tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker modifies customer account data during transmission, potentially altering authentication-related information or account permissions used by the Olympus Portal.",
+                  "mitigation": "Use authenticated and encrypted database connections to ensure the integrity of customer account data.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 53,
+                  "score": ""
+                },
+                {
+                  "id": "343808c7-acdc-4d7a-8f48-f9f49a3c5592",
+                  "title": "Account Data Interception",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts customer account data during transmission, exposing sensitive account information, authentication-related data or account permissions.",
+                  "mitigation": "Use TLS to encrypt database communications and limit the transmission of sensitive account information to what is necessary.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 54,
+                  "score": ""
+                },
+                {
+                  "id": "12220d88-d6c1-4f6e-855d-b29703605400",
+                  "title": "Account Data Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker blocks account data responses, preventing the Olympus Portal from completing customer authentication or account management operations.",
+                  "mitigation": "Implement network monitoring, connection recovery mechanisms and database availability monitoring.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 55,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Account data"
@@ -934,7 +1026,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -955,13 +1048,58 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "0faeaf16-d109-4921-afaf-0e9eb656eb2a",
+                  "title": "Account Update Tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker modifies account update data during transmission, potentially changing customer account settings or authentication-related information without authorization.",
+                  "mitigation": "Use authenticated and encrypted database connections and validate account update operations before applying changes.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 56,
+                  "score": ""
+                },
+                {
+                  "id": "8c008a6b-d770-4c6e-bbb5-a72db2bd8294",
+                  "title": "Account Update Interception",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts account update data, exposing sensitive customer information or authentication-related changes.",
+                  "mitigation": "Use TLS to encrypt account update communications and minimize the transmission of sensitive information.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 57,
+                  "score": ""
+                },
+                {
+                  "id": "0d5b4e2c-c8bd-457d-a767-72ad4bbbe54b",
+                  "title": "Account Update Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts account update communications, preventing legitimate changes to customer accounts from being stored.",
+                  "mitigation": "Implement database connection monitoring, transaction recovery and reliable update confirmation mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 58,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Account update"
@@ -981,7 +1119,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1002,13 +1141,58 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "dc39a8d9-c074-4397-baa5-3978341dea0a",
+                  "title": "Blueprint and Manufacturing Data Tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker modifies CAD blueprints or manufacturing request data during transmission to the Blueprint DB, potentially causing incorrect manufacturing instructions, production schedules or defective components.",
+                  "mitigation": "Use authenticated and encrypted database connections, verify CAD file integrity using digital signatures or authenticated hashes, and validate manufacturing request data before storage.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 59,
+                  "score": ""
+                },
+                {
+                  "id": "f4f5bba1-d410-41a5-9957-715211cf7b1b",
+                  "title": "Blueprint and Manufacturing Data Interception",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts CAD blueprints and manufacturing request data during transmission, exposing confidential product designs and sensitive production information.",
+                  "mitigation": "Use TLS to encrypt database communications and restrict access to the network carrying sensitive manufacturing data.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 60,
+                  "score": ""
+                },
+                {
+                  "id": "d18d9b5f-dd09-464f-bf01-caba763a7b3d",
+                  "title": "Blueprint Storage Communication Disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts the transmission of CAD blueprints and manufacturing requests to the Blueprint DB, preventing new manufacturing jobs from being stored and processed.",
+                  "mitigation": "Implement network monitoring, reliable data transfer mechanisms and database connection recovery.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 61,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 2,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Blueprint and manufacturing\nrequest storage"
@@ -1033,7 +1217,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1054,13 +1239,58 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "57052aec-847b-4cc2-9952-51c2a39a2f4a",
+                  "title": "Slicing Request Tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker modifies slicing request data during transmission, potentially causing the Slicer Server to retrieve the wrong CAD blueprint or associate G-Code instructions with an incorrect manufacturing job.",
+                  "mitigation": "Use authenticated and encrypted communications and verify the association between the Job ID and Blueprint ID before generating G-Code.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 62,
+                  "score": ""
+                },
+                {
+                  "id": "c37d3b07-b484-45e6-becc-483e92729032",
+                  "title": "Slicing Request Interception",
+                  "status": "Open",
+                  "severity": "Low",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts slicing requests, exposing manufacturing job identifiers and blueprint identifiers.",
+                  "mitigation": "Use TLS to encrypt communications between the Olympus Portal and the Slicer Server.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 63,
+                  "score": ""
+                },
+                {
+                  "id": "b7a1bf55-c3a4-4386-a7dd-a3951f78132d",
+                  "title": "Slicing Request Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts slicing requests, preventing the Slicer Server from generating G-Code instructions for new manufacturing jobs.",
+                  "mitigation": "Implement network monitoring, request acknowledgement and reliable request retry mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 64,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Slicing request"
@@ -2765,6 +2995,13 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -4098,6 +4335,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 48
+    "threatTop": 65
   }
 }
