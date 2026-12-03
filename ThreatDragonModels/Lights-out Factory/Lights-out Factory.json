@@ -276,8 +276,8 @@
                   "status": "Open",
                   "severity": "High",
                   "type": "Spoofing",
-                  "description": "An attacker impersonates a legittimate customer by compromising their authentication credentials or session, gaining unauthorized access to hte Olympus Portal and potentially submitting malicious CAD blueprints or manufacturing requests.",
-                  "mitigation": "Enforce phishing-resistant MFA, secure session management and monitoring of suspicious login activities.",
+                  "description": "An attacker compromises a customer's authentication credentials or hijacks an authenticated session to gain unauthorized access to the Olympus Portal and submit fraudulent manufacturing requests.",
+                  "mitigation": "Implement phishing-resistant MFA, secure session management and suspicious login detection.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 35,
@@ -290,7 +290,7 @@
                   "severity": "Medium",
                   "type": "Repudiation",
                   "description": "A customer denies having uploaded a CAD blueprint or submitted a manufacturing request. Without reliable audit records, the factory may be unable to verify who performed the action.",
-                  "mitigation": "Maintain tamper-resistant audit logs that record customer identities, timestamps, blueprint identifiers and manufacturing requests.",
+                  "mitigation": "Maintain tamper-resistant audit logs containing customer identities, timestamps, blueprint IDs and manufacturing request details.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 36,
@@ -298,8 +298,8 @@
                 }
               ],
               "threatFrequency": {
-                "spoofing": 1,
-                "repudiation": 1
+                "spoofing": 2,
+                "repudiation": 2
               }
             }
           },
@@ -461,8 +461,8 @@
                   "status": "Open",
                   "severity": "High",
                   "type": "Information disclosure",
-                  "description": "An attacker intercepts authentication data during transmission to obtain customer credentials or MFA-related information.",
-                  "mitigation": "Use HTTPS with TLS to protect authentication data and enforce phishing-resistant MFA.",
+                  "description": "An attacker intercepts authentication communications to obtain customer credentials or MFA-related information, potentially compromising customer accounts.",
+                  "mitigation": "Enforce HTTPS with TLS, proper certificate validation and phishing-resistant MFA.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 38,
@@ -488,7 +488,7 @@
               ],
               "threatFrequency": {
                 "tampering": 0,
-                "informationDisclosure": 1,
+                "informationDisclosure": 2,
                 "denialOfService": 1
               }
             },
@@ -549,8 +549,8 @@
                   "status": "Open",
                   "severity": "High",
                   "type": "Information disclosure",
-                  "description": "An attacker intercepts session tokens transmitted in the authentication response and uses them to gain unauthorized access to a customer's authenticated session.",
-                  "mitigation": "Use HTTPS with TLS, secure session cookies and short-lived session tokens to reduce the risk of session hijacking.",
+                  "description": "An attacker intercepts a valid session token and uses it to access the Olympus Portal without completing the authentication process again.",
+                  "mitigation": "Use HTTPS with TLS, secure session cookies, short-lived session tokens and session invalidation mechanisms.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 41,
@@ -563,7 +563,7 @@
               ],
               "threatFrequency": {
                 "tampering": 0,
-                "informationDisclosure": 1,
+                "informationDisclosure": 2,
                 "denialOfService": 0
               }
             },
@@ -624,8 +624,8 @@
                   "status": "Open",
                   "severity": "High",
                   "type": "Tampering",
-                  "description": "An attacker modifies CAD blueprints during transmission, potentially causing the factory to manufacture defective or incorrect titanium components.",
-                  "mitigation": "Use TLS to protect CAD files during transmission and verify file integrity using digital signatures or authenticated cryptographic hashes.",
+                  "description": "An attacker modifies a CAD blueprint during transmission, potentially causing the factory to manufacture defective turbine blades that do not meet the original design specifications.",
+                  "mitigation": "Use authenticated encrypted communication and verify blueprint integrity through digital signatures.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 43,
@@ -637,8 +637,8 @@
                   "status": "Open",
                   "severity": "High",
                   "type": "Information disclosure",
-                  "description": "An attacker intercepts CAD blueprints during transmission, exposing confidential product designs and sensitive manufacturing information.",
-                  "mitigation": "Use HTTPS with TLS to encrypt CAD blueprint transfers and protect confidential design information.",
+                  "description": "An attacker intercepts CAD blueprints during transmission, exposing confidential aerospace designs and intellectual property belonging to defense contractors.",
+                  "mitigation": "Use authenticated encrypted communication and restrict unauthorized access to blueprint data.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 44,
@@ -663,8 +663,8 @@
                 "572d9d23-2777-4559-aaa2-00f433fe35bb"
               ],
               "threatFrequency": {
-                "tampering": 1,
-                "informationDisclosure": 1,
+                "tampering": 2,
+                "informationDisclosure": 2,
                 "denialOfService": 1
               }
             },
@@ -720,8 +720,8 @@
                   "status": "Open",
                   "severity": "High",
                   "type": "Tampering",
-                  "description": "An attacker modifies manufacturing request data during transmission, potentially changing the selected blueprint, production quantity or manufacturing requirements.",
-                  "mitigation": "Use TLS to protect manufacturing requests during transmission and validate request data and blueprint ownership on the Olympus Portal.",
+                  "description": "An attacker modifies manufacturing request data, potentially changing the selected blueprint, production quantity or manufacturing requirements and causing unauthorized or incorrect production.",
+                  "mitigation": "Use authenticated encrypted communication and validate manufacturing request parameters, customer permissions and blueprint ownership.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 46,
@@ -733,8 +733,8 @@
                   "status": "Open",
                   "severity": "Medium",
                   "type": "Information disclosure",
-                  "description": "An attacker intercepts manufacturing requests, exposing confidential information about customer orders, production quantities and manufacturing requirements.",
-                  "mitigation": "Use HTTPS with TLS to protect manufacturing request data during transmission.",
+                  "description": "An attacker intercepts manufacturing request data, exposing confidential customer orders and production requirements.",
+                  "mitigation": "Use authenticated encrypted communication and limit the exposure of sensitive manufacturing information.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 47,
@@ -746,8 +746,8 @@
                 "572d9d23-2777-4559-aaa2-00f433fe35bb"
               ],
               "threatFrequency": {
-                "tampering": 1,
-                "informationDisclosure": 1,
+                "tampering": 2,
+                "informationDisclosure": 2,
                 "denialOfService": 0
               }
             },
@@ -804,12 +804,12 @@
               "threats": [
                 {
                   "id": "03b8a065-f470-4494-acb9-cb182844c607",
-                  "title": "Account Query Tampering",
+                  "title": "Account Data Tampering",
                   "status": "Open",
-                  "severity": "Medium",
+                  "severity": "High",
                   "type": "Tampering",
-                  "description": "An attacker modifies account queries during transmission, potentially causing the retrieval of incorrect or unauthorized customer account information.",
-                  "mitigation": "Use authenticated and encrypted database connections to protect account queries against unauthorized modification.",
+                  "description": "An attacker modifies account data returned by the Customer DB, potentially causing the Olympus Portal to make incorrect authentication or authorization decisions.",
+                  "mitigation": "Use authenticated encrypted database connections and enforce server-side authentication and authorization checks.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 49,
@@ -819,34 +819,21 @@
                   "id": "dafbb506-705a-4732-b7f1-bec52a48bd55",
                   "title": "Account Query Interception",
                   "status": "Open",
-                  "severity": "Low",
+                  "severity": "High",
                   "type": "Information disclosure",
-                  "description": "An attacker intercepts account queries to obtain customer identifiers and database query information.",
-                  "mitigation": "Encrypt database communications using TLS.",
+                  "description": "An attacker intercepts account data transmitted from the Customer DB, exposing sensitive customer information, authentication-related data or account permissions.",
+                  "mitigation": "Use authenticated encrypted database connections and minimize the transmission of sensitive authentication data.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 50,
-                  "score": ""
-                },
-                {
-                  "id": "640efc03-276b-448c-928e-b3a217cfa56c",
-                  "title": "Account Query Disruption",
-                  "status": "Open",
-                  "severity": "Medium",
-                  "type": "Denial of service",
-                  "description": "An attacker disrupts account queries, preventing the Olympus Portal from retrieving customer information required for authentication.",
-                  "mitigation": "Implement network monitoring, database connection limits and connection recovery mechanisms.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 51,
                   "score": ""
                 }
               ],
               "trustBoundaryIds": [],
               "threatFrequency": {
-                "tampering": 1,
-                "informationDisclosure": 1,
-                "denialOfService": 1
+                "tampering": 2,
+                "informationDisclosure": 2,
+                "denialOfService": 0
               }
             },
             "labels": [
@@ -863,7 +850,7 @@
             },
             "vertices": [
               {
-                "x": 800,
+                "x": 790,
                 "y": 70
               }
             ]
@@ -906,8 +893,8 @@
                   "status": "Open",
                   "severity": "High",
                   "type": "Tampering",
-                  "description": "An attacker modifies account update data during transmission, potentially changing customer account settings or authentication-related information without authorization.",
-                  "mitigation": "Use authenticated and encrypted database connections and validate account update operations before applying changes.",
+                  "description": "An attacker modifies account update data before it reaches the Customer DB, potentially causing unauthorized changes to stored account information or permissions.",
+                  "mitigation": "Use authenticated encrypted database connections, validate account update operations and enforce authorization checks.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 56,
@@ -929,7 +916,7 @@
               ],
               "trustBoundaryIds": [],
               "threatFrequency": {
-                "tampering": 1,
+                "tampering": 2,
                 "informationDisclosure": 1,
                 "denialOfService": 0
               }
@@ -1044,7 +1031,17 @@
                 "x": 810,
                 "y": 170
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -1124,17 +1121,7 @@
               "cell": "dfabe46f-a2dd-4a72-a485-7206c4b03294",
               "port": "4f87e25c-081b-4d5a-a092-dc5de36e1ead"
             },
-            "vertices": [],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            "vertices": []
           },
           {
             "shape": "flow",
