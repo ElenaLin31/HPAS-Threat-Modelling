@@ -2833,6 +2833,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -2916,7 +2917,6 @@
               ]
             },
             "id": "2c733e33-034b-4871-ba62-f99762c5ac24",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "Customer",
@@ -2950,6 +2950,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -3033,7 +3034,6 @@
               ]
             },
             "id": "67f54b9f-8048-438a-bb2a-1bc1b0549a2c",
-            "zIndex": 2,
             "data": {
               "type": "tm.Process",
               "name": "Customer\nPortal",
@@ -3069,7 +3069,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Authentication data",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -3083,7 +3083,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Authentication data"
             ],
             "id": "9a6c5436-1fa4-4439-a5bb-42534736b023",
             "source": {
@@ -3094,7 +3094,168 @@
               "cell": "67f54b9f-8048-438a-bb2a-1bc1b0549a2c",
               "port": "1a63e9e2-a1fd-4da2-a71b-509de467c2e9"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 380,
+                "y": 130
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Authentication response",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Authentication response"
+            ],
+            "id": "75d869c7-2165-479a-a7fd-b947baece84a",
+            "source": {
+              "cell": "67f54b9f-8048-438a-bb2a-1bc1b0549a2c",
+              "port": "1a63e9e2-a1fd-4da2-a71b-509de467c2e9"
+            },
+            "target": {
+              "cell": "2c733e33-034b-4871-ba62-f99762c5ac24",
+              "port": "69cbaa0f-dbf2-458b-8ded-f6b5ac0ce241"
+            },
+            "vertices": [
+              {
+                "x": 380,
+                "y": 170
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "CAD blueprint upload",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "CAD blueprint upload"
+            ],
+            "id": "15e0e4b7-73d6-431e-998b-ee527eb4d72b",
+            "source": {
+              "cell": "2c733e33-034b-4871-ba62-f99762c5ac24",
+              "port": "69cbaa0f-dbf2-458b-8ded-f6b5ac0ce241"
+            },
+            "target": {
+              "cell": "67f54b9f-8048-438a-bb2a-1bc1b0549a2c",
+              "port": "1a63e9e2-a1fd-4da2-a71b-509de467c2e9"
+            },
+            "vertices": [
+              {
+                "x": 380,
+                "y": 210
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Manufacturing request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Manufacturing request"
+            ],
+            "id": "f31673fa-2d70-40cb-bcb7-c21e28599661",
+            "source": {
+              "cell": "2c733e33-034b-4871-ba62-f99762c5ac24",
+              "port": "69cbaa0f-dbf2-458b-8ded-f6b5ac0ce241"
+            },
+            "target": {
+              "cell": "67f54b9f-8048-438a-bb2a-1bc1b0549a2c",
+              "port": "1a63e9e2-a1fd-4da2-a71b-509de467c2e9"
+            },
+            "vertices": [
+              {
+                "x": 380,
+                "y": 240
+              }
+            ]
           }
         ]
       }
