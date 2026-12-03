@@ -2843,7 +2843,7 @@
                 "c20cf5e9-e084-423d-8ef7-9e45a64398e0",
                 "ea4524ce-bfac-41b8-bd14-091f73f3feae",
                 "6156e7f5-c8f1-4bd5-9002-2997edeafbf2",
-                "598c3116-f5e6-4d27-8b4b-b53d225b3528"
+                "5f5d149c-e109-40c2-9a37-6204c462691b"
               ],
               "containedElements": [
                 "e3751553-db2f-4429-a2ba-260c9aea5af7",
@@ -2933,9 +2933,9 @@
                 "c20cf5e9-e084-423d-8ef7-9e45a64398e0",
                 "ea4524ce-bfac-41b8-bd14-091f73f3feae",
                 "6156e7f5-c8f1-4bd5-9002-2997edeafbf2",
-                "598c3116-f5e6-4d27-8b4b-b53d225b3528",
                 "e6a68096-5b4e-44b7-bdf3-762d6e24631c",
-                "62203275-84d4-4dd1-8105-06eee225ec74"
+                "62203275-84d4-4dd1-8105-06eee225ec74",
+                "5f5d149c-e109-40c2-9a37-6204c462691b"
               ],
               "containedElements": [
                 "7439823b-a651-48e9-9bff-79a3ee0675ed",
@@ -4611,58 +4611,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Job assignment",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Job assignment"
-            ],
-            "id": "c7e5a44e-7a83-421f-a7e7-28d64b3217b7",
-            "source": {
-              "cell": "7439823b-a651-48e9-9bff-79a3ee0675ed",
-              "port": "fe844288-35e2-4560-8d12-7e81ff434d06"
-            },
-            "target": {
-              "cell": "74a21680-b1b5-48b7-a41b-d0fdc6ce2105",
-              "port": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
-            },
-            "vertices": [
-              {
-                "x": 470,
-                "y": 650
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Laser temperature\ndata",
               "description": "",
               "outOfScope": false,
@@ -4757,105 +4705,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Powder supply\nstatus",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Powder supply\nstatus"
-            ],
-            "id": "5da5566f-3598-4ce8-aa57-c112459153a1",
-            "source": {
-              "cell": "00200a69-995c-4e82-8cd7-8746cd0b5070",
-              "port": "f2071138-1f5a-4766-9ea0-1446cef53883"
-            },
-            "target": {
-              "cell": "74a21680-b1b5-48b7-a41b-d0fdc6ce2105",
-              "port": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Powder supply\nrequest",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Powder supply\nrequest"
-            ],
-            "id": "175b3654-c4e3-45b5-a966-b52e0e0f3948",
-            "source": {
-              "cell": "74a21680-b1b5-48b7-a41b-d0fdc6ce2105",
-              "port": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
-            },
-            "target": {
-              "cell": "00200a69-995c-4e82-8cd7-8746cd0b5070",
-              "port": "f2071138-1f5a-4766-9ea0-1446cef53883"
-            },
-            "vertices": [
-              {
-                "x": 580,
-                "y": 880
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Powder system\nmaintenace",
               "description": "",
               "outOfScope": false,
@@ -4911,61 +4760,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Production system\nmanagement",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "10a49298-5c99-4c76-926f-6d5424b64bd4",
-                "e1e2f507-03eb-417b-bbee-f8824783e6f2"
-              ]
-            },
-            "labels": [
-              "Production system\nmanagement"
-            ],
-            "id": "598c3116-f5e6-4d27-8b4b-b53d225b3528",
-            "source": {
-              "cell": "e3751553-db2f-4429-a2ba-260c9aea5af7",
-              "port": "6161f3f6-b372-47cf-8a42-547fb8adb13d"
-            },
-            "target": {
-              "cell": "7439823b-a651-48e9-9bff-79a3ee0675ed",
-              "port": "f2071138-1f5a-4766-9ea0-1446cef53883"
-            },
-            "vertices": [
-              {
-                "x": 350,
-                "y": 650
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "G-Code storage",
               "description": "",
               "outOfScope": false,
@@ -4991,7 +4785,22 @@
               "cell": "e83ccd0c-ec04-4500-a355-79b27155f1ed",
               "port": "f4dd7e95-7e82-48e1-b00b-b43ab62ee5c4"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 480,
+                "y": 300
+              }
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -5043,7 +4852,7 @@
             },
             "vertices": [
               {
-                "x": 360,
+                "x": 300,
                 "y": 590
               }
             ]
@@ -5098,8 +4907,214 @@
             },
             "vertices": [
               {
-                "x": 480,
-                "y": 590
+                "x": 420,
+                "y": 600
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Job assignment",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Job assignment"
+            ],
+            "id": "9479bdd0-250f-48f4-af10-3530574fc175",
+            "source": {
+              "cell": "7439823b-a651-48e9-9bff-79a3ee0675ed",
+              "port": "fe844288-35e2-4560-8d12-7e81ff434d06"
+            },
+            "target": {
+              "cell": "74a21680-b1b5-48b7-a41b-d0fdc6ce2105",
+              "port": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
+            },
+            "vertices": [
+              {
+                "x": 470,
+                "y": 650
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Production management",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "10a49298-5c99-4c76-926f-6d5424b64bd4",
+                "e1e2f507-03eb-417b-bbee-f8824783e6f2"
+              ]
+            },
+            "labels": [
+              "Production management"
+            ],
+            "id": "5f5d149c-e109-40c2-9a37-6204c462691b",
+            "source": {
+              "cell": "e3751553-db2f-4429-a2ba-260c9aea5af7",
+              "port": "6161f3f6-b372-47cf-8a42-547fb8adb13d"
+            },
+            "target": {
+              "cell": "7439823b-a651-48e9-9bff-79a3ee0675ed",
+              "port": "f2071138-1f5a-4766-9ea0-1446cef53883"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Powder supply\nrequest",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Powder supply\nrequest"
+            ],
+            "id": "175b3654-c4e3-45b5-a966-b52e0e0f3948",
+            "source": {
+              "cell": "74a21680-b1b5-48b7-a41b-d0fdc6ce2105",
+              "port": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
+            },
+            "target": {
+              "cell": "00200a69-995c-4e82-8cd7-8746cd0b5070",
+              "port": "4f87e25c-081b-4d5a-a092-dc5de36e1ead"
+            },
+            "vertices": [
+              {
+                "x": 635,
+                "y": 850
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Powder supply\nstatus",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Powder supply\nstatus"
+            ],
+            "id": "5da5566f-3598-4ce8-aa57-c112459153a1",
+            "source": {
+              "cell": "00200a69-995c-4e82-8cd7-8746cd0b5070",
+              "port": "4f87e25c-081b-4d5a-a092-dc5de36e1ead"
+            },
+            "target": {
+              "cell": "74a21680-b1b5-48b7-a41b-d0fdc6ce2105",
+              "port": "e2c34526-d98c-4354-a031-33ffdc8d3b41"
+            },
+            "vertices": [
+              {
+                "x": 570,
+                "y": 890
               }
             ]
           },
@@ -5835,7 +5850,7 @@
           {
             "position": {
               "x": 590,
-              "y": 900
+              "y": 940
             },
             "size": {
               "width": 90,
@@ -5954,7 +5969,7 @@
           },
           {
             "position": {
-              "x": 510,
+              "x": 420,
               "y": 970
             },
             "size": {
