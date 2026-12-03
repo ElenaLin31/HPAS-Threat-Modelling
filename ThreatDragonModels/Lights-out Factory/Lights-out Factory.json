@@ -44,20 +44,18 @@
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
-                "28d71835-2499-45e7-a460-a20639de1898",
                 "4e33b46b-fb9f-4a12-a2d1-66d7b215031a",
-                "46bd775f-bd5c-4a0e-a11c-4d1e60ab4b40",
                 "985c4803-665b-4310-9fb4-ec6e9441e37b",
                 "6179f364-3cf6-499b-8ae2-c038cc661064",
-                "56dfd746-93c6-40c1-ab81-53b083e6cf24",
                 "5ce893f8-00f1-4511-b932-b9a7d822aef0",
-                "bfa100d2-d2c7-48e4-b0da-bbcd8f7b3124"
+                "bfa100d2-d2c7-48e4-b0da-bbcd8f7b3124",
+                "5ade1071-ac22-4b1d-b91b-7afee2e368d7",
+                "1074433b-24cd-412c-b7fe-287d30b6d1bf"
               ],
               "containedElements": [
                 "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
                 "7325039c-7468-4d08-bbb7-bd7b1baffebe",
-                "225cd445-5322-4965-9b0e-acdf88f8492f",
-                "4f48a8c6-7c15-4c4e-aa7d-7748640ad282"
+                "225cd445-5322-4965-9b0e-acdf88f8492f"
               ]
             }
           },
@@ -133,7 +131,6 @@
               "crossingFlows": [
                 "985c4803-665b-4310-9fb4-ec6e9441e37b",
                 "6179f364-3cf6-499b-8ae2-c038cc661064",
-                "56dfd746-93c6-40c1-ab81-53b083e6cf24",
                 "f0980fb4-a6b3-486f-a9fe-90b8b8d7c967",
                 "e7ff1512-48b0-4fc4-bd89-937ef831ca2a",
                 "a7a1c754-2c4f-4f0e-a571-dee93b833177",
@@ -458,106 +455,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Authentication",
-              "description": "Exchanges registration data, credentials, verification tokens and authentication results.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": true,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [
-                {
-                  "id": "d06260c1-c83e-4bd6-a07b-0161ea3a892b",
-                  "title": "Authentication Data Tampering",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Tampering",
-                  "description": "An attacker with access to the communication channel modifies authentication data in transit, potentially causing authentication failures or unauthorised account access.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 11,
-                  "score": ""
-                },
-                {
-                  "id": "9191b137-8a97-4e52-be3c-9194b18e8474",
-                  "title": "New STRIDE threat",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Information disclosure",
-                  "description": "Provide a description for this threat",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": true,
-                  "number": 12,
-                  "score": ""
-                },
-                {
-                  "id": "448378dd-5f3f-47e4-96d6-4f596bad97ab",
-                  "title": "Authentication Disruption",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Denial of service",
-                  "description": "Provide a description for this threat",
-                  "mitigation": "An attacker disrupts authentication communications, preventing legitimate customers from accessing the Customer Portal.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 13,
-                  "score": ""
-                }
-              ],
-              "trustBoundaryIds": [
-                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ],
-              "threatFrequency": {
-                "tampering": 2,
-                "informationDisclosure": 0,
-                "denialOfService": 1
-              }
-            },
-            "labels": [
-              "Authentication"
-            ],
-            "id": "28d71835-2499-45e7-a460-a20639de1898",
-            "source": {
-              "cell": "fca1ff44-d47b-44e2-a16d-9b3d90c5c4d3",
-              "port": "fe6481fb-f45c-4dcf-a781-3dab5a73f0bf"
-            },
-            "target": {
-              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
-            },
-            "vertices": [
-              {
-                "x": 2250,
-                "y": 180
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": ""
                 },
                 "strokeDasharray": null
@@ -570,7 +467,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Blueprint upload",
-              "description": "",
+              "description": "An authenticated customer uploads a blueprint to initiate a production request.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -584,10 +481,10 @@
                   "id": "34f74353-3ad3-4b3f-9f1d-06bb2d07b6b3",
                   "title": "Blueprint Upload Tampering",
                   "status": "Open",
-                  "severity": "TBD",
+                  "severity": "High",
                   "type": "Tampering",
-                  "description": "An attacker with access to the communication channel modifies blueprints during transmission, potentially leading to the production of defective components.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "description": "An attacker modifies the blueprint during transmission, causing the factory to produce incorrect or defective parts.",
+                  "mitigation": "Use HTTPS (TLS) to protect the integrity of the blueprint during transmission.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 17,
@@ -597,10 +494,10 @@
                   "id": "32dfea55-857e-4ac9-943b-8778479b106c",
                   "title": "Blueprint Disclosure",
                   "status": "Open",
-                  "severity": "TBD",
+                  "severity": "High",
                   "type": "Information disclosure",
-                  "description": "An attacker intercepts uploaded blueprints, potentially exposing confidential product designs and intellectual property.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "description": "An attacker intercepts the blueprint during transmission and gains access to confidential design information.",
+                  "mitigation": "Use HTTPS (TLS) to encrypt blueprint transmissions.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 18,
@@ -610,10 +507,10 @@
                   "id": "0833e034-dede-4b54-b6ac-9630a65d748b",
                   "title": "Blueprint Upload Disruption",
                   "status": "Open",
-                  "severity": "TBD",
+                  "severity": "Medium",
                   "type": "Denial of service",
-                  "description": "An attacker disrupts blueprint transmission, preventing customers from submitting designs and delaying production.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "description": "An attacker disrupts blueprint transmission, preventing customers from submitting production requests.",
+                  "mitigation": "Implement network-level DoS protection, upload timeouts, and automatic retry mechanisms.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 19,
@@ -624,9 +521,9 @@
                 "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
               ],
               "threatFrequency": {
-                "tampering": 1,
-                "informationDisclosure": 1,
-                "denialOfService": 1
+                "tampering": 2,
+                "informationDisclosure": 2,
+                "denialOfService": 2
               }
             },
             "labels": [
@@ -645,106 +542,6 @@
               {
                 "x": 2230,
                 "y": 260
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Order submission",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": true,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [
-                {
-                  "id": "b5326712-4191-43da-b1f7-36085062bacb",
-                  "title": "Order Submission Tampering",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Tampering",
-                  "description": "An attacker with access to the communication channel modifies order details, such as product quantity or manufacturing requirements, potentially causing incorrect production and material waste.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 20,
-                  "score": ""
-                },
-                {
-                  "id": "3e4f853f-a082-4f56-be4e-85d24bd0f897",
-                  "title": "Order Information Disclosure",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Information disclosure",
-                  "description": "An attacker intercepts production orders, exposing confidential manufacturing requirements and customer order information.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 21,
-                  "score": ""
-                },
-                {
-                  "id": "7b50cac8-25ca-4db4-9636-bbc97e3072dd",
-                  "title": "Order Submission Disruption",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Denial of service",
-                  "description": "An attacker disrupts order submission communications, preventing new production orders from being processed.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 22,
-                  "score": ""
-                }
-              ],
-              "trustBoundaryIds": [
-                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ],
-              "threatFrequency": {
-                "tampering": 1,
-                "informationDisclosure": 1,
-                "denialOfService": 1
-              }
-            },
-            "labels": [
-              "Order submission"
-            ],
-            "id": "46bd775f-bd5c-4a0e-a11c-4d1e60ab4b40",
-            "source": {
-              "cell": "fca1ff44-d47b-44e2-a16d-9b3d90c5c4d3",
-              "port": "fe6481fb-f45c-4dcf-a781-3dab5a73f0bf"
-            },
-            "target": {
-              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
-            },
-            "vertices": [
-              {
-                "x": 2240,
-                "y": 310
               }
             ]
           },
@@ -818,8 +615,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Account retrieval and update",
-              "description": "",
+              "name": "Customer account data management",
+              "description": "The Customer Portal retrieves, creates, and updates customer account information for authentication and account management.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -832,7 +629,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Account retrieval and update"
+              "Customer account data management"
             ],
             "id": "5f0c1322-672c-493e-bceb-c4ed304df22b",
             "source": {
@@ -849,12 +646,13 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": "block"
+                  "name": ""
                 },
                 "strokeDasharray": null
               }
@@ -865,21 +663,40 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Blueprint retrieval and storage",
-              "description": "",
+              "name": "Blueprint storage",
+              "description": "The Customer Portal stores customer-uploaded blueprints and associated production request metadata in the Blueprint DB.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
+              "hasOpenThreats": true,
+              "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "db4ee62f-7065-404d-8a8e-14e7ca4116e6",
+                  "title": "Blueprint Storage Tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker modifies blueprint files or associated metadata during transmission to the Blueprint DB.",
+                  "mitigation": "Use authenticated and encrypted database connections to protect data integrity during transmission.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 33,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
-              "Blueprint retrieval and storage"
+              "Blueprint storage"
             ],
             "id": "8da7620e-6d4c-4ff4-820d-b89f4f350980",
             "source": {
@@ -888,53 +705,6 @@
             },
             "target": {
               "cell": "225cd445-5322-4965-9b0e-acdf88f8492f",
-              "port": "0a383b45-20bf-4ec0-b139-d45a766990cc"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Order retrieval and storage",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Order retrieval and storage"
-            ],
-            "id": "ce2a776d-fae2-4a8e-98bb-9c9fadc61803",
-            "source": {
-              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
-              "port": "b8eb01e3-8d4a-4cbe-85ed-71bf3f1fc5a9"
-            },
-            "target": {
-              "cell": "4f48a8c6-7c15-4c4e-aa7d-7748640ad282",
               "port": "0a383b45-20bf-4ec0-b139-d45a766990cc"
             },
             "vertices": []
@@ -1082,61 +852,6 @@
               "port": "2085ab4e-fd60-4bef-b068-c5794ed876a9"
             },
             "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Order retrieval and status update",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "91e517b9-bf14-4aad-ac93-bf56a5894b8a",
-                "3519240f-8cdc-4a76-9470-7381a3c6aecd"
-              ]
-            },
-            "labels": [
-              "Order retrieval and status update"
-            ],
-            "id": "56dfd746-93c6-40c1-ab81-53b083e6cf24",
-            "source": {
-              "cell": "aa03f122-b89f-48c5-a1d4-dd1fc51e7411",
-              "port": "b8eb01e3-8d4a-4cbe-85ed-71bf3f1fc5a9"
-            },
-            "target": {
-              "cell": "4f48a8c6-7c15-4c4e-aa7d-7748640ad282",
-              "port": "1dd51046-1738-4134-8a08-48c243751362"
-            },
-            "vertices": [
-              {
-                "x": 2940,
-                "y": 600
-              }
-            ]
           },
           {
             "shape": "flow",
@@ -1563,7 +1278,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1579,23 +1295,68 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Account security emails",
-              "description": "Sends account verification and recovery links.",
+              "name": "Account-related email requests",
+              "description": "The Customer Portal sends email requests containing customer email addresses, verification links, password reset links, and other account-related information to the Email Service.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "bce1814c-7e2a-4c22-b8ce-0cb5afcbf840",
+                  "title": "Account-related Email Tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker modifies email content during transmission, replacing legitimate verification or password reset links with malicious links.",
+                  "mitigation": "Use authenticated HTTPS (TLS) communications to protect email requests against unauthorized modification.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 30,
+                  "score": ""
+                },
+                {
+                  "id": "b5e2b30d-bf82-46d0-adea-74fbf30798a6",
+                  "title": "Account Recovery Token Disclosure",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts email requests and obtains sensitive verification or password reset tokens.",
+                  "mitigation": "Encrypt email requests using HTTPS (TLS) and use short-lived, single-use verification and password reset tokens.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 31,
+                  "score": ""
+                },
+                {
+                  "id": "52213d43-d5ab-4f55-981a-7f9c8a6e96a8",
+                  "title": "Account-related Email Request Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts email request transmission, preventing customers from receiving account verification or password recovery emails.",
+                  "mitigation": "Implement network-level DoS protection, request timeouts, and controlled retry mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 32,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
-              "Account security emails"
+              "Account-related email requests"
             ],
             "id": "5ce893f8-00f1-4511-b932-b9a7d822aef0",
             "source": {
@@ -2119,6 +1880,201 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Authentication credentials",
+              "description": "Customer provides login credentials to access the portal.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "57fdefff-9193-441c-b130-930adfe1832b",
+                  "title": "Authentication Credentials Tampering",
+                  "status": "Open",
+                  "severity": "Low",
+                  "type": "Tampering",
+                  "description": "An attacker modifies login credentials during transmission, causing authentication to fail.",
+                  "mitigation": "Use HTTPS (TLS) to protect the integrity of authentication credentials during transmission.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 24,
+                  "score": ""
+                },
+                {
+                  "id": "f728afd1-0d12-4950-b88b-5409327e9eae",
+                  "title": "Authentication Credentials Disclosure",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts login credentials during transmission and gains access to sensitive authentication information.",
+                  "mitigation": "Use HTTPS (TLS) to encrypt authentication communications.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 25,
+                  "score": ""
+                },
+                {
+                  "id": "6ea5f1d5-c54b-4610-acf9-ec7af2a6849b",
+                  "title": "Authentication Request Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts the transmission of login credentials, preventing customers from accessing the Customer Portal.",
+                  "mitigation": "Implement network-level DoS protection and connection timeout mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 26,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
+            },
+            "labels": [
+              "Authentication credentials"
+            ],
+            "id": "5ade1071-ac22-4b1d-b91b-7afee2e368d7",
+            "source": {
+              "cell": "fca1ff44-d47b-44e2-a16d-9b3d90c5c4d3",
+              "port": "fe6481fb-f45c-4dcf-a781-3dab5a73f0bf"
+            },
+            "target": {
+              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
+              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
+            },
+            "vertices": [
+              {
+                "x": 2190,
+                "y": 180
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Authentication response",
+              "description": "\tThe Customer Portal returns the authentication result and issues a session token upon successful authentication.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "181205e4-db33-47be-9f76-a68e33c6647d",
+                  "title": "Authentication Response Tampering",
+                  "status": "Open",
+                  "severity": "Low",
+                  "type": "Tampering",
+                  "description": "An attacker modifies the authentication response during transmission, causing authentication errors or session disruption.",
+                  "mitigation": "Use HTTPS (TLS) to protect the integrity of authentication responses during transmission.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 27,
+                  "score": ""
+                },
+                {
+                  "id": "ea2a2e46-42c6-431e-9016-fe719b2ce8e2",
+                  "title": "Session Token Disclosure",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker intercepts the session token during transmission and uses it to hijack an authenticated customer session.",
+                  "mitigation": "Use HTTPS (TLS) to encrypt authentication responses and implement secure, short-lived session tokens.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 28,
+                  "score": ""
+                },
+                {
+                  "id": "ed45b0e9-4e78-4088-b2d4-5d6c4c3775a1",
+                  "title": "Authentication Response Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker blocks the authentication response, preventing customers from establishing an authenticated session.",
+                  "mitigation": "Implement network-level DoS protection and appropriate connection timeout and retry mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 29,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [
+                "91e517b9-bf14-4aad-ac93-bf56a5894b8a"
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
+            },
+            "labels": [
+              "Authentication response"
+            ],
+            "id": "1074433b-24cd-412c-b7fe-287d30b6d1bf",
+            "source": {
+              "cell": "c9af6ab3-d198-4270-9dd4-e91b87288b8c",
+              "port": "cd62a881-f823-40e9-a728-aaf977520d41"
+            },
+            "target": {
+              "cell": "fca1ff44-d47b-44e2-a16d-9b3d90c5c4d3",
+              "port": "fe6481fb-f45c-4dcf-a781-3dab5a73f0bf"
+            },
+            "vertices": []
+          },
+          {
             "position": {
               "x": 1910,
               "y": 250
@@ -2226,7 +2182,7 @@
             "data": {
               "type": "tm.Actor",
               "name": "Customer",
-              "description": "",
+              "description": "An external user who authenticates through the Customer Portal and uploads blueprints to initiate the automated manufacturing process.",
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
@@ -2239,34 +2195,21 @@
                   "status": "Open",
                   "severity": "TBD",
                   "type": "Spoofing",
-                  "description": "An attacker uses stolen customer credentials to impersonate a legitimate customer, gaining unauthorised access to blueprints and orders and potentially submitting fraudulent production orders.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "description": "An attacker impersonates a legitimate customer to access the Customer Portal and submit unauthorized blueprints.",
+                  "mitigation": "Implement strong authentication, multi-factor authentication (MFA), and secure session management.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 1,
                   "score": ""
                 },
                 {
-                  "id": "d183604a-904c-4e56-a213-bd937dc3c6ff",
-                  "title": "Account Recovery Abuse",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Spoofing",
-                  "description": "An attacker with access to a customer's recovery token or registered email account abuses the account recovery mechanism to take over the account, potentially locking out the legitimate customer and performing unauthorised production activities.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 2,
-                  "score": ""
-                },
-                {
                   "id": "7998ba85-5f3a-46f6-83a7-4bbbdf780962",
-                  "title": "Order and Blueprint Repudiation",
+                  "title": "Blueprint Submission Repudiation",
                   "status": "Open",
                   "severity": "TBD",
                   "type": "Repudiation",
-                  "description": "An authenticated customer denies having submitted a production order or uploaded a blueprint, exploiting insufficient audit records and causing disputes and loss of accountability.",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "description": "A customer denies having submitted a blueprint that initiated the manufacturing process.",
+                  "mitigation": "Maintain tamper-resistant audit logs that record the customer ID, submission timestamp, and blueprint hash.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 4,
@@ -2275,7 +2218,7 @@
               ],
               "threatFrequency": {
                 "spoofing": 6,
-                "repudiation": 1
+                "repudiation": 2
               }
             }
           },
@@ -2387,15 +2330,15 @@
             "data": {
               "type": "tm.Process",
               "name": "Customer\nPortal",
-              "description": "",
+              "description": "\tA web application that authenticates customers, manages user sessions, receives and stores blueprints, and initiates the automated manufacturing workflow.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "handlesCardPayment": false,
-              "handlesGoodsOrServices": false,
-              "isWebApplication": false,
-              "privilegeLevel": "",
+              "handlesGoodsOrServices": true,
+              "isWebApplication": true,
+              "privilegeLevel": "Application level privileges",
               "threats": []
             }
           },
@@ -2522,7 +2465,7 @@
           {
             "position": {
               "x": 2799,
-              "y": 40
+              "y": 60
             },
             "size": {
               "width": 120,
@@ -2630,7 +2573,7 @@
             "data": {
               "type": "tm.Store",
               "name": "Customer DB",
-              "description": "",
+              "description": "Stores customer account information, authentication data, and account management information required by the Customer Portal.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2646,7 +2589,7 @@
           {
             "position": {
               "x": 2799,
-              "y": 200
+              "y": 160
             },
             "size": {
               "width": 120,
@@ -2754,131 +2697,7 @@
             "data": {
               "type": "tm.Store",
               "name": "Blueprint DB",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isALog": false,
-              "isEncrypted": false,
-              "isSigned": false,
-              "storesCredentials": false,
-              "storesInventory": false,
-              "threats": []
-            }
-          },
-          {
-            "position": {
-              "x": 2799,
-              "y": 120
-            },
-            "size": {
-              "width": 120,
-              "height": 60
-            },
-            "attrs": {
-              "text": {
-                "text": "Order DB"
-              },
-              "topLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              },
-              "bottomLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "store",
-            "zIndex": 23,
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "ccd72499-7672-4d74-95e1-6f0be9f42d05"
-                },
-                {
-                  "group": "right",
-                  "id": "1dd51046-1738-4134-8a08-48c243751362"
-                },
-                {
-                  "group": "bottom",
-                  "id": "3f548f79-020d-496d-937b-2479b200d8c7"
-                },
-                {
-                  "group": "left",
-                  "id": "0a383b45-20bf-4ec0-b139-d45a766990cc"
-                }
-              ]
-            },
-            "id": "4f48a8c6-7c15-4c4e-aa7d-7748640ad282",
-            "data": {
-              "type": "tm.Store",
-              "name": "Order DB",
-              "description": "",
+              "description": "Stores customer-uploaded blueprints and associated production request metadata required for blueprint processing and production scheduling.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3847,10 +3666,10 @@
             "data": {
               "type": "tm.Actor",
               "name": "Email Service",
-              "description": "External email service used by customers for account verification and recovery.",
+              "description": "A trusted third-party email service responsible for delivering account verification, password recovery, and other account-related emails requested by the Customer Portal.",
               "isTrustBoundary": false,
               "outOfScope": true,
-              "reasonOutOfScope": "",
+              "reasonOutOfScope": "The Email Service is assumed to be a trusted third-party service. Its internal implementation and security mechanisms are outside the scope of this threat model.",
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": [],
@@ -3865,6 +3684,6 @@
     ],
     "diagramTop": 3,
     "reviewer": "",
-    "threatTop": 23
+    "threatTop": 34
   }
 }
