@@ -40,7 +40,7 @@
             "data": {
               "type": "tm.BoundaryBox",
               "name": "External Zone",
-              "description": "",
+              "description": "An external area containing customers, factory administrators and maintenance technicians who interact with the IT and OT systems according to their respective roles and permissions.",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
@@ -74,7 +74,7 @@
             },
             "attrs": {
               "label": {
-                "text": "IT Zone - Design Cloud"
+                "text": "IT Zone"
               }
             },
             "visible": true,
@@ -83,8 +83,8 @@
             "id": "572d9d23-2777-4559-aaa2-00f433fe35bb",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "IT Zone - Design Cloud",
-              "description": "",
+              "name": "IT Zone",
+              "description": "The information technology environment responsible for customer authentication, account management, CAD blueprint storage, manufacturing request management, and G-Code generation and storage.",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
@@ -109,6 +109,13 @@
                 "bc0350ca-e5c0-4a12-a5c5-48f317cf9cd8",
                 "e83ccd0c-ec04-4500-a355-79b27155f1ed"
               ]
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -132,7 +139,7 @@
             "data": {
               "type": "tm.BoundaryBox",
               "name": "OT Zone",
-              "description": "",
+              "description": "The operational technology environment responsible for production scheduling, industrial equipment control, manufacturing operations and quality inspection. The Titanium-X Printers are connected to the shop floor network through an Ethernet switch. OPC UA communication is used within the shop floor environment with encryption disabled to support legacy sensors.",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
@@ -267,7 +274,7 @@
             "data": {
               "type": "tm.Actor",
               "name": "Customer",
-              "description": "",
+              "description": "An authorized customer who accesses the Olympus Portal to upload CAD blueprints and submit manufacturing requests. Customers are required to authenticate using multi-factor authentication (MFA).",
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
@@ -384,7 +391,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Olympus\nPortal",
-              "description": "",
+              "description": "A secure web portal that allows customers to authenticate using multi-factor authentication (MFA), upload CAD blueprints and submit manufacturing requests. It manages customer accounts, stores blueprints and manufacturing requests, and initiates slicing requests.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2539,7 +2546,7 @@
             "data": {
               "type": "tm.Store",
               "name": "Customer DB",
-              "description": "",
+              "description": "A database that stores customer account information, authentication-related data and account permissions. It is accessed by the Olympus Portal for customer authentication and account management.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2660,7 +2667,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Slicer\nServer",
-              "description": "",
+              "description": "A server responsible for converting CAD blueprints into G-Code manufacturing instructions. It stores the generated G-Code in the G-Code DB, notifies the MES when instructions are ready, and provides G-Code instructions to the Titanium-X Printers upon request. It uses a hardcoded API key to communicate with the printers.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2783,7 +2790,7 @@
             "data": {
               "type": "tm.Store",
               "name": "Blueprint DB",
-              "description": "",
+              "description": "A database that stores the original CAD blueprints uploaded by customers and their associated manufacturing requests. It provides CAD blueprints to the Slicer Server for G-Code generation, manufacturing request data to the MES for production scheduling, and reference CAD blueprints to the Quality Control Scanner for quality inspection.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2904,7 +2911,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Manufacturing\nExecution\nSystem",
-              "description": "",
+              "description": "A centralized system responsible for scheduling manufacturing jobs, assigning jobs to printers and controlling production operations. It retrieves manufacturing requests, monitors machine status and production progress, coordinates quality inspections, and manages production records.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3027,7 +3034,7 @@
             "data": {
               "type": "tm.Store",
               "name": "MES DB",
-              "description": "",
+              "description": "A database that stores production schedules, job assignments, machine status, production progress and quality inspection results. It is accessed by the MES to manage and track manufacturing operations.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3148,7 +3155,7 @@
             "data": {
               "type": "tm.Actor",
               "name": "Factory\nAdministrator",
-              "description": "",
+              "description": "An authorized administrator responsible for managing customer accounts, system configurations and production management systems, including the Olympus Portal, Slicer Server and Manufacturing Execution System.",
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
@@ -3265,7 +3272,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Powder\nManagement\nSystem",
-              "description": "",
+              "description": "An automated system responsible for managing and supplying titanium powder to the Titanium-X Printers through automated hoppers. It receives powder supply requests from the printers and reports powder supply status.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3385,7 +3392,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Thermal\nSensor",
-              "description": "",
+              "description": "A sensor responsible for monitoring the laser temperature during the manufacturing process and transmitting temperature measurements to the Titanium-X Printer. Accurate temperature measurements are essential for preventing overheating, which can result in brittle titanium components.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3505,7 +3512,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Quality\nControl\nScanner",
-              "description": "",
+              "description": "An automated CT scanning system responsible for inspecting manufactured components and comparing them against their original CAD blueprints retrieved from the Blueprint DB. It receives inspection requests from the MES and reports inspection results, including whether the manufactured components are approved for shipping.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3625,7 +3632,7 @@
             "data": {
               "type": "tm.Actor",
               "name": "Maintenance\nTechnician",
-              "description": "",
+              "description": "An authorized technician responsible for maintaining, configuring and calibrating industrial equipment, including Titanium-X Printers, Thermal Sensors, the Powder Management System and the Quality Control Scanner.",
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
@@ -3742,7 +3749,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Titanium-X\nPrinter",
-              "description": "",
+              "description": "An industrial 3D printer that manufactures titanium components by melting titanium powder using a high-powered laser inside a vacuum chamber. It receives job assignments and production control commands from the MES, retrieves G-Code instructions from the Slicer Server, and interacts with the Powder Management System and Thermal Sensors. It runs an unpatchable embedded Windows XP operating system and connects to the shop floor network through an Ethernet switch.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3865,7 +3872,7 @@
             "data": {
               "type": "tm.Store",
               "name": "G-Code DB",
-              "description": "",
+              "description": "A database that stores G-Code manufacturing instructions generated by the Slicer Server, together with their associated job and blueprint identifiers. It is accessed by the Slicer Server to store and retrieve manufacturing instructions for the Titanium-X Printers.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
