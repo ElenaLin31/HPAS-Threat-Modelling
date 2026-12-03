@@ -768,17 +768,7 @@
                 "x": 340,
                 "y": 150
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -935,26 +925,13 @@
                   "new": false,
                   "number": 57,
                   "score": ""
-                },
-                {
-                  "id": "0d5b4e2c-c8bd-457d-a767-72ad4bbbe54b",
-                  "title": "Account Update Disruption",
-                  "status": "Open",
-                  "severity": "Medium",
-                  "type": "Denial of service",
-                  "description": "An attacker disrupts account update communications, preventing legitimate changes to customer accounts from being stored.",
-                  "mitigation": "Implement database connection monitoring, transaction recovery and reliable update confirmation mechanisms.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 58,
-                  "score": ""
                 }
               ],
               "trustBoundaryIds": [],
               "threatFrequency": {
                 "tampering": 1,
                 "informationDisclosure": 1,
-                "denialOfService": 1
+                "denialOfService": 0
               }
             },
             "labels": [
@@ -1115,19 +1092,6 @@
                   "score": ""
                 },
                 {
-                  "id": "c37d3b07-b484-45e6-becc-483e92729032",
-                  "title": "Slicing Request Interception",
-                  "status": "Open",
-                  "severity": "Low",
-                  "type": "Information disclosure",
-                  "description": "An attacker intercepts slicing requests, exposing manufacturing job identifiers and blueprint identifiers.",
-                  "mitigation": "Use TLS to encrypt communications between the Olympus Portal and the Slicer Server.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 63,
-                  "score": ""
-                },
-                {
                   "id": "b7a1bf55-c3a4-4386-a7dd-a3951f78132d",
                   "title": "Slicing Request Disruption",
                   "status": "Open",
@@ -1144,7 +1108,7 @@
               "trustBoundaryIds": [],
               "threatFrequency": {
                 "tampering": 1,
-                "informationDisclosure": 1,
+                "informationDisclosure": 0,
                 "denialOfService": 1
               }
             },
@@ -1160,7 +1124,17 @@
               "cell": "dfabe46f-a2dd-4a72-a485-7206c4b03294",
               "port": "4f87e25c-081b-4d5a-a092-dc5de36e1ead"
             },
-            "vertices": []
+            "vertices": [],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
