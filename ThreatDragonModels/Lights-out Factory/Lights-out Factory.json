@@ -782,6 +782,19 @@
                   "new": false,
                   "number": 47,
                   "score": ""
+                },
+                {
+                  "id": "567172de-2a9f-441a-b75e-32888a032abb",
+                  "title": "Manufacturing Request Disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker disrupts the transmission of manufacturing requests, preventing new production jobs from being submitted to the factory.",
+                  "mitigation": "Implement DDoS protection, network monitoring and reliable request retry mechanisms.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 48,
+                  "score": ""
                 }
               ],
               "trustBoundaryIds": [
@@ -791,7 +804,7 @@
               "threatFrequency": {
                 "tampering": 1,
                 "informationDisclosure": 1,
-                "denialOfService": 0
+                "denialOfService": 1
               }
             },
             "labels": [
@@ -4085,6 +4098,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 47
+    "threatTop": 48
   }
 }
