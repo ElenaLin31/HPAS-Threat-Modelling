@@ -109,13 +109,6 @@
                 "bc0350ca-e5c0-4a12-a5c5-48f317cf9cd8",
                 "e83ccd0c-ec04-4500-a355-79b27155f1ed"
               ]
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -424,7 +417,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Authentication data",
-              "description": "",
+              "description": "Customer login credentials and multi-factor authentication (MFA) data submitted for authentication.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -479,7 +472,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Authentication response",
-              "description": "",
+              "description": "Authentication results and session-related information returned to the customer.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -534,7 +527,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "CAD blueprint upload",
-              "description": "",
+              "description": "CAD blueprint files uploaded by the customer for manufacturing.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -584,7 +577,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Manufacturing request",
-              "description": "",
+              "description": "Manufacturing request information submitted by the customer, including the selected blueprint and required production quantity.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
