@@ -35,8 +35,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
             "zIndex": -1,
+            "id": "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "IT Zone",
@@ -57,7 +57,8 @@
                 "5a19c80b-bd04-48b7-a859-150aac42a291",
                 "09083e47-89a9-4a04-bb59-ebcc44208540",
                 "c2ecf002-15c7-4991-bb51-8d532d116218",
-                "7e479fbe-1b5a-476a-bbd1-fe8c73e0aaf1"
+                "7e479fbe-1b5a-476a-bbd1-fe8c73e0aaf1",
+                "7ac69dfa-485e-4130-a2d4-3e893d5cac0a"
               ]
             }
           },
@@ -77,8 +78,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "421fa684-5a29-491e-b3c4-4894d49a93e4",
             "zIndex": -1,
+            "id": "421fa684-5a29-491e-b3c4-4894d49a93e4",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "External Zone",
@@ -111,8 +112,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "2203719b-ed0d-4ef7-8388-ca74c72bea77",
             "zIndex": -1,
+            "id": "2203719b-ed0d-4ef7-8388-ca74c72bea77",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "OT Zone",
@@ -191,58 +192,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Account retrieval",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Account retrieval"
-            ],
-            "id": "1067a758-9ded-4c87-ba9f-34fd6f533a72",
-            "source": {
-              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
-              "port": "fb812ef9-0ef0-4226-84ed-d954b84c5f2a"
-            },
-            "target": {
-              "cell": "5a19c80b-bd04-48b7-a859-150aac42a291",
-              "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
-            },
-            "vertices": [
-              {
-                "x": 2690,
-                "y": 30
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": ""
                 },
                 "strokeDasharray": null
@@ -254,7 +203,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Blueprint and manufacturing request storage",
+              "name": "Blueprint and manufacturing\nrequest storage",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -268,7 +217,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Blueprint and manufacturing request storage"
+              "Blueprint and manufacturing\nrequest storage"
             ],
             "id": "c2608468-a0c0-476d-9966-73c60483cf55",
             "source": {
@@ -282,29 +231,9 @@
             "vertices": [
               {
                 "x": 2810,
-                "y": 160
+                "y": 170
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -2099,13 +2028,6 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -2129,6 +2051,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 30,
             "ports": {
               "groups": {
                 "top": {
@@ -2212,7 +2135,6 @@
               ]
             },
             "id": "8edbd6a3-494f-4639-b411-806b794d1ba4",
-            "zIndex": 30,
             "data": {
               "type": "tm.Process",
               "name": "Manufacturing\nExecution\nSystem",
@@ -2249,6 +2171,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 31,
             "ports": {
               "groups": {
                 "top": {
@@ -2332,7 +2255,6 @@
               ]
             },
             "id": "36f18a31-732e-4413-9961-6d6c8853bb7b",
-            "zIndex": 31,
             "data": {
               "type": "tm.Process",
               "name": "Quality\nControl\nScanner",
@@ -2369,6 +2291,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 32,
             "ports": {
               "groups": {
                 "top": {
@@ -2452,7 +2375,6 @@
               ]
             },
             "id": "b610cec9-eb5d-483d-969f-6886f3c16f7d",
-            "zIndex": 32,
             "data": {
               "type": "tm.Process",
               "name": "Titanium-X\nPrinter",
@@ -2489,6 +2411,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 33,
             "ports": {
               "groups": {
                 "top": {
@@ -2572,7 +2495,6 @@
               ]
             },
             "id": "ffcb9e5c-5497-48b6-8430-d7b0ba1c3452",
-            "zIndex": 33,
             "data": {
               "type": "tm.Process",
               "name": "Powder\nManagement\nSystem",
@@ -2612,6 +2534,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 34,
             "ports": {
               "groups": {
                 "top": {
@@ -2695,7 +2618,6 @@
               ]
             },
             "id": "a177f965-cb28-4c0b-86a6-53e0ce546bf3",
-            "zIndex": 34,
             "data": {
               "type": "tm.Store",
               "name": "MES DB",
@@ -2733,6 +2655,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 35,
             "ports": {
               "groups": {
                 "top": {
@@ -2816,7 +2739,6 @@
               ]
             },
             "id": "72c37320-f4f9-4dbe-82cc-72c5338fede4",
-            "zIndex": 35,
             "data": {
               "type": "tm.Process",
               "name": "Thermal\nSensor",
@@ -2831,6 +2753,178 @@
               "privilegeLevel": "",
               "threats": []
             }
+          },
+          {
+            "position": {
+              "x": 2730,
+              "y": 50
+            },
+            "size": {
+              "width": 90,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "Authentication\nSystem"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "48223186-f052-43db-854a-05bb95222f9b"
+                },
+                {
+                  "group": "right",
+                  "id": "5d9066ea-1a57-462b-8d26-d344d0ae7dc2"
+                },
+                {
+                  "group": "bottom",
+                  "id": "47047cdc-2969-447f-896c-b30541f42efa"
+                },
+                {
+                  "group": "left",
+                  "id": "f7747ad3-9ea5-4240-b816-f42f370b71f0"
+                }
+              ]
+            },
+            "id": "7ac69dfa-485e-4130-a2d4-3e893d5cac0a",
+            "zIndex": 36,
+            "data": {
+              "type": "tm.Process",
+              "name": "Authentication\nSystem",
+              "description": "Manages customer authentication, retrieves account information from the Customer DB, performs multi-factor authentication (MFA), and returns authentication results to the Olympus Portal.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 37,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Account retrieval",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Account retrieval"
+            ],
+            "id": "1067a758-9ded-4c87-ba9f-34fd6f533a72",
+            "source": {
+              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
+              "port": "fb812ef9-0ef0-4226-84ed-d954b84c5f2a"
+            },
+            "target": {
+              "cell": "5a19c80b-bd04-48b7-a859-150aac42a291",
+              "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
+            },
+            "vertices": [
+              {
+                "x": 2690,
+                "y": 30
+              }
+            ]
           }
         ]
       }
