@@ -1502,7 +1502,6 @@
               "cell": "7439823b-a651-48e9-9bff-79a3ee0675ed",
               "port": "fe844288-35e2-4560-8d12-7e81ff434d06"
             },
-            "vertices": [],
             "tools": {
               "items": [
                 "boundary",
@@ -1512,7 +1511,8 @@
                 "target-arrowhead"
               ],
               "name": null
-            }
+            },
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -2340,7 +2340,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Account Retrieval",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2354,7 +2354,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Account Retrieval"
             ],
             "id": "1067a758-9ded-4c87-ba9f-34fd6f533a72",
             "source": {
@@ -2365,9 +2365,13 @@
               "cell": "5a19c80b-bd04-48b7-a859-150aac42a291",
               "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
             },
-            "vertices": [],
             "tools": {
               "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
                 "boundary",
                 "button-remove",
                 "vertices",
@@ -2490,7 +2494,8 @@
                 "target-arrowhead"
               ],
               "name": null
-            }
+            },
+            "vertices": []
           },
           {
             "position": {
@@ -3729,6 +3734,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 24,
             "ports": {
               "groups": {
                 "top": {
@@ -3812,7 +3818,6 @@
               ]
             },
             "id": "19138170-c73a-47dc-b602-888b6628de99",
-            "zIndex": 24,
             "data": {
               "type": "tm.Actor",
               "name": "Customer",
@@ -3846,6 +3851,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 25,
             "ports": {
               "groups": {
                 "top": {
@@ -3929,7 +3935,6 @@
               ]
             },
             "id": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
-            "zIndex": 25,
             "data": {
               "type": "tm.Process",
               "name": "Olympus\nPortal",
@@ -3969,6 +3974,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 26,
             "ports": {
               "groups": {
                 "top": {
@@ -4052,7 +4058,6 @@
               ]
             },
             "id": "5a19c80b-bd04-48b7-a859-150aac42a291",
-            "zIndex": 26,
             "data": {
               "type": "tm.Store",
               "name": "Customer DB",
@@ -4090,6 +4095,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 27,
             "ports": {
               "groups": {
                 "top": {
@@ -4173,7 +4179,6 @@
               ]
             },
             "id": "09083e47-89a9-4a04-bb59-ebcc44208540",
-            "zIndex": 27,
             "data": {
               "type": "tm.Process",
               "name": "Slicer\nServer",
@@ -4213,6 +4218,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 28,
             "ports": {
               "groups": {
                 "top": {
@@ -4296,7 +4302,6 @@
               ]
             },
             "id": "c2ecf002-15c7-4991-bb51-8d532d116218",
-            "zIndex": 28,
             "data": {
               "type": "tm.Store",
               "name": "G-Code DB",
@@ -4337,6 +4342,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 29,
             "ports": {
               "groups": {
                 "top": {
@@ -4420,7 +4426,6 @@
               ]
             },
             "id": "7e479fbe-1b5a-476a-bbd1-fe8c73e0aaf1",
-            "zIndex": 29,
             "data": {
               "type": "tm.Store",
               "name": "Blueprint DB",
