@@ -48,10 +48,9 @@
                 "69c64acf-993a-4ce8-8533-705b3593ce85",
                 "32430923-a04a-429a-961a-fa9c2324c6c3",
                 "2ffa9be4-da6a-4e1d-be37-3c4cd4603085",
-                "bd652616-5e40-4b9c-b5f2-ff9ca2821c00",
-                "25cd1ca1-b6cc-4f6d-af28-0299b06ddf6e",
                 "f3b5ec54-59c8-49d4-84be-3298f52b3122",
-                "7e3152cf-3548-4d71-a65f-80c4d9f2f4f3"
+                "7e3152cf-3548-4d71-a65f-80c4d9f2f4f3",
+                "43973c6c-c0fe-4edb-9044-a934d3a1ffbb"
               ],
               "containedElements": [
                 "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
@@ -87,10 +86,9 @@
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
-                "bd652616-5e40-4b9c-b5f2-ff9ca2821c00",
-                "25cd1ca1-b6cc-4f6d-af28-0299b06ddf6e",
                 "f3b5ec54-59c8-49d4-84be-3298f52b3122",
-                "7e3152cf-3548-4d71-a65f-80c4d9f2f4f3"
+                "7e3152cf-3548-4d71-a65f-80c4d9f2f4f3",
+                "43973c6c-c0fe-4edb-9044-a934d3a1ffbb"
               ],
               "containedElements": [
                 "19138170-c73a-47dc-b602-888b6628de99"
@@ -182,7 +180,52 @@
               "cell": "09083e47-89a9-4a04-bb59-ebcc44208540",
               "port": "fb812ef9-0ef0-4226-84ed-d954b84c5f2a"
             },
-            "vertices": []
+            "vertices": [],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -709,214 +752,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Production data \nretrieval",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Production data \nretrieval"
-            ],
-            "id": "507776af-aaa5-4d89-9b3a-80037cd7c2af",
-            "source": {
-              "cell": "8edbd6a3-494f-4639-b411-806b794d1ba4",
-              "port": "cb0792ae-8528-4f99-8a18-f70005c1b2d3"
-            },
-            "target": {
-              "cell": "a177f965-cb28-4c0b-86a6-53e0ce546bf3",
-              "port": "65d7746b-4b53-406c-be59-c5128c42789b"
-            },
-            "vertices": [
-              {
-                "x": 2540,
-                "y": 670
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Production data\nupdate",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Production data\nupdate"
-            ],
-            "id": "7e6f4cec-4f76-462b-b148-868cf2cf9a2d",
-            "source": {
-              "cell": "8edbd6a3-494f-4639-b411-806b794d1ba4",
-              "port": "cb0792ae-8528-4f99-8a18-f70005c1b2d3"
-            },
-            "target": {
-              "cell": "a177f965-cb28-4c0b-86a6-53e0ce546bf3",
-              "port": "65d7746b-4b53-406c-be59-c5128c42789b"
-            },
-            "vertices": [
-              {
-                "x": 2730,
-                "y": 670
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Powder supply request",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Powder supply request"
-            ],
-            "id": "1ff4f8ec-c9bc-4a6e-b1f3-cb22012a9c3b",
-            "source": {
-              "cell": "b610cec9-eb5d-483d-969f-6886f3c16f7d",
-              "port": "77341b19-b852-4bb7-9f27-86d8f9557844"
-            },
-            "target": {
-              "cell": "ffcb9e5c-5497-48b6-8430-d7b0ba1c3452",
-              "port": "ae1a46a3-ead0-408f-8d6e-765cae7d18e5"
-            },
-            "vertices": [
-              {
-                "x": 2030,
-                "y": 510
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Powder supply status",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Powder supply status"
-            ],
-            "id": "ee1da66c-a93f-4f93-bbdc-14bb123baf06",
-            "source": {
-              "cell": "ffcb9e5c-5497-48b6-8430-d7b0ba1c3452",
-              "port": "ae1a46a3-ead0-408f-8d6e-765cae7d18e5"
-            },
-            "target": {
-              "cell": "b610cec9-eb5d-483d-969f-6886f3c16f7d",
-              "port": "77341b19-b852-4bb7-9f27-86d8f9557844"
-            },
-            "vertices": [
-              {
-                "x": 2020,
-                "y": 600
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": ""
                 },
                 "strokeDasharray": null
@@ -1138,8 +973,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Authentication request",
-              "description": "",
+              "name": "CAD blueprint upload",
+              "description": "Transfers CAD blueprints from the customer to the Olympus Portal for manufacturing.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1150,16 +985,29 @@
               "protocol": "",
               "threats": [
                 {
-                  "id": "22a6230d-9761-4b57-a09b-f7e0c248504d",
-                  "title": "Authentication request tamperng",
+                  "id": "a3e51abc-e73d-4498-a067-b047d79395d2",
+                  "title": "CAD blueprint tampering",
                   "status": "Open",
-                  "severity": "Medium",
+                  "severity": "High",
                   "type": "Tampering",
-                  "description": "An attacker able to intercept and modify network traffic may alter authentication requests if communication integrity is not adequately protected, potentially causing authentication failures.",
-                  "mitigation": "Use TLS with proper certificate validation to protect authentication requests against unauthorized modification.",
+                  "description": "An attacker able to intercept and modify network traffic may alter CAD blueprints if communication integrity is compromised, potentially causing the production of defective components.",
+                  "mitigation": "Use authenticated TLS communication and verify blueprint integrity using trusted digital signatures before manufacturing.",
                   "modelType": "STRIDE",
                   "new": false,
-                  "number": 70,
+                  "number": 72,
+                  "score": ""
+                },
+                {
+                  "id": "69862bb9-1d70-4a0a-99de-5aa97967235e",
+                  "title": "CAD blueprint disclosure",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An attacker with access to network traffic may obtain CAD blueprints if communication confidentiality is compromised, exposing sensitive aerospace designs and intellectual property.",
+                  "mitigation": "Enforce TLS with proper certificate validation to protect CAD blueprints during transmission.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 73,
                   "score": ""
                 }
               ],
@@ -1169,119 +1017,9 @@
               ],
               "threatFrequency": {
                 "tampering": 1,
-                "informationDisclosure": 0,
+                "informationDisclosure": 1,
                 "denialOfService": 0
               }
-            },
-            "labels": [
-              "Authentication request"
-            ],
-            "id": "bd652616-5e40-4b9c-b5f2-ff9ca2821c00",
-            "source": {
-              "cell": "19138170-c73a-47dc-b602-888b6628de99",
-              "port": "7a1e4e35-978b-4d96-94ea-a48da3563fc9"
-            },
-            "target": {
-              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
-              "port": "e9114483-ffc6-483f-a7bf-f428c6d6beb1"
-            },
-            "vertices": [
-              {
-                "x": 2160,
-                "y": 40
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Authenticaton response",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "421fa684-5a29-491e-b3c4-4894d49a93e4"
-              ]
-            },
-            "labels": [
-              "Authenticaton response"
-            ],
-            "id": "25cd1ca1-b6cc-4f6d-af28-0299b06ddf6e",
-            "source": {
-              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
-              "port": "e9114483-ffc6-483f-a7bf-f428c6d6beb1"
-            },
-            "target": {
-              "cell": "19138170-c73a-47dc-b602-888b6628de99",
-              "port": "7a1e4e35-978b-4d96-94ea-a48da3563fc9"
-            },
-            "vertices": [
-              {
-                "x": 2300,
-                "y": 140
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "CAD blueprint upload",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "421fa684-5a29-491e-b3c4-4894d49a93e4"
-              ]
             },
             "labels": [
               "CAD blueprint upload"
@@ -1306,7 +1044,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1323,20 +1062,39 @@
             "data": {
               "type": "tm.Flow",
               "name": "Manufacturing request",
-              "description": "",
+              "description": "Transfers customer manufacturing requests to the Olympus Portal for production processing.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "142f1cf6-f921-4916-b368-33584afdfec0",
+                  "title": "Manufacturing request tampering",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify network traffic may alter manufacturing requests if communication integrity is compromised, potentially causing incorrect production jobs and material waste.",
+                  "mitigation": "Protect manufacturing requests using authenticated TLS communication and verify request integrity before production scheduling.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 74,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
                 "421fa684-5a29-491e-b3c4-4894d49a93e4"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Manufacturing request"
@@ -1356,6 +1114,183 @@
                 "y": 220
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Powder supply\ncommunication",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Powder supply\ncommunication"
+            ],
+            "id": "98182376-1ea5-414f-b7a8-d6bacb4b19ea",
+            "source": {
+              "cell": "ffcb9e5c-5497-48b6-8430-d7b0ba1c3452",
+              "port": "ae1a46a3-ead0-408f-8d6e-765cae7d18e5"
+            },
+            "target": {
+              "cell": "b610cec9-eb5d-483d-969f-6886f3c16f7d",
+              "port": "77341b19-b852-4bb7-9f27-86d8f9557844"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Authentication exchange",
+              "description": "Exchanges authentication information and authentication results between the customer and the Olympus Portal.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "b4197823-d322-4ed3-99f7-389392f0deca",
+                  "title": "Authentication data disclosure",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "An attacker with access to network traffic may obtain sensitive authentication information if communication confidentiality is compromised, potentially exposing customer credentials.",
+                  "mitigation": "Enforce TLS with proper certificate validation to protect authentication information during transmission.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 71,
+                  "score": ""
+                },
+                {
+                  "id": "5c94639d-6fd8-4390-b381-8158b42dd943",
+                  "title": "Customer-Portal communication disruption",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "An attacker capable of disrupting network communication may prevent customers from authenticating, uploading CAD blueprints or submitting manufacturing requests, delaying manufacturing operations.",
+                  "mitigation": "Implement network-level DoS protection, traffic monitoring and redundant network connectivity to improve communication availability.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 75,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [
+                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
+                "421fa684-5a29-491e-b3c4-4894d49a93e4"
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
+            },
+            "labels": [
+              "Authentication exchange"
+            ],
+            "id": "43973c6c-c0fe-4edb-9044-a934d3a1ffbb",
+            "source": {
+              "cell": "19138170-c73a-47dc-b602-888b6628de99",
+              "port": "7a1e4e35-978b-4d96-94ea-a48da3563fc9"
+            },
+            "target": {
+              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
+              "port": "e9114483-ffc6-483f-a7bf-f428c6d6beb1"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Production data exchange",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Production data exchange"
+            ],
+            "id": "85bf536e-ce1d-40bf-a589-d2b2dfff6942",
+            "source": {
+              "cell": "8edbd6a3-494f-4639-b411-806b794d1ba4",
+              "port": "cb0792ae-8528-4f99-8a18-f70005c1b2d3"
+            },
+            "target": {
+              "cell": "a177f965-cb28-4c0b-86a6-53e0ce546bf3",
+              "port": "65d7746b-4b53-406c-be59-c5128c42789b"
+            },
+            "vertices": []
           },
           {
             "position": {
@@ -1465,7 +1400,7 @@
             "data": {
               "type": "tm.Actor",
               "name": "Customer",
-              "description": "",
+              "description": "An external customer who accesses the Olympus Portal using multi-factor authentication (MFA), uploads CAD blueprints, and submits manufacturing requests.",
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
@@ -1519,8 +1454,8 @@
                 "text": "Olympus\nPortal"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1613,16 +1548,90 @@
             "data": {
               "type": "tm.Process",
               "name": "Olympus\nPortal",
-              "description": "",
+              "description": "A secure web portal that authenticates customers using MFA, receives CAD blueprints and manufacturing requests, and initiates the slicing process.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "01a68ce5-e25a-4497-aea2-8e88d654084b",
+                  "title": "Unauthorized data modification",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An authenticated attacker may modify other customers' CAD blueprints or manufacturing requests if the portal fails to enforce proper access controls, potentially causing unauthorized production changes.",
+                  "mitigation": "Enforce server-side authorization and ownership verification for all data modification operations.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 76,
+                  "score": ""
+                },
+                {
+                  "id": "d1c8108a-0b1c-40a0-a6f1-c533a95b8074",
+                  "title": "Unauthorized data access",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "An authenticated attacker may access other customers' information or CAD blueprints if the portal fails to enforce proper access controls, exposing sensitive customer data and intellectual property.",
+                  "mitigation": "Enforce server-side authorization, customer data isolation and ownership verification for all data access requests.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 77,
+                  "score": ""
+                },
+                {
+                  "id": "e1c81daa-a8c7-4e4f-88c4-0879d3f464e9",
+                  "title": "Portal overload",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "An attacker with access to the portal may flood it with authentication requests or, after authentication, CAD uploads and manufacturing requests, exhausting system resources and disrupting customer services.",
+                  "mitigation": "Implement rate limiting, file size limits, resource quotas and traffic filtering to prevent excessive requests from exhausting portal resources.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 78,
+                  "score": ""
+                },
+                {
+                  "id": "f6bdf2d1-074b-491a-9c4b-1cf6fd0e4ff1",
+                  "title": "Authorization bypass",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "An authenticated attacker may exploit weaknesses in the portal's authorization mechanisms to access restricted system functions beyond their assigned privileges.",
+                  "mitigation": "Enforce server-side authorization checks for restricted functions and apply the principle of least privilege.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 79,
+                  "score": ""
+                },
+                {
+                  "id": "792a71ec-3c6a-4825-9805-2d3fd962cad6",
+                  "title": "Unrestricted file upload",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "An authenticated attacker may exploit weaknesses in the portal's file upload mechanism to upload malicious files. If these files can be executed by the server, the attacker may gain unauthorized system privileges.",
+                  "mitigation": "Restrict uploads to permitted file types, validate uploaded files and store them in an isolated, non-executable location with restricted permissions.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 80,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 3
+              }
             }
           },
           {
@@ -2846,6 +2855,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 70
+    "threatTop": 80
   }
 }
