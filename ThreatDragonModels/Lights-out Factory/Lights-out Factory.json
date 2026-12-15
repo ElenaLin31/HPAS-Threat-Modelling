@@ -2110,7 +2110,12 @@
               "cell": "09083e47-89a9-4a04-bb59-ebcc44208540",
               "port": "fb812ef9-0ef0-4226-84ed-d954b84c5f2a"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 2460,
+                "y": 180
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -2329,7 +2334,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -2346,7 +2351,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -2364,6 +2369,204 @@
             "target": {
               "cell": "5a19c80b-bd04-48b7-a859-150aac42a291",
               "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Blueprint and manufacturing request storage",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Blueprint and manufacturing request storage"
+            ],
+            "id": "c2608468-a0c0-476d-9966-73c60483cf55",
+            "source": {
+              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
+              "port": "80290ee2-20a3-4d4a-ac61-dd07a24f5143"
+            },
+            "target": {
+              "cell": "7e479fbe-1b5a-476a-bbd1-fe8c73e0aaf1",
+              "port": "46bc5c1b-6d79-4b54-a62e-d897dbc50c15"
+            },
+            "vertices": [
+              {
+                "x": 2620,
+                "y": 105
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Blueprint retrieval",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Blueprint retrieval"
+            ],
+            "id": "28953df6-cd9e-49d3-ad49-779be4dcdacb",
+            "source": {
+              "cell": "09083e47-89a9-4a04-bb59-ebcc44208540",
+              "port": "80290ee2-20a3-4d4a-ac61-dd07a24f5143"
+            },
+            "target": {
+              "cell": "7e479fbe-1b5a-476a-bbd1-fe8c73e0aaf1",
+              "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "G-Code storage",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "G-Code storage"
+            ],
+            "id": "9196943b-b3df-4990-aa1c-36125aa7d63d",
+            "source": {
+              "cell": "09083e47-89a9-4a04-bb59-ebcc44208540",
+              "port": "e9114483-ffc6-483f-a7bf-f428c6d6beb1"
+            },
+            "target": {
+              "cell": "c2ecf002-15c7-4991-bb51-8d532d116218",
+              "port": "46bc5c1b-6d79-4b54-a62e-d897dbc50c15"
+            },
+            "vertices": [
+              {
+                "x": 2300,
+                "y": 200
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "G-Code retrieval",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "G-Code retrieval"
+            ],
+            "id": "a53bdbac-b2d8-4907-9e12-a4ed610c65a5",
+            "source": {
+              "cell": "c2ecf002-15c7-4991-bb51-8d532d116218",
+              "port": "565721b2-5152-4ab1-a33a-49de67d874af"
+            },
+            "target": {
+              "cell": "09083e47-89a9-4a04-bb59-ebcc44208540",
+              "port": "e9114483-ffc6-483f-a7bf-f428c6d6beb1"
             },
             "vertices": []
           },
@@ -3946,7 +4149,7 @@
           },
           {
             "position": {
-              "x": 2470,
+              "x": 2440,
               "y": 250
             },
             "size": {
