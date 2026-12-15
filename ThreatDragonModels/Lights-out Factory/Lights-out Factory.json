@@ -1170,7 +1170,17 @@
                 "x": 2160,
                 "y": 40
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -1351,8 +1361,8 @@
                 "text": "Customer"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1449,9 +1459,40 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "e3d1e07c-3a61-4786-8405-c0d77d48f945",
+                  "title": "Customer impersonation",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "An attacker with access to a valid customer session may impersonate the customer if no additional authentication is required, allowing unauthorized CAD uploads and manufacturing requests.",
+                  "mitigation": "Enforce secure session management, including session expiration and revocation. Require re-authentication for sensitive operations to prevent unauthorized actions through compromised sessions.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 68,
+                  "score": ""
+                },
+                {
+                  "id": "bb47bf96-57d3-439d-80e6-264e1915015e",
+                  "title": "Repudiation of customer actions",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "An authenticated customer may deny having uploaded a CAD blueprint or submitted a manufacturing request. If reliable audit records are unavailable, the factory may be unable to establish accountability for these actions.",
+                  "mitigation": "Implement tamper-resistant audit logs that record customer identities, timestamps, CAD uploads and manufacturing requests. Protect these records against unauthorized modification and deletion to ensure accountability.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 69,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 1
+              }
             }
           },
           {
@@ -2795,6 +2836,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 66
+    "threatTop": 69
   }
 }
