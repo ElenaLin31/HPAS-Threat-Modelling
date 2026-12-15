@@ -21,12 +21,12 @@
         "cells": [
           {
             "position": {
-              "x": 1798,
-              "y": -19.999999999999744
+              "x": 1851.75,
+              "y": 20
             },
             "size": {
               "width": 220,
-              "height": 260
+              "height": 230
             },
             "attrs": {
               "label": {
@@ -55,45 +55,12 @@
           },
           {
             "position": {
-              "x": 2617,
-              "y": 0
+              "x": 2110,
+              "y": 20.000000000000227
             },
             "size": {
-              "width": 440,
-              "height": 150
-            },
-            "attrs": {
-              "label": {
-                "text": "Authentication Zone"
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
-            "id": "e9c74926-a4da-4c97-b62f-21a852fa4274",
-            "zIndex": -1,
-            "data": {
-              "type": "tm.BoundaryBox",
-              "name": "Authentication Zone",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [
-                "efe0f99d-7de9-470e-bf9f-f5aefe8f7403"
-              ],
-              "containedElements": [
-                "5a19c80b-bd04-48b7-a859-150aac42a291",
-                "7ac69dfa-485e-4130-a2d4-3e893d5cac0a"
-              ]
-            }
-          },
-          {
-            "position": {
-              "x": 2080,
-              "y": -19.99999999999983
-            },
-            "size": {
-              "width": 1000,
-              "height": 840
+              "width": 970,
+              "height": 800
             },
             "attrs": {
               "label": {
@@ -116,7 +83,6 @@
                 "43973c6c-c0fe-4edb-9044-a934d3a1ffbb"
               ],
               "containedElements": [
-                "e9c74926-a4da-4c97-b62f-21a852fa4274",
                 "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
                 "5a19c80b-bd04-48b7-a859-150aac42a291",
                 "09083e47-89a9-4a04-bb59-ebcc44208540",
@@ -127,8 +93,7 @@
                 "b610cec9-eb5d-483d-969f-6886f3c16f7d",
                 "ffcb9e5c-5497-48b6-8430-d7b0ba1c3452",
                 "a177f965-cb28-4c0b-86a6-53e0ce546bf3",
-                "72c37320-f4f9-4dbe-82cc-72c5338fede4",
-                "7ac69dfa-485e-4130-a2d4-3e893d5cac0a"
+                "72c37320-f4f9-4dbe-82cc-72c5338fede4"
               ]
             }
           },
@@ -1039,7 +1004,7 @@
                   "id": "b4197823-d322-4ed3-99f7-389392f0deca",
                   "title": "Authentication data disclosure",
                   "status": "Open",
-                  "severity": "Medium",
+                  "severity": "TBD",
                   "type": "Information disclosure",
                   "description": "An attacker with access to network traffic may obtain sensitive authentication information if communication confidentiality is compromised, potentially exposing customer credentials.",
                   "mitigation": "Enforce TLS with proper certificate validation to protect authentication information during transmission.",
@@ -1052,7 +1017,7 @@
                   "id": "5c94639d-6fd8-4390-b381-8158b42dd943",
                   "title": "Customer-Portal communication disruption",
                   "status": "Open",
-                  "severity": "Medium",
+                  "severity": "TBD",
                   "type": "Denial of service",
                   "description": "An attacker capable of disrupting network communication may prevent customers from authenticating, uploading CAD blueprints or submitting manufacturing requests, delaying manufacturing operations.",
                   "mitigation": "Implement network-level DoS protection, traffic monitoring and redundant network connectivity to improve communication availability.",
@@ -1068,8 +1033,8 @@
               ],
               "threatFrequency": {
                 "tampering": 0,
-                "informationDisclosure": 1,
-                "denialOfService": 1
+                "informationDisclosure": 2,
+                "denialOfService": 2
               }
             },
             "labels": [
@@ -1153,60 +1118,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Authentication verification",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "e9c74926-a4da-4c97-b62f-21a852fa4274"
-              ]
-            },
-            "labels": [
-              "Authentication verification"
-            ],
-            "id": "efe0f99d-7de9-470e-bf9f-f5aefe8f7403",
-            "source": {
-              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
-              "port": "fb812ef9-0ef0-4226-84ed-d954b84c5f2a"
-            },
-            "target": {
-              "cell": "7ac69dfa-485e-4130-a2d4-3e893d5cac0a",
-              "port": "f7747ad3-9ea5-4240-b816-f42f370b71f0"
-            },
-            "vertices": [
-              {
-                "x": 2500,
-                "y": 40
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Powder supply\ncommunication",
               "description": "",
               "outOfScope": false,
@@ -1240,9 +1151,56 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Account retrieval",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Account retrieval"
+            ],
+            "id": "b979f174-2f10-421d-8ee7-f23cc9bb0743",
+            "source": {
+              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
+              "port": "fb812ef9-0ef0-4226-84ed-d954b84c5f2a"
+            },
+            "target": {
+              "cell": "5a19c80b-bd04-48b7-a859-150aac42a291",
+              "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
+            },
+            "vertices": []
+          },
+          {
             "position": {
-              "x": 1851.75,
-              "y": 80.00000000000026
+              "x": 1905.5,
+              "y": 90.00000000000026
             },
             "size": {
               "width": 112.5,
@@ -1358,7 +1316,7 @@
                   "id": "e3d1e07c-3a61-4786-8405-c0d77d48f945",
                   "title": "Customer impersonation",
                   "status": "Open",
-                  "severity": "High",
+                  "severity": "TBD",
                   "type": "Spoofing",
                   "description": "An attacker with access to a valid customer session may impersonate the customer if no additional authentication is required, allowing unauthorized CAD uploads and manufacturing requests.",
                   "mitigation": "Enforce secure session management, including session expiration and revocation. Require re-authentication for sensitive operations to prevent unauthorized actions through compromised sessions.",
@@ -1371,7 +1329,7 @@
                   "id": "bb47bf96-57d3-439d-80e6-264e1915015e",
                   "title": "Repudiation of customer actions",
                   "status": "Open",
-                  "severity": "Medium",
+                  "severity": "TBD",
                   "type": "Repudiation",
                   "description": "An authenticated customer may deny having uploaded a CAD blueprint or submitted a manufacturing request. If reliable audit records are unavailable, the factory may be unable to establish accountability for these actions.",
                   "mitigation": "Implement tamper-resistant audit logs that record customer identities, timestamps, CAD uploads and manufacturing requests. Protect these records against unauthorized modification and deletion to ensure accountability.",
@@ -1382,8 +1340,8 @@
                 }
               ],
               "threatFrequency": {
-                "spoofing": 1,
-                "repudiation": 1
+                "spoofing": 2,
+                "repudiation": 2
               }
             }
           },
@@ -1509,10 +1467,10 @@
                   "id": "01a68ce5-e25a-4497-aea2-8e88d654084b",
                   "title": "Unauthorized data modification",
                   "status": "Open",
-                  "severity": "High",
+                  "severity": "TBD",
                   "type": "Tampering",
                   "description": "An authenticated attacker may modify other customers' CAD blueprints or manufacturing requests if the portal fails to enforce proper access controls, potentially causing unauthorized production changes.",
-                  "mitigation": "Enforce server-side authorization and ownership verification for all data modification operations.",
+                  "mitigation": "",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 76,
@@ -1522,10 +1480,10 @@
                   "id": "d1c8108a-0b1c-40a0-a6f1-c533a95b8074",
                   "title": "Unauthorized data access",
                   "status": "Open",
-                  "severity": "High",
+                  "severity": "TBD",
                   "type": "Information disclosure",
                   "description": "An authenticated attacker may access other customers' information or CAD blueprints if the portal fails to enforce proper access controls, exposing sensitive customer data and intellectual property.",
-                  "mitigation": "Enforce server-side authorization, customer data isolation and ownership verification for all data access requests.",
+                  "mitigation": "",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 77,
@@ -1535,56 +1493,30 @@
                   "id": "e1c81daa-a8c7-4e4f-88c4-0879d3f464e9",
                   "title": "Portal overload",
                   "status": "Open",
-                  "severity": "High",
+                  "severity": "TBD",
                   "type": "Denial of service",
                   "description": "An attacker with access to the portal may flood it with authentication requests or, after authentication, CAD uploads and manufacturing requests, exhausting system resources and disrupting customer services.",
-                  "mitigation": "Implement rate limiting, file size limits, resource quotas and traffic filtering to prevent excessive requests from exhausting portal resources.",
+                  "mitigation": "",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 78,
-                  "score": ""
-                },
-                {
-                  "id": "f6bdf2d1-074b-491a-9c4b-1cf6fd0e4ff1",
-                  "title": "Authorization bypass",
-                  "status": "Open",
-                  "severity": "High",
-                  "type": "Elevation of privilege",
-                  "description": "An authenticated attacker may exploit weaknesses in the portal's authorization mechanisms to access restricted system functions beyond their assigned privileges.",
-                  "mitigation": "Enforce server-side authorization checks for restricted functions and apply the principle of least privilege.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 79,
-                  "score": ""
-                },
-                {
-                  "id": "792a71ec-3c6a-4825-9805-2d3fd962cad6",
-                  "title": "Unrestricted file upload",
-                  "status": "Open",
-                  "severity": "High",
-                  "type": "Elevation of privilege",
-                  "description": "An authenticated attacker may exploit weaknesses in the portal's file upload mechanism to upload malicious files. If these files can be executed by the server, the attacker may gain unauthorized system privileges.",
-                  "mitigation": "Restrict uploads to permitted file types, validate uploaded files and store them in an isolated, non-executable location with restricted permissions.",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 80,
                   "score": ""
                 }
               ],
               "threatFrequency": {
                 "spoofing": 0,
-                "tampering": 1,
+                "tampering": 3,
                 "repudiation": 0,
-                "informationDisclosure": 1,
-                "denialOfService": 1,
-                "elevationOfPrivilege": 3
+                "informationDisclosure": 3,
+                "denialOfService": 3,
+                "elevationOfPrivilege": 4
               }
             }
           },
           {
             "position": {
-              "x": 2913,
-              "y": 55
+              "x": 2898,
+              "y": 70
             },
             "size": {
               "width": 120,
@@ -1719,8 +1651,8 @@
                 "text": "Slicer\nServer"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1813,16 +1745,90 @@
             "data": {
               "type": "tm.Process",
               "name": "Slicer\nServer",
-              "description": "",
+              "description": "Converts CAD blueprints into G-Code instructions, stores the generated G-Code in the G-Code DB, and provides G-Code instructions to the printers. It uses a hardcoded API key to communicate with the printers.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "a746f259-735d-4fe9-a98b-fff2d49156ab",
+                  "title": "Slicer Server impersonation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "An attacker who obtains the hardcoded API key and gains access to the printer communication interface may impersonate the Slicer Server and perform unauthorized interactions with the printers.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 81,
+                  "score": ""
+                },
+                {
+                  "id": "d8d8ecec-29c5-4a83-a66e-fbeceedc7bf8",
+                  "title": "G-Code manipulation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker with unauthorized access to the slicing process may manipulate G-Code generation, resulting in manufacturing instructions that do not conform to the original CAD blueprints.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 82,
+                  "score": ""
+                },
+                {
+                  "id": "bbc0b03b-34b0-4466-9f5e-33d9a3bec9cb",
+                  "title": "Hardcode API key disclosure",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "An attacker with access to the Slicer Server's application code or executable files may extract the hardcoded API key, compromising the confidentiality of authentication credentials used for printer communication.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 83,
+                  "score": ""
+                },
+                {
+                  "id": "f4df248a-c1d8-4c01-83b8-21343b315608",
+                  "title": "Slicer Server resource exhaustion",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to submit excessive or computationally intensive slicing requests may exhaust the Slicer Server's computational resources, delaying G-Code generation and manufacturing operations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 84,
+                  "score": ""
+                },
+                {
+                  "id": "2b241612-7899-4453-9409-d665fc21da9a",
+                  "title": "Malicious CAD file processing",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Elevation of privilege",
+                  "description": "An authenticated customer may submit a malicious CAD file through the Olympus Portal. If the slicing software contains exploitable vulnerabilities, processing the file may result in unauthorized code execution on the Slicer Server.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 85,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 5,
+                "tampering": 3,
+                "repudiation": 0,
+                "informationDisclosure": 4,
+                "denialOfService": 5,
+                "elevationOfPrivilege": 4
+              }
             }
           },
           {
@@ -2087,8 +2093,8 @@
                 "text": "Manufacturing\nExecution\nSystem"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -2185,12 +2191,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "5dfdde8b-4a9d-425f-a3b1-d41c2c3ab4b1",
+                  "title": "MES disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt MES services or exhaust its system resources may prevent the scheduling and assignment of new manufacturing jobs, resulting in production delays.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 92,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -2327,8 +2355,8 @@
                 "text": "Titanium-X\nPrinter"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -2425,12 +2453,86 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "99d9bffb-2fb3-45da-98c9-0d5650a1f840",
+                  "title": "Exploitation of legacy operating system",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Elevation of privilege",
+                  "description": "An attacker with network access to vulnerable services on the printer may exploit unpatched Windows XP vulnerabilities to obtain unauthorized system privileges, potentially gaining control over printing operations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 86,
+                  "score": ""
+                },
+                {
+                  "id": "2a7cc634-8272-44f3-8fdd-916dd247a650",
+                  "title": "Printing parameter manipulation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker with unauthorized access to the printer's control functions may modify printing parameters, potentially causing structural defects in manufactured components. Some defects may remain undetected depending on the capabilities of the Quality Control Scanner.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 87,
+                  "score": ""
+                },
+                {
+                  "id": "f720edde-dfeb-42fb-95a5-78f485b88f63",
+                  "title": "Printer impersonation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "An attacker with access to the internal network may impersonate a legitimate printer if device authentication is insufficient, potentially receiving confidential G-Code instructions or submitting false production status information.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 88,
+                  "score": ""
+                },
+                {
+                  "id": "7ca1e7c4-2516-413c-a70d-82adf0b9388b",
+                  "title": "Unauthorized access to manufacturing instructions",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "An attacker with unauthorized access to the printer may obtain G-Code instructions processed by the device, exposing confidential manufacturing information.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 89,
+                  "score": ""
+                },
+                {
+                  "id": "8f12daa4-5589-4159-84c5-dc8b2d8f114e",
+                  "title": "Printer disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "An attacker able to disrupt the printer's services or exhaust its system resources may interrupt manufacturing operations, resulting in material waste and production delays.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 90,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 1,
+                "repudiation": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 1
+              }
             }
           },
           {
@@ -2796,179 +2898,12 @@
               "privilegeLevel": "",
               "threats": []
             }
-          },
-          {
-            "position": {
-              "x": 2640,
-              "y": 40
-            },
-            "size": {
-              "width": 90,
-              "height": 90
-            },
-            "attrs": {
-              "text": {
-                "text": "Authentication\nSystem"
-              },
-              "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "process",
-            "zIndex": 36,
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "48223186-f052-43db-854a-05bb95222f9b"
-                },
-                {
-                  "group": "right",
-                  "id": "5d9066ea-1a57-462b-8d26-d344d0ae7dc2"
-                },
-                {
-                  "group": "bottom",
-                  "id": "47047cdc-2969-447f-896c-b30541f42efa"
-                },
-                {
-                  "group": "left",
-                  "id": "f7747ad3-9ea5-4240-b816-f42f370b71f0"
-                }
-              ]
-            },
-            "id": "7ac69dfa-485e-4130-a2d4-3e893d5cac0a",
-            "data": {
-              "type": "tm.Process",
-              "name": "Authentication\nSystem",
-              "description": "Manages customer authentication, retrieves account information from the Customer DB, performs multi-factor authentication (MFA), and returns authentication results to the Olympus Portal.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "handlesCardPayment": false,
-              "handlesGoodsOrServices": false,
-              "isWebApplication": false,
-              "privilegeLevel": "",
-              "threats": []
-            }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 37,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Account retrieval",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Account retrieval"
-            ],
-            "id": "1067a758-9ded-4c87-ba9f-34fd6f533a72",
-            "source": {
-              "cell": "7ac69dfa-485e-4130-a2d4-3e893d5cac0a",
-              "port": "5d9066ea-1a57-462b-8d26-d344d0ae7dc2"
-            },
-            "target": {
-              "cell": "5a19c80b-bd04-48b7-a859-150aac42a291",
-              "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
-            },
-            "vertices": []
           }
         ]
       }
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 80
+    "threatTop": 92
   }
 }
