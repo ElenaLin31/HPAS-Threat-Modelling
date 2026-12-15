@@ -21,59 +21,16 @@
         "cells": [
           {
             "position": {
-              "x": 2090,
-              "y": -9.999999999995396
-            },
-            "size": {
-              "width": 980,
-              "height": 360
-            },
-            "attrs": {
-              "label": {
-                "text": "IT Zone"
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
-            "zIndex": -1,
-            "id": "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-            "data": {
-              "type": "tm.BoundaryBox",
-              "name": "IT Zone",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [
-                "c1bde555-3576-4a05-904b-4ee303f3cbb9",
-                "69c64acf-993a-4ce8-8533-705b3593ce85",
-                "32430923-a04a-429a-961a-fa9c2324c6c3",
-                "2ffa9be4-da6a-4e1d-be37-3c4cd4603085",
-                "f3b5ec54-59c8-49d4-84be-3298f52b3122",
-                "7e3152cf-3548-4d71-a65f-80c4d9f2f4f3",
-                "43973c6c-c0fe-4edb-9044-a934d3a1ffbb"
-              ],
-              "containedElements": [
-                "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
-                "5a19c80b-bd04-48b7-a859-150aac42a291",
-                "09083e47-89a9-4a04-bb59-ebcc44208540",
-                "c2ecf002-15c7-4991-bb51-8d532d116218",
-                "7e479fbe-1b5a-476a-bbd1-fe8c73e0aaf1",
-                "7ac69dfa-485e-4130-a2d4-3e893d5cac0a"
-              ]
-            }
-          },
-          {
-            "position": {
-              "x": 1768,
-              "y": -9.999999999999432
+              "x": 1798,
+              "y": -19.999999999999744
             },
             "size": {
               "width": 220,
-              "height": 360
+              "height": 260
             },
             "attrs": {
               "label": {
-                "text": "External Zone"
+                "text": "External Environment"
               }
             },
             "visible": true,
@@ -82,7 +39,7 @@
             "id": "421fa684-5a29-491e-b3c4-4894d49a93e4",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "External Zone",
+              "name": "External Environment",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -98,41 +55,80 @@
           },
           {
             "position": {
-              "x": 1770,
-              "y": 440.0000000000042
+              "x": 2617,
+              "y": 0
             },
             "size": {
-              "width": 1300,
-              "height": 370
+              "width": 440,
+              "height": 150
             },
             "attrs": {
               "label": {
-                "text": "OT Zone"
+                "text": "Authentication Zone"
               }
             },
             "visible": true,
             "shape": "trust-boundary-box",
+            "id": "e9c74926-a4da-4c97-b62f-21a852fa4274",
             "zIndex": -1,
-            "id": "2203719b-ed0d-4ef7-8388-ca74c72bea77",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "OT Zone",
+              "name": "Authentication Zone",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
-                "c1bde555-3576-4a05-904b-4ee303f3cbb9",
-                "69c64acf-993a-4ce8-8533-705b3593ce85",
-                "32430923-a04a-429a-961a-fa9c2324c6c3",
-                "2ffa9be4-da6a-4e1d-be37-3c4cd4603085"
+                "efe0f99d-7de9-470e-bf9f-f5aefe8f7403"
               ],
               "containedElements": [
+                "5a19c80b-bd04-48b7-a859-150aac42a291",
+                "7ac69dfa-485e-4130-a2d4-3e893d5cac0a"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 2080,
+              "y": -19.99999999999983
+            },
+            "size": {
+              "width": 1000,
+              "height": 840
+            },
+            "attrs": {
+              "label": {
+                "text": "Internal Factroy System"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "21c3a80c-9359-42b6-bab4-78d6a5afac80",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Internal Factroy System",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "f3b5ec54-59c8-49d4-84be-3298f52b3122",
+                "7e3152cf-3548-4d71-a65f-80c4d9f2f4f3",
+                "43973c6c-c0fe-4edb-9044-a934d3a1ffbb"
+              ],
+              "containedElements": [
+                "e9c74926-a4da-4c97-b62f-21a852fa4274",
+                "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
+                "5a19c80b-bd04-48b7-a859-150aac42a291",
+                "09083e47-89a9-4a04-bb59-ebcc44208540",
+                "c2ecf002-15c7-4991-bb51-8d532d116218",
+                "7e479fbe-1b5a-476a-bbd1-fe8c73e0aaf1",
                 "8edbd6a3-494f-4639-b411-806b794d1ba4",
                 "36f18a31-732e-4413-9961-6d6c8853bb7b",
                 "b610cec9-eb5d-483d-969f-6886f3c16f7d",
                 "ffcb9e5c-5497-48b6-8430-d7b0ba1c3452",
                 "a177f965-cb28-4c0b-86a6-53e0ce546bf3",
-                "72c37320-f4f9-4dbe-82cc-72c5338fede4"
+                "72c37320-f4f9-4dbe-82cc-72c5338fede4",
+                "7ac69dfa-485e-4130-a2d4-3e893d5cac0a"
               ]
             }
           },
@@ -230,8 +226,8 @@
             },
             "vertices": [
               {
-                "x": 2810,
-                "y": 170
+                "x": 2690,
+                "y": 200
               }
             ]
           },
@@ -365,10 +361,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "2203719b-ed0d-4ef7-8388-ca74c72bea77"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Production ready notification"
@@ -524,10 +517,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "2203719b-ed0d-4ef7-8388-ca74c72bea77"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Reference blueprint retrieval"
@@ -678,10 +668,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "2203719b-ed0d-4ef7-8388-ca74c72bea77"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "G-Code instructions"
@@ -733,10 +720,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "2203719b-ed0d-4ef7-8388-ca74c72bea77"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "G-Code request"
@@ -804,7 +788,7 @@
             },
             "vertices": [
               {
-                "x": 2390,
+                "x": 2420,
                 "y": 240
               }
             ]
@@ -916,8 +900,8 @@
                 }
               ],
               "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "421fa684-5a29-491e-b3c4-4894d49a93e4"
+                "421fa684-5a29-491e-b3c4-4894d49a93e4",
+                "21c3a80c-9359-42b6-bab4-78d6a5afac80"
               ],
               "threatFrequency": {
                 "tampering": 1,
@@ -939,8 +923,8 @@
             },
             "vertices": [
               {
-                "x": 2240,
-                "y": 170
+                "x": 2100,
+                "y": 180
               }
             ]
           },
@@ -991,8 +975,8 @@
                 }
               ],
               "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "421fa684-5a29-491e-b3c4-4894d49a93e4"
+                "421fa684-5a29-491e-b3c4-4894d49a93e4",
+                "21c3a80c-9359-42b6-bab4-78d6a5afac80"
               ],
               "threatFrequency": {
                 "tampering": 1,
@@ -1014,57 +998,10 @@
             },
             "vertices": [
               {
-                "x": 2230,
-                "y": 220
+                "x": 2130,
+                "y": 230
               }
             ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Powder supply\ncommunication",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Powder supply\ncommunication"
-            ],
-            "id": "98182376-1ea5-414f-b7a8-d6bacb4b19ea",
-            "source": {
-              "cell": "ffcb9e5c-5497-48b6-8430-d7b0ba1c3452",
-              "port": "ae1a46a3-ead0-408f-8d6e-765cae7d18e5"
-            },
-            "target": {
-              "cell": "b610cec9-eb5d-483d-969f-6886f3c16f7d",
-              "port": "77341b19-b852-4bb7-9f27-86d8f9557844"
-            },
-            "vertices": []
           },
           {
             "shape": "flow",
@@ -1126,8 +1063,8 @@
                 }
               ],
               "trustBoundaryIds": [
-                "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
-                "421fa684-5a29-491e-b3c4-4894d49a93e4"
+                "421fa684-5a29-491e-b3c4-4894d49a93e4",
+                "21c3a80c-9359-42b6-bab4-78d6a5afac80"
               ],
               "threatFrequency": {
                 "tampering": 0,
@@ -1197,9 +1134,115 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Authentication verification",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "e9c74926-a4da-4c97-b62f-21a852fa4274"
+              ]
+            },
+            "labels": [
+              "Authentication verification"
+            ],
+            "id": "efe0f99d-7de9-470e-bf9f-f5aefe8f7403",
+            "source": {
+              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
+              "port": "fb812ef9-0ef0-4226-84ed-d954b84c5f2a"
+            },
+            "target": {
+              "cell": "7ac69dfa-485e-4130-a2d4-3e893d5cac0a",
+              "port": "f7747ad3-9ea5-4240-b816-f42f370b71f0"
+            },
+            "vertices": [
+              {
+                "x": 2500,
+                "y": 40
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Powder supply\ncommunication",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Powder supply\ncommunication"
+            ],
+            "id": "98182376-1ea5-414f-b7a8-d6bacb4b19ea",
+            "source": {
+              "cell": "ffcb9e5c-5497-48b6-8430-d7b0ba1c3452",
+              "port": "bec35784-eff4-4e61-824a-d8edfea603a5"
+            },
+            "target": {
+              "cell": "b610cec9-eb5d-483d-969f-6886f3c16f7d",
+              "port": "cb0792ae-8528-4f99-8a18-f70005c1b2d3"
+            },
+            "vertices": [
+              {
+                "x": 2370,
+                "y": 660
+              }
+            ]
+          },
+          {
             "position": {
-              "x": 1821.25,
-              "y": 80
+              "x": 1851.75,
+              "y": 80.00000000000026
             },
             "size": {
               "width": 112.5,
@@ -1346,8 +1389,8 @@
           },
           {
             "position": {
-              "x": 2480,
-              "y": 60
+              "x": 2320,
+              "y": 70
             },
             "size": {
               "width": 60,
@@ -1540,8 +1583,8 @@
           },
           {
             "position": {
-              "x": 2898,
-              "y": 20.0000000000027
+              "x": 2913,
+              "y": 55
             },
             "size": {
               "width": 120,
@@ -1784,7 +1827,7 @@
           },
           {
             "position": {
-              "x": 2108,
+              "x": 2138,
               "y": 260
             },
             "size": {
@@ -2392,8 +2435,8 @@
           },
           {
             "position": {
-              "x": 1821.25,
-              "y": 516
+              "x": 2391.25,
+              "y": 715
             },
             "size": {
               "width": 90,
@@ -2756,8 +2799,8 @@
           },
           {
             "position": {
-              "x": 2730,
-              "y": 50
+              "x": 2640,
+              "y": 40
             },
             "size": {
               "width": 90,
@@ -2775,6 +2818,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 36,
             "ports": {
               "groups": {
                 "top": {
@@ -2858,7 +2902,6 @@
               ]
             },
             "id": "7ac69dfa-485e-4130-a2d4-3e893d5cac0a",
-            "zIndex": 36,
             "data": {
               "type": "tm.Process",
               "name": "Authentication\nSystem",
@@ -2912,19 +2955,14 @@
             ],
             "id": "1067a758-9ded-4c87-ba9f-34fd6f533a72",
             "source": {
-              "cell": "ca1aedf5-acc8-4dfd-bdc4-17332f0e6cc0",
-              "port": "fb812ef9-0ef0-4226-84ed-d954b84c5f2a"
+              "cell": "7ac69dfa-485e-4130-a2d4-3e893d5cac0a",
+              "port": "5d9066ea-1a57-462b-8d26-d344d0ae7dc2"
             },
             "target": {
               "cell": "5a19c80b-bd04-48b7-a859-150aac42a291",
               "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
             },
-            "vertices": [
-              {
-                "x": 2690,
-                "y": 30
-              }
-            ]
+            "vertices": []
           }
         ]
       }
