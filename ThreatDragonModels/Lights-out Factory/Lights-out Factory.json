@@ -1121,7 +1121,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1142,16 +1143,35 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "22a6230d-9761-4b57-a09b-f7e0c248504d",
+                  "title": "Authentication request tamperng",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify network traffic may alter authentication requests if communication integrity is not adequately protected, potentially causing authentication failures.",
+                  "mitigation": "Use TLS with proper certificate validation to protect authentication requests against unauthorized modification.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 70,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": [
                 "aabb397f-115c-4f0c-aab0-fdb1fbbb349d",
                 "421fa684-5a29-491e-b3c4-4894d49a93e4"
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Authentication request"
@@ -1170,17 +1190,7 @@
                 "x": 2160,
                 "y": 40
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -2836,6 +2846,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 69
+    "threatTop": 70
   }
 }
