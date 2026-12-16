@@ -69,8 +69,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "21c3a80c-9359-42b6-bab4-78d6a5afac80",
             "zIndex": -1,
+            "id": "21c3a80c-9359-42b6-bab4-78d6a5afac80",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Internal Factroy System",
