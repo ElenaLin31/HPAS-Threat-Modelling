@@ -101,7 +101,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -118,17 +119,49 @@
             "data": {
               "type": "tm.Flow",
               "name": "Slicing request",
-              "description": "",
+              "description": "Requests the Slicer Server to convert a specified CAD blueprint into G-Code instructions.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "14ad731d-ecbd-4783-a54d-54f54135f847",
+                  "title": "Slicing request tampering",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify internal network traffic may alter slicing requests if communication integrity is not adequately protected, potentially causing the Slicer Server to process incorrect CAD blueprints and generate G-Code instructions for the wrong manufacturing job.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 122,
+                  "score": ""
+                },
+                {
+                  "id": "dd11230e-179e-43a1-943d-74a70bc7084f",
+                  "title": "Slicing request disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt communication between the Olympus Portal and the Slicer Server may prevent slicing requests from being delivered, delaying G-Code generation and subsequent manufacturing operations.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 123,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Slicing request"
@@ -424,7 +457,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -441,17 +475,36 @@
             "data": {
               "type": "tm.Flow",
               "name": "Production ready notification",
-              "description": "",
+              "description": "Notifies the MES that G-Code generation has been completed and the corresponding manufacturing job is ready for production scheduling.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "protocol": "OPC UA",
+              "threats": [
+                {
+                  "id": "6f54d43a-d598-4857-9fd2-30c64f48a97d",
+                  "title": "Production readiness communcation tampering",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify internal network traffic may alter production readiness notifications if communication integrity is not adequately protected, potentially causing the MES to schedule incorrect or unprepared manufacturing jobs.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 125,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Production ready notification"
@@ -476,7 +529,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -497,13 +551,32 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "protocol": "OPC UA",
+              "threats": [
+                {
+                  "id": "5ba80edc-40a5-49cc-bb25-4d5b7f21f398",
+                  "title": "Inspection request tampering ",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify OPC UA traffic may alter inspection requests if communication integrity is not adequately protected, potentially causing incorrect inspection tasks or incorrect associations between manufactured components and reference CAD blueprints.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 126,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Inspection request"
@@ -554,7 +627,7 @@
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
-              "protocol": "",
+              "protocol": "OPC UA",
               "threats": [
                 {
                   "id": "b98935b4-55cd-4ce5-b2ae-5336cc0ba9e9",
@@ -1144,7 +1217,7 @@
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
-              "protocol": "",
+              "protocol": "OPC UA",
               "threats": [
                 {
                   "id": "886f9775-a1ea-47c0-a6bf-5875b9fd3f36",
@@ -1444,7 +1517,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1461,17 +1535,36 @@
             "data": {
               "type": "tm.Flow",
               "name": "Production data exchange",
-              "description": "",
+              "description": "Exchanges production schedules, job assignments, production records, and quality inspection results between the MES and the MES DB.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "66f9f4fc-c8b8-4b2c-a4ac-402cfaa4ca71",
+                  "title": "Production data tampering ",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify internal network traffic may alter production data during storage or retrieval if communication integrity is not adequately protected, potentially causing incorrect scheduling decisions and unreliable production records.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 124,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Production data exchange"
@@ -2703,8 +2796,8 @@
                 "text": "Quality\nControl\nScanner"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -2801,12 +2894,54 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "808a4080-4884-42e2-a6e1-912f965baf00",
+                  "title": "Quality inspection manipulation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker with unauthorized access to the Quality Control Scanner's inspection functions may manipulate the inspection process or its results, potentially causing defective components to be incorrectly approved for shipping.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 131,
+                  "score": ""
+                },
+                {
+                  "id": "88975d2a-30fa-4c84-bf72-5a838e3adb4c",
+                  "title": "Quality control scanner disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt the operation of the Quality Control Scanner may prevent manufactured components from being inspected, delaying quality approval and shipping.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 132,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -3017,8 +3152,8 @@
                 "text": "Powder\nManagement\nSystem"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3111,16 +3246,51 @@
             "data": {
               "type": "tm.Process",
               "name": "Powder\nManagement\nSystem",
-              "description": "",
+              "description": "Automatically manages and replenishes the titanium powder required by the Titanium-X Printer during manufacturing.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "f5749aef-95fe-496f-ae1a-9214f61f0b3b",
+                  "title": "Powder supply manipulation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker with unauthorized access to the Powder Management System's control functions may manipulate powder replenishment operations, potentially causing irregular powder supply, manufacturing defects, or production interruptions.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 129,
+                  "score": ""
+                },
+                {
+                  "id": "96fce424-38c7-4849-befa-6247b1353947",
+                  "title": "Powder management system disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt the operation of the Powder Management System may prevent titanium powder replenishment, potentially interrupting manufacturing operations and causing production delays.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 130,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -3261,8 +3431,8 @@
                 "text": "Thermal\nSensor"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3359,12 +3529,47 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "96099c15-65b7-4051-a695-f77aa9875037",
+                  "title": "Temperature measurement manipulation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker with unauthorized access to the Thermal Sensor's measurement or configuration functions may manipulate temperature readings, potentially concealing laser overheating and resulting in the production of brittle titanium components.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 127,
+                  "score": ""
+                },
+                {
+                  "id": "21a39237-7a45-42e7-96bd-f8f146186f44",
+                  "title": "Thermal sensor disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt the operation of the Thermal Sensor may prevent reliable temperature monitoring, potentially interrupting manufacturing operations or compromising product quality.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 128,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           }
         ]
@@ -3372,6 +3577,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 121
+    "threatTop": 132
   }
 }
