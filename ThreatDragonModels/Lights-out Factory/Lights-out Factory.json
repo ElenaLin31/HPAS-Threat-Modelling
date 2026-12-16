@@ -719,7 +719,7 @@
                   "title": "Reference blueprint retrieval disruption",
                   "status": "Open",
                   "severity": "TBD",
-                  "type": "Information disclosure",
+                  "type": "Denial of service",
                   "description": "An attacker able to disrupt communication between the Quality Control Scanner and the Blueprint DB may prevent reference CAD blueprints from being retrieved, delaying quality inspection and approval of manufactured components for shipping.",
                   "mitigation": "Provide remediation for this threat or a reason if status is N/A",
                   "modelType": "STRIDE",
@@ -732,7 +732,7 @@
               "threatFrequency": {
                 "tampering": 1,
                 "informationDisclosure": 1,
-                "denialOfService": 0
+                "denialOfService": 1
               }
             },
             "labels": [
@@ -1054,7 +1054,7 @@
                   "title": "G-Code request disruption",
                   "status": "Open",
                   "severity": "TBD",
-                  "type": "Information disclosure",
+                  "type": "Denial of service",
                   "description": "An attacker able to disrupt communication between the printer and the Slicer Server may prevent G-Code requests from being delivered, delaying the execution of manufacturing jobs.",
                   "mitigation": "Provide remediation for this threat or a reason if status is N/A",
                   "modelType": "STRIDE",
@@ -1067,7 +1067,7 @@
               "threatFrequency": {
                 "tampering": 1,
                 "informationDisclosure": 1,
-                "denialOfService": 0
+                "denialOfService": 1
               }
             },
             "labels": [
@@ -1237,7 +1237,7 @@
                   "title": "Temperature monitoring disruption",
                   "status": "Open",
                   "severity": "TBD",
-                  "type": "Information disclosure",
+                  "type": "Denial of service",
                   "description": "An attacker able to disrupt the transmission of laser temperature data may prevent continuous temperature monitoring, potentially interrupting manufacturing operations or compromising production safety.",
                   "mitigation": "Provide remediation for this threat or a reason if status is N/A",
                   "modelType": "STRIDE",
@@ -1250,7 +1250,7 @@
               "threatFrequency": {
                 "tampering": 1,
                 "informationDisclosure": 1,
-                "denialOfService": 0
+                "denialOfService": 1
               }
             },
             "labels": [
@@ -1757,6 +1757,58 @@
               "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Manufacturing request retrieval",
+              "description": "Retrieves manufacturing request information from the Blueprint DB to support production scheduling and job assignment.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Manufacturing request retrieval"
+            ],
+            "id": "ef5274db-7496-4073-bf31-80983de013cc",
+            "source": {
+              "cell": "8edbd6a3-494f-4639-b411-806b794d1ba4",
+              "port": "bec35784-eff4-4e61-824a-d8edfea603a5"
+            },
+            "target": {
+              "cell": "7e479fbe-1b5a-476a-bbd1-fe8c73e0aaf1",
+              "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
+            },
+            "vertices": [
+              {
+                "x": 2780,
+                "y": 370
+              }
+            ]
           },
           {
             "position": {
@@ -2935,13 +2987,6 @@
                 "denialOfService": 1,
                 "elevationOfPrivilege": 0
               }
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -3119,7 +3164,7 @@
                   "title": "Printer disruption",
                   "status": "Open",
                   "severity": "TBD",
-                  "type": "Repudiation",
+                  "type": "Denial of service",
                   "description": "An attacker able to disrupt the printer's services or exhaust its system resources may interrupt manufacturing operations, resulting in material waste and production delays.",
                   "mitigation": "Provide remediation for this threat or a reason if status is N/A",
                   "modelType": "STRIDE",
@@ -3133,7 +3178,7 @@
                 "tampering": 1,
                 "repudiation": 1,
                 "informationDisclosure": 1,
-                "denialOfService": 0,
+                "denialOfService": 1,
                 "elevationOfPrivilege": 1
               }
             }
