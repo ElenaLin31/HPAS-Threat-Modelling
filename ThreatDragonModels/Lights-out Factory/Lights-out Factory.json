@@ -680,17 +680,7 @@
                 "x": 2830,
                 "y": 610
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -829,12 +819,25 @@
                   "new": false,
                   "number": 118,
                   "score": ""
+                },
+                {
+                  "id": "4bafa9be-bf44-442c-92ff-206880ba39b1",
+                  "title": "Unencrypted OPC UA traffic disclosure",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "An attacker able to observe unencrypted OPC UA traffic may obtain production instructions, machine status information, sensor measurements, and quality inspection results, exposing sensitive manufacturing and operational information.\n\nThis threat applies to all OPC UA data flows identified in the DFD.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 135,
+                  "score": ""
                 }
               ],
               "trustBoundaryIds": [],
               "threatFrequency": {
                 "tampering": 1,
-                "informationDisclosure": 0,
+                "informationDisclosure": 1,
                 "denialOfService": 1
               }
             },
@@ -3665,6 +3668,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 134
+    "threatTop": 135
   }
 }
