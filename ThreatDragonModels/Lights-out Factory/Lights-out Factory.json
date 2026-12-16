@@ -520,8 +520,8 @@
             },
             "vertices": [
               {
-                "x": 2641,
-                "y": 400
+                "x": 2620,
+                "y": 410
               }
             ]
           },
@@ -547,7 +547,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Inspection request",
-              "description": "",
+              "description": "Requests the Quality Control Scanner to inspect a manufactured component associated with a specific manufacturing job.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -619,7 +619,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Quality inspection results",
-              "description": "",
+              "description": "Transfers quality inspection results from the Quality Control Scanner to the MES to support production records and quality approval.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -641,13 +641,26 @@
                   "new": false,
                   "number": 116,
                   "score": ""
+                },
+                {
+                  "id": "c3cda2b0-ed77-4c8b-b8ea-a03c6476e5ab",
+                  "title": "Quality inspection communication disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt communication between the MES and the Quality Control Scanner may prevent inspection requests or quality inspection results from being delivered, delaying quality approval and shipping.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 134,
+                  "score": ""
                 }
               ],
               "trustBoundaryIds": [],
               "threatFrequency": {
                 "tampering": 1,
                 "informationDisclosure": 0,
-                "denialOfService": 0
+                "denialOfService": 1
               }
             },
             "labels": [
@@ -667,7 +680,17 @@
                 "x": 2830,
                 "y": 610
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -1762,7 +1785,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1783,13 +1807,32 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "73aa13c2-319d-4ee3-bc61-67db7332a97a",
+                  "title": "Manufacturing request retrieval tampering",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify internal network traffic may alter retrieved manufacturing requests if communication integrity is not adequately protected, potentially causing the MES to schedule incorrect manufacturing jobs.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 133,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Manufacturing request retrieval"
@@ -1805,8 +1848,8 @@
             },
             "vertices": [
               {
-                "x": 2780,
-                "y": 370
+                "x": 2810,
+                "y": 430
               }
             ]
           },
@@ -2237,7 +2280,7 @@
             "data": {
               "type": "tm.Store",
               "name": "Customer DB",
-              "description": "",
+              "description": "Stores customer account information and authentication-related data.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2555,7 +2598,7 @@
             "data": {
               "type": "tm.Store",
               "name": "G-Code DB",
-              "description": "",
+              "description": "Stores generated G-Code instructions required for manufacturing operations.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2679,7 +2722,7 @@
             "data": {
               "type": "tm.Store",
               "name": "Blueprint DB",
-              "description": "",
+              "description": "Stores original CAD blueprints and associated manufacturing requests for G-Code generation, production scheduling, and quality inspection.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2800,7 +2843,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Manufacturing\nExecution\nSystem",
-              "description": "",
+              "description": "Schedules manufacturing jobs, assigns jobs to printers, monitors production progress, and coordinates quality inspection.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2942,7 +2985,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Quality\nControl\nScanner",
-              "description": "",
+              "description": "Performs automated CT scans of manufactured components and compares inspection data against original CAD blueprints to determine whether components can be approved for shipping.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3097,7 +3140,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Titanium-X\nPrinter",
-              "description": "",
+              "description": "Executes G-Code instructions and uses high-powered lasers to melt titanium powder. It runs an unpatchable embedded Windows XP operating system.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3449,7 +3492,7 @@
             "data": {
               "type": "tm.Store",
               "name": "MES DB",
-              "description": "",
+              "description": "\tStores production schedules, job assignments, production records, and quality inspection results.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3570,7 +3613,7 @@
             "data": {
               "type": "tm.Process",
               "name": "Thermal\nSensor",
-              "description": "",
+              "description": "Monitors laser temperature during manufacturing and provides temperature measurements to the Titanium-X Printer.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -3622,6 +3665,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 132
+    "threatTop": 134
   }
 }
