@@ -148,7 +148,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -165,17 +166,62 @@
             "data": {
               "type": "tm.Flow",
               "name": "Blueprint and manufacturing\nrequest storage",
-              "description": "",
+              "description": "Transfers CAD blueprints and associated manufacturing requests from the Olympus Portal to the Blueprint DB for storage and subsequent manufacturing operations.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "2ede5059-98ea-4faa-a445-959ad9867ce8",
+                  "title": "Manufacturing data tampering",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify internal network traffic may alter CAD blueprints or manufacturing requests if communication integrity is not adequately protected, causing incorrect manufacturing data to be stored in the Blueprint DB.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 93,
+                  "score": ""
+                },
+                {
+                  "id": "0fd0a1d7-cf35-476a-a3c9-d978257cdcbb",
+                  "title": "Manufacturing data interception",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "An attacker with access to internal network traffic may intercept CAD blueprints and manufacturing requests if communication confidentiality is not adequately protected, exposing sensitive aerospace designs and manufacturing information.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 94,
+                  "score": ""
+                },
+                {
+                  "id": "6d6de4f4-06e8-4eb6-8467-8fe970456f26",
+                  "title": "Storage communication disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt communication between the Olympus Portal and the Blueprint DB may prevent new CAD blueprints and manufacturing requests from being stored, delaying manufacturing operations.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 95,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "Blueprint and manufacturing\nrequest storage"
@@ -247,7 +293,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -264,17 +311,49 @@
             "data": {
               "type": "tm.Flow",
               "name": "G-Code retrieval",
-              "description": "",
+              "description": "Exchanges G-Code retrieval requests and stored G-Code instructions between the Slicer Server and the G-Code DB.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "83f4cf06-1cbf-43c4-9b21-6c352bd76faf",
+                  "title": "G-Code tampering during retrieval",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify internal network traffic may alter retrieved G-Code instructions if communication integrity is not adequately protected, potentially causing printers to execute incorrect manufacturing instructions.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 99,
+                  "score": ""
+                },
+                {
+                  "id": "e1ca7781-c606-4d1d-ba4d-68dc70d4ae5a",
+                  "title": "G-Code retrieval disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt communication between the Slicer Server and the G-Code DB may prevent stored G-Code instructions from being retrieved, delaying the execution of manufacturing jobs.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 100,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "G-Code retrieval"
@@ -710,7 +789,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -727,17 +807,62 @@
             "data": {
               "type": "tm.Flow",
               "name": "G-Code storage",
-              "description": "",
+              "description": "Transfers generated G-Code instructions from the Slicer Server to the G-Code DB for storage and subsequent manufacturing operations.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "761e4e2f-ed5e-49ac-9c5c-9e552174ded6",
+                  "title": "G-Code tampering during storage",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify internal network traffic may alter G-Code instructions if communication integrity is not adequately protected, causing manipulated manufacturing instructions to be stored in the G-Code DB.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 96,
+                  "score": ""
+                },
+                {
+                  "id": "3c209ccc-4cd9-431a-8561-ac08ec076207",
+                  "title": "G-Code disclosure",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "An attacker with access to internal network traffic may intercept G-Code instructions if communication confidentiality is not adequately protected, exposing sensitive manufacturing information.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 97,
+                  "score": ""
+                },
+                {
+                  "id": "6e7e70c1-9a67-4ddf-9072-d5f823a3b986",
+                  "title": "G-Code storage disruption",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "An attacker able to disrupt communication between the Slicer Server and the G-Code DB may prevent generated G-Code instructions from being stored, delaying manufacturing operations.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 98,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             },
             "labels": [
               "G-Code storage"
@@ -1154,7 +1279,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1171,17 +1297,36 @@
             "data": {
               "type": "tm.Flow",
               "name": "Account retrieval",
-              "description": "",
+              "description": "Retrieves customer account information from the Customer DB to support customer authentication and authorization.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "threats": [
+                {
+                  "id": "5390a1b9-63c0-4ba9-95b9-f84c8be1f85f",
+                  "title": "Account information tampering",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "An attacker able to intercept and modify internal network traffic may alter retrieved customer account information if communication integrity is not adequately protected, potentially causing incorrect identity or permission validation.",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 101,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Account retrieval"
@@ -1195,7 +1340,17 @@
               "cell": "5a19c80b-bd04-48b7-a859-150aac42a291",
               "port": "a1a4fcc2-226c-4298-92e4-2ddc33a52322"
             },
-            "vertices": []
+            "vertices": [],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "position": {
@@ -2904,6 +3059,6 @@
     ],
     "diagramTop": 4,
     "reviewer": "",
-    "threatTop": 92
+    "threatTop": 101
   }
 }
